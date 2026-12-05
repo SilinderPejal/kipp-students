@@ -156,12 +156,29 @@ Respons tersebut juga memperjelas bahwa teman belum ingin mengambil keputusan fi
 Dengan demikian, validasi desired state sudah didukung oleh pesan aktual teman. Namun, validasi kebutuhan tidak sama dengan bukti bahwa solusi telah berhasil. Keberhasilan solusi baru dapat dievaluasi setelah informasi dikumpulkan dan teman memberikan feedback terhadap hasilnya.
 
 ### 5.4 Batas Evidence
-
 Evidence yang tersedia terdiri atas percakapan awal dan pesan lanjutan teman. Keduanya dapat digunakan untuk menganalisis kekhawatiran, kebutuhan informasi, dan desired state.
 
 Namun, pesan tersebut belum membuktikan kondisi faktual industri game Indonesia. Saya belum memiliki hasil riset yang mendukung klaim mengenai kisaran gaji, jumlah lowongan, kestabilan studio, atau prospek pekerjaan.
 
 Selain itu, pesan yang tersedia belum menunjukkan pembagian tugas secara spesifik atau penetapan waktu untuk diskusi lanjutan. Karena itu, saya tidak mengklaim bahwa riset bersama telah dimulai atau bahwa sudah ada kesepakatan dengan jadwal yang pasti.
+
+### 5.5 Evidence Tambahan: Agreement dan Action
+Berikut adalah percakapan saya dengan teman saya sebagai bentuk tindak lanjut yang dilakukan.
+
+**Saya:**
+Aku kepikiran buat lanjut riset soal prospek karier game development. Biar lebih konkret, gimana kalau kita bagi risetnya? Aku coba cari informasi soal gaji, prospek industri, dan skill yang dibutuhkan. Nanti aku rangkum hasilnya.
+
+**Teman:**
+Boleh. Aku bisa coba cari tahu soal kecocokan bidang game development sama minat kita dan gimana kondisi industri kreatifnya.
+
+**Saya:**
+Oke, aku coba kirim ringkasan awal hari Jumat. Terus kita bahas bareng hari Senin, ya? Dari situ kita bisa lihat apakah game development cocok jadi pilihan karier atau lebih baik dijadikan side project.
+
+**Teman:**
+Oke, setuju. Nanti kita bahas hari Senin setelah lihat hasil riset masing-masing.
+
+**Analisis Evidence:**
+Percakapan ini menunjukkan bentuk kesepakatan yang ingin dicapai melalui komunikasi lanjutan, yaitu pembagian tugas riset, target pengiriman ringkasan, dan jadwal diskusi. Dengan adanya kesepakatan tersebut, proses komunikasi tidak berhenti pada pemahaman desired state, tetapi dilanjutkan menuju action yang lebih terukur.
 
 ## 6. Feature–Benefit–Value–Outcome Chain
 
