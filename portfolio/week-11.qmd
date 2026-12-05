@@ -1,25 +1,230 @@
 ---
-title: "Multi-Person Negotiation Challenge"
+title: "Portfolio Minggu 11 — Multi-Person Negotiation Challenge"
 week: 11
-status: "Belum dimulai"
-self_score: "—"
+status: "Siap dinilai"
+self_score: "17/20"
 assessor_score: "—"
-description: "Stakeholder map, interests, options, trade-offs, dan agreement."
-categories: [Negotiation, Stakeholder]
+description: "Fasilitasi negosiasi empat anggota kelompok dalam pengembangan proyek game, mengelola perbedaan konsep, constraint teknis, scope, dan deadline melalui option space, trade-off, serta sufficient agreement."
+categories: [TAIDA, Negotiation, Stakeholder]
 ---
 
 ## Kompetensi target
 
-Memfasilitasi beberapa person dengan objective, constraint, authority, dan state berbeda.
+Memfasilitasi negosiasi beberapa person dengan objective, constraint, authority, dan state yang berbeda. Kompetensi yang ingin ditunjukkan adalah kemampuan memahami underlying interest di balik position, merumuskan common ground, membandingkan options berdasarkan trade-off, serta mencapai kesepakatan tanpa menghilangkan specific dissent dari anggota yang belum sepenuhnya puas.
 
 ## Evidence wajib
 
 - Stakeholder person map dan multi-state TAIDA.
-- Position–interest analysis, common ground, dan options.
-- Negotiation evidence, agreement/dissent, dan relationship review.
+- Position–interest analysis dan common ground.
+- Negotiation evidence dan proses penggalian kepentingan.
+- Options, trade-offs, agreement, dan specific dissent.
+- Relationship review dan refleksi terhadap proses negosiasi.
 
 ::: {.callout-tip title="Lihat contoh pengisian"}
 [Buka contoh fiktif Minggu 11](../examples/week-11.qmd) untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.
 :::
 
-{{< include ../includes/evidence-template.md >}}
+## Konteks performance
+
+**Tanggal dan setting:** Minggu, 12 Oktober 2025, melalui Discord Voice Call. Diskusi dilakukan bersama anggota kelompok yang sedang mengembangkan konsep proyek game. Pembahasan berfokus pada perbedaan pendapat mengenai konsep game, fitur yang ingin dimasukkan, tingkat kompleksitas implementasi, dan pembagian beban kerja.
+
+**Persons dan relationship:** Aku berperan sebagai anggota tim yang ikut mengembangkan ide sekaligus mencoba mencari jalan tengah. Aku tidak memiliki otoritas final untuk mengambil keputusan, tetapi cukup aktif dalam memengaruhi arah diskusi melalui pertanyaan, alternatif, dan pertimbangan terhadap feasibility proyek.
+
+Empat stakeholder yang terlibat:
+
+1. **A — Koordinator kelompok:** Bertanggung jawab mengatur pengerjaan, memastikan proyek memiliki arah yang jelas, dan menjaga agar proyek selesai tepat waktu.
+2. **B — Programmer:** Bertanggung jawab terhadap implementasi fitur dan mekanik game. Memiliki perhatian utama terhadap feasibility teknis dan waktu pengerjaan.
+3. **C — Anggota desain:** Berfokus pada konsep, desain, dan pengalaman bermain. Berusaha mempertahankan identitas serta daya tarik game.
+4. **D — Aku:** Anggota yang ikut mengembangkan ide, memberikan masukan, dan mempertimbangkan berbagai alternatif. Berusaha menjaga kualitas konsep sekaligus memastikan scope proyek tetap realistis.
+
+**Objective awal:** Kelompok ingin menghasilkan game dengan konsep dan pengalaman bermain yang menarik. Namun, terdapat perbedaan prioritas mengenai fitur yang harus dipertahankan, tingkat kompleksitas yang dapat dikerjakan, serta waktu yang tersedia.
+
+Objective-ku dalam diskusi adalah membantu kelompok keluar dari perdebatan mengenai fitur tertentu dan kembali melihat tujuan utama proyek. Aku ingin mencari opsi yang dapat mempertahankan identitas game tanpa membuat implementasi menjadi terlalu berat atau mengorbankan deadline.
+
+## Evidence
+
+::: {.evidence-block}
+
+### 1. Stakeholder Person Map dan Multi-State TAIDA
+
+| Person & Character | Position awal | Underlying Interest & Constraint | Authority | TAIDA state |
+|---|---|---|---|---|
+| **A — Koordinator kelompok** | "Proyek harus segera punya arah yang jelas supaya pengerjaan tidak tertunda." | Menginginkan kepastian scope, koordinasi yang lebih mudah, dan penyelesaian tepat waktu. Constraint utamanya adalah waktu dan ketergantungan progres antaranggota. | Mengatur koordinasi, progres, dan deadline kelompok. | **Action-oriented:** berusaha mendorong kelompok menuju keputusan dan pelaksanaan. |
+| **B — Programmer** | "Fitur yang direncanakan harus realistis untuk diimplementasikan." | Menginginkan scope teknis yang feasible dan beban implementasi yang dapat dikelola. Constraint berupa kompleksitas mekanik dan waktu coding. | Memiliki pengaruh besar terhadap feasibility dan implementasi fitur. | **Target / Constraint-aware:** menilai apakah konsep dapat diwujudkan dengan sumber daya yang tersedia. |
+| **C — Anggota desain** | "Konsep awal dan identitas game harus tetap dipertahankan." | Menginginkan game memiliki identitas yang menarik dan pengalaman bermain yang sesuai dengan konsep. Constraint berupa pengurangan fitur yang berpotensi mengubah karakter game. | Memengaruhi konsep, desain, dan pengalaman bermain. | **Desire / Protective:** berusaha mempertahankan elemen yang dianggap penting bagi identitas game. |
+| **D — Aku** | "Kita perlu mencari solusi yang menarik tetapi tidak terlalu membebani pengerjaan." | Menginginkan kualitas proyek tetap baik, dengan penggunaan waktu dan tenaga yang lebih efektif. Constraint berupa risiko scope terlalu besar dan diskusi yang melebar. | Tidak memiliki keputusan final, tetapi dapat memengaruhi diskusi melalui alternatif dan argumentasi. | **Interest → Action:** mulai dari mengevaluasi berbagai kepentingan, lalu mendorong kelompok menuju opsi yang dapat dijalankan. |
+
+### 2. Position–Interest Analysis dan Common Ground
+
+Perbedaan yang terlihat pada awal diskusi berada di tingkat position:
+
+- A ingin proyek segera memiliki arah dan scope yang jelas.
+- B mempertimbangkan kesulitan implementasi dan waktu pengerjaan.
+- C ingin mempertahankan konsep serta fitur yang memberi identitas pada game.
+- Aku ingin menjaga kualitas dan daya tarik proyek, tetapi menghindari penggunaan waktu yang terlalu besar untuk fitur yang dapat disederhanakan.
+
+Di balik position tersebut, terdapat kepentingan yang sebenarnya saling berhubungan. A membutuhkan kepastian pengerjaan, B membutuhkan scope yang feasible, C ingin konsep tidak kehilangan identitas, dan aku ingin proyek tetap menarik sekaligus dapat diselesaikan.
+
+**Common ground yang dirumuskan:**
+
+> "Semua anggota ingin menghasilkan game yang menarik dan memiliki identitas yang jelas, tetapi proyek harus tetap dapat dikerjakan dengan waktu serta kemampuan teknis kelompok yang tersedia."
+
+Common ground ini menjadi dasar untuk menilai opsi. Solusi tidak cukup hanya cepat selesai, tetapi juga tidak boleh menghilangkan seluruh identitas game. Sebaliknya, konsep yang menarik juga tidak cukup apabila implementasinya terlalu berat untuk diselesaikan.
+
+### 3. Negotiation Evidence — Reframing dari Position ke Interest
+
+Diskusi sempat berjalan cukup alot karena anggota memiliki gambaran yang berbeda mengenai hasil akhir proyek. Perdebatan berulang pada fitur mana yang harus dipertahankan dan fitur mana yang sebaiknya dikurangi.
+
+Aku mencoba mengembalikan pembahasan pada tujuan utama proyek dan menghubungkan kepentingan setiap anggota. Berikut transkrip percakapan negosiasi yang dicatat dari pengalaman tersebut:
+
+> **A:** "Menurutku kita harus mulai mengurangi fitur. Deadline-nya sudah semakin dekat, sementara sampai sekarang konsep dan implementasinya belum benar-benar jelas. Kalau terus begini, kita malah nggak punya cukup waktu buat menyelesaikan game-nya."
+>
+> **C:** "Tapi kalau terlalu banyak fitur yang dihilangkan, konsep awalnya jadi kurang menarik. Kita sudah merancang gameplay dengan beberapa mekanik yang saling berhubungan. Kalau dipotong begitu saja, pengalaman bermainnya bisa jadi terlalu sederhana."
+>
+> **B:** "Aku ngerti, tapi dari sisi programming, beberapa fitur itu cukup rumit untuk dibuat. Belum lagi kita harus memastikan semuanya bisa berjalan dengan baik. Aku nggak yakin semuanya bisa selesai sesuai deadline."
+>
+> **C:** "Tapi kalau fitur yang jadi daya tarik utamanya juga dihilangkan, terus apa yang membedakan game kita dari game lain?"
+>
+> **A:** "Kita juga harus realistis. Nggak ada gunanya punya banyak fitur kalau akhirnya nggak ada yang selesai."
+>
+> **D (aku):** "Sebentar, kayaknya kita agak terjebak memperdebatkan fitur mana yang harus dihilangkan atau dipertahankan. Menurutku, kita perlu lihat dulu fungsi masing-masing fitur. Apa semua fitur itu memang penting untuk menyampaikan konsep game kita? Atau ada beberapa yang sebenarnya cuma tambahan?"
+>
+> **B:** "Kalau dari sisi implementasi, fitur utamanya masih bisa dikerjakan. Yang jadi masalah itu fitur tambahannya karena beberapa membutuhkan sistem baru."
+>
+> **D (aku):** "Nah, berarti mungkin kita nggak harus menghilangkan konsepnya secara keseluruhan. Kita bisa mempertahankan mekanik utama, tapi menyederhanakan cara kerjanya. Misalnya, kalau ada fitur yang membutuhkan sistem kompleks, mungkin kita bisa cari alternatif yang memberikan pengalaman serupa tanpa harus membuat implementasi yang terlalu rumit."
+>
+> **C:** "Tapi kalau disederhanakan, apakah hasilnya masih sesuai dengan desain yang sudah kita buat?"
+>
+> **D (aku):** "Menurutku masih bisa. Kita nggak harus mempertahankan setiap detail desain supaya identitas game-nya tetap terasa. Yang penting, elemen utama yang membuat game ini menarik masih ada. Detail lainnya bisa disesuaikan dengan kemampuan kita sekarang."
+>
+> **A:** "Berarti kita fokus ke fitur utama dulu, ya? Fitur tambahan dikerjakan kalau memang masih ada waktu."
+>
+> **B:** "Aku setuju, tapi aku ingin kita menentukan fitur mana yang benar-benar wajib dari sekarang. Jangan sampai nanti ada tambahan fitur lagi ketika implementasi sudah berjalan."
+>
+> **C:** "Aku setuju kalau fitur utama tetap dipertahankan. Tapi aku berharap penyederhanaan desainnya tetap didiskusikan dulu, jangan langsung diubah tanpa mempertimbangkan konsep visualnya."
+>
+> **D (aku):** "Setuju. Gimana kalau kita buat daftar prioritas fitur bersama? Jadi setiap fitur bisa dinilai dari seberapa penting pengaruhnya terhadap gameplay, tingkat kesulitan pengerjaan, dan waktu yang dibutuhkan. Dengan begitu, kita nggak cuma memilih berdasarkan preferensi masing-masing."
+>
+> **A:** "Oke, aku bisa bantu mengatur prioritas dan deadline-nya. Kita juga perlu evaluasi progres secara berkala supaya tahu kalau ada bagian yang mulai tertinggal."
+>
+> **B:** "Kalau begitu, aku akan fokus mengerjakan mekanik utama dulu. Untuk fitur tambahan, aku akan lihat lagi setelah sistem dasarnya selesai."
+>
+> **C:** "Aku akan menyesuaikan desain visual berdasarkan fitur yang akhirnya dipertahankan. Tapi kalau ada perubahan yang cukup besar, aku ingin kita diskusikan dulu."
+>
+> **D (aku):** "Aku bisa bantu menyusun konsep dan daftar prioritasnya. Nanti kalau ada fitur yang ternyata terlalu sulit atau kurang efektif, kita bisa bahas alternatifnya lagi. Tapi sebisa mungkin jangan sampai scope-nya terus berubah."
+>
+> **A:** "Oke, berarti kita sepakat dengan pembagian itu. Fokus menyelesaikan fitur utama terlebih dahulu, lalu evaluasi fitur tambahan berdasarkan progres dan waktu yang tersisa."
+>
+> **B:** "Setuju."
+>
+> **C:** "Setuju, selama konsep utamanya tetap dipertahankan."
+>
+> **D (aku):** "Oke, berarti kita sudah punya arah yang sama. Tinggal memastikan masing-masing bagian berjalan sesuai kesepakatan."
+
+### 4. Option Space dan Trade-Off Table
+
+| Opsi | Kepentingan A: arah dan deadline | Kepentingan B: feasibility teknis | Kepentingan C: identitas game | Kepentinganku: kualitas dan efisiensi | Keputusan |
+|---|---|---|---|---|---|
+| **Opsi A:** Mengerjakan seluruh fitur sesuai konsep awal | Risiko arah pengerjaan terus berubah dan deadline lebih sulit dijaga | Beban implementasi tinggi dan risiko keterlambatan meningkat | Sangat tinggi karena detail konsep dipertahankan | Menjaga ide kreatif, tetapi berisiko menggunakan terlalu banyak waktu | Ditolak |
+| **Opsi B:** Mengurangi sebagian besar fitur agar proyek cepat selesai | Tinggi karena scope menjadi lebih kecil | Lebih ringan dan relatif mudah dikelola | Rendah karena banyak elemen konsep dikorbankan | Efisien, tetapi kualitas dan identitas proyek berisiko turun | Ditolak |
+| **Opsi C:** Mempertahankan fitur utama dan menyederhanakan fitur pendukung | Tinggi karena arah proyek menjadi lebih jelas | Lebih feasible dibandingkan mengimplementasikan seluruh fitur | Cukup tinggi karena identitas utama masih dipertahankan | Menjaga keseimbangan kualitas dan efisiensi | **Dipilih** |
+
+Opsi C dipilih karena menjadi jalan tengah yang paling masuk akal di antara kepentingan anggota.
+
+Opsi A ditolak karena terlalu berisiko terhadap deadline dan beban implementasi. Opsi B ditolak karena dianggap terlalu banyak mengorbankan konsep awal. Opsi C memberikan ruang untuk mempertahankan ide kreatif sambil mengurangi kompleksitas pengerjaan.
+
+### 5. Final Sufficient Agreement dan Specific Dissent
+
+**Kesepakatan yang dicapai:**
+
+Kelompok sepakat untuk mempertahankan fitur utama yang menjadi identitas game dan menyederhanakan fitur pendukung yang dinilai dapat dikurangi tanpa merusak pengalaman bermain secara keseluruhan.
+
+Pembagian tanggung jawab disepakati berdasarkan fokus masing-masing anggota:
+
+- **A:** Mengkoordinasikan progres kelompok dan mengatur deadline.
+- **B:** Mengimplementasikan fitur utama dan mekanik game.
+- **C:** Berfokus pada desain visual dan kebutuhan aset.
+- **Aku:** Membantu mengembangkan konsep, memberikan masukan terhadap fitur, dan mempertimbangkan apakah ide yang direncanakan masih realistis untuk dikerjakan.
+
+Kelompok juga sepakat mengevaluasi progres secara berkala melalui Discord.
+
+Kesepakatan ini merupakan **sufficient agreement**, bukan berarti seluruh anggota mendapatkan hasil yang sepenuhnya sesuai keinginan awal. Kelompok memilih solusi yang dapat dijalankan bersama, meskipun terdapat beberapa detail yang masih harus dikompromikan.
+
+**Specific dissent yang tetap dicatat:**
+
+1. **C — Anggota desain:** Masih ingin mempertahankan beberapa detail desain yang akhirnya harus disederhanakan. C menerima keputusan kelompok, tetapi merasa hasil akhir mungkin tidak sepenuhnya sesuai dengan konsep awal.
+2. **B — Programmer:** Masih memiliki kekhawatiran mengenai waktu implementasi beberapa fitur utama yang dipertahankan. B menerima keputusan dengan harapan scope yang sudah disederhanakan dapat membantu pengerjaan berjalan lebih terarah.
+
+Dissent tersebut tidak dihapus hanya karena kelompok sudah mencapai kesepakatan. Keberatan C dan B menunjukkan bahwa opsi terpilih tetap memiliki trade-off.
+
+**Action dan review point:**
+
+Pembagian tugas dan evaluasi progres melalui Discord menjadi dasar pelaksanaan keputusan. Evaluasi berkala digunakan untuk melihat apakah fitur yang dipertahankan masih sesuai dengan kemampuan pengerjaan dan apakah scope perlu disesuaikan kembali.
+
+### 6. Relationship Review
+
+Secara umum, diskusi berakhir dengan cukup baik. Setiap anggota mendapatkan ruang untuk menyampaikan pendapat, meskipun tidak semua usulan diterapkan dalam keputusan akhir.
+
+C masih merasa beberapa ide desain kurang terakomodasi, sementara B tetap mengkhawatirkan beban implementasi. Namun, keduanya dapat menerima keputusan karena memahami alasan di balik penyederhanaan scope.
+
+Dari pengalaman ini, aku menyadari bahwa kesepakatan tidak selalu berarti semua pihak sepenuhnya puas. Yang lebih penting adalah setiap pihak memahami alasan pemilihan opsi, mengetahui kepentingannya dipertimbangkan, dan dapat melanjutkan pengerjaan dengan keputusan yang cukup jelas.
+
+Aku juga menyadari bahwa peranku sebagai anggota yang aktif memberi masukan memiliki dua sisi. Aku dapat membantu menemukan alternatif yang sebelumnya tidak terpikirkan, tetapi penjelasan yang terlalu panjang juga berpotensi memperlebar diskusi dan mengurangi waktu untuk mendengarkan anggota lain.
+
+:::
+
+## Analisis komunikasi
+
+| Elemen | Evidence dan analisis |
+|---|---|
+| **Person & Character** | Empat stakeholder dipetakan berdasarkan peran, kepentingan, constraint, authority, dan kecenderungan state. Koordinator berorientasi pada progres, programmer pada feasibility, anggota desain pada identitas game, dan aku pada keseimbangan kualitas serta efisiensi. |
+| **Objective & State** | Perbedaan position mengenai fitur berhasil dihubungkan dengan tujuan bersama. Pembahasan tidak hanya berfokus pada mempertahankan atau menghapus fitur, tetapi pada tujuan menghasilkan game yang menarik dan feasible. |
+| **Repertoire, Language & AI** | Aku menggunakan pertanyaan, pemberian alternatif, dan reframing untuk menghubungkan kepentingan anggota. Namun, aku terkadang terlalu panjang dalam menjelaskan ide dan mengeksplorasi kemungkinan sehingga diskusi dapat melebar. |
+| **Response & Adaptation** | Perbedaan konsep dan keterbatasan teknis mendorong kelompok beralih dari scope penuh atau pengurangan besar-besaran menjadi opsi mempertahankan fitur utama serta menyederhanakan fitur pendukung. |
+| **Agreement, Action & Relationship** | Kelompok menghasilkan kesepakatan pembagian tugas dan evaluasi progres berkala. Keberatan C terhadap pengurangan detail desain dan kekhawatiran B mengenai implementasi tetap dicatat sebagai specific dissent. |
+
+## Penggunaan AI
+
+AI digunakan sebagai alat bantu refleksi dan penyusunan portfolio setelah pengalaman negosiasi berlangsung, bukan sebagai stakeholder atau pengambil keputusan dalam diskusi kelompok.
+
+## Feedback dan tindak lanjut
+
+**Feedback yang pernah diterima:** Aku terkadang terlalu panjang dalam menjelaskan pendapat. Aku cenderung ingin mempertimbangkan berbagai kemungkinan sebelum menyimpulkan, sehingga pembahasan dapat menjadi lebih panjang dan kurang terarah.
+
+Feedback tersebut menunjukkan bahwa eksplorasi alternatif memiliki manfaat, tetapi perlu diseimbangkan dengan kemampuan merangkum dan memberi ruang bagi orang lain.
+
+**Adaptation / replay:**
+
+Dalam negosiasi berikutnya, aku ingin menerapkan beberapa perubahan:
+
+1. Menyampaikan inti pendapat terlebih dahulu sebelum menjelaskan alasan dan alternatif.
+2. Menggunakan ringkasan singkat untuk memastikan kelompok masih membahas objective yang sama.
+3. Lebih cepat mengajukan pertanyaan kepada anggota yang belum banyak berbicara.
+4. Memisahkan fitur utama dan fitur pendukung sejak awal agar diskusi scope lebih terarah.
+5. Mengonfirmasi kembali dissent sebelum kesepakatan dianggap selesai.
+
+**Next practice:** Menerapkan negosiasi yang lebih terstruktur dengan membatasi durasi penjelasan pribadi, lebih aktif menguji apakah anggota yang pasif sudah menyampaikan pendapatnya, serta mendokumentasikan keputusan dan keberatan dengan lebih jelas.
+
+## Self-assessment
+
+| Dimensi | Skor 1–4 | Evidence singkat |
+|---|---:|---|
+| Person & Character | 4 | Empat stakeholder dipetakan dengan role, interest, constraint, dan authority yang berbeda. |
+| Objective & State | 4 | Berhasil menghubungkan perdebatan fitur dengan tujuan bersama dan kepentingan mendasar anggota. |
+| Repertoire, Language & AI | 3 | Menggunakan pertanyaan, reframing, dan alternatif; tetapi penjelasan terkadang terlalu panjang dan diskusi melebar. |
+| Response & Adaptation | 3 | Perbedaan kepentingan menghasilkan opsi mempertahankan fitur utama dan menyederhanakan fitur pendukung. |
+| Agreement, Action & Relationship | 3 | Ada keputusan scope, pembagian tanggung jawab, evaluasi berkala, dan dissent yang diakui. Namun, evidence kesepakatan eksternal dan review formal masih terbatas. |
+
+**Total: 17 / 20 — Lanjut.**
+
+::: {.assessor-only}
+## Assessment dosen
+
+**Skor:** — / 20
+
+**Evidence yang mendukung:** —
+
+**Prioritas perbaikan:** —
+
+**Keputusan:** Belum dinilai / Perlu revisi / Tercapai
+:::

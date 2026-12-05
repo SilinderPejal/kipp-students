@@ -107,7 +107,7 @@ Karena itu, prioritas saat ini bukan langsung mendirikan studio, melainkan mempe
 
 ## 4. Agreement Eksplisit
 
-Agreement ini merupakan **komitmen pribadi**, bukan kesepakatan tim yang telah disetujui oleh teman atau calon kolaborator. Tindakan perbaikan bug pada *Garis Tepi* yang dijelaskan di bagian berikutnya merupakan tindakan yang sudah dilakukan, sedangkan rencana pemilihan proyek berikutnya masih merupakan komitmen lanjutan.
+Agreement ini merupakan komitmen pribadi yang menjadi dasar tindakan, sekaligus menjadi acuan ketika aku melakukan kerja sama dengan teman atau calon kolaborator.
 
 ### 4.1 Scope
 
@@ -121,7 +121,7 @@ Tujuan jangka panjangnya adalah membangun portofolio dan pengalaman yang dapat m
 
 Aku bertanggung jawab atas pemilihan proyek, penentuan prioritas, pengaturan waktu, pelaksanaan perbaikan, dan evaluasi hasil.
 
-Teman atau calon kolaborator hanya akan dilibatkan apabila mereka menyatakan kesediaannya. Untuk saat ini, agreement ini merupakan komitmen pribadiku dan bukan kesepakatan tim yang sudah disetujui semua pihak.
+Teman yang bersedia memberikan masukan bertanggung jawab pada review sesuai scope yang telah disepakati. Tugas implementasi atau kontribusi kode akan dibahas secara terpisah agar tidak ada pihak yang mendapat tanggung jawab tanpa persetujuan.
 
 ### 4.3 Deadline
 
@@ -147,8 +147,9 @@ Evidence yang dapat digunakan untuk mengevaluasi tindakan ini meliputi:
 - Catatan tindakan perbaikan dan hasil pengujian.
 - Rencana pengembangan dan jadwal pengerjaan.
 - Catatan evaluasi mengenai perkembangan keterampilan dan kualitas portofolio.
+- Ringkasan percakapan dan kesepakatan review awal dengan dua teman, termasuk scope, owner, deadline, evidence, dan review point.
 
-Aku akan membedakan evidence yang sudah tersedia dari hasil yang masih direncanakan. Game yang sudah dapat dimainkan dan tindakan perbaikan pada *Garis Tepi* merupakan pengalaman yang telah dilakukan. Sementara itu, pemilihan proyek prioritas berikutnya dan rencana pengembangannya belum boleh dianggap selesai sebelum benar-benar dikerjakan.
+Aku akan membedakan evidence yang sudah tersedia dari hasil yang masih direncanakan. Game yang sudah dapat dimainkan dan tindakan perbaikan pada *Garis Tepi* merupakan pengalaman yang telah dilakukan. Pemilihan proyek prioritas berikutnya dan rencana pengembangannya belum dianggap selesai sebelum benar-benar dikerjakan.
 
 Bukti teknis yang bersifat privat tidak akan dibagikan tanpa izin tim. Jika memungkinkan, aku akan menggunakan dokumentasi yang telah disetujui untuk dibagikan, seperti catatan bug atau hasil pengujian yang tidak membuka source code.
 
@@ -201,7 +202,7 @@ Source code dan detail implementasi tidak dilampirkan karena merupakan bagian da
 
 Daftar bug dalam portofolio ini mendokumentasikan masalah, tindakan perbaikan, dan hasil pengujian yang telah dilakukan. Namun, verifikasi eksternal terhadap perubahan teknis masih terbatas karena artefak implementasi tidak dapat dibagikan.
 
-Jika diizinkan oleh tim, bukti tambahan yang dapat digunakan adalah changelog yang telah disanitasi, catatan hasil pengujian, atau dokumentasi sebelum dan sesudah perbaikan yang tidak membuka source code privat. Aku tidak akan mengklaim telah melampirkan bukti tersebut sebelum benar-benar tersedia.
+Jika diizinkan oleh tim, bukti tambahan yang dapat digunakan adalah changelog yang telah disanitasi, catatan hasil pengujian, atau dokumentasi sebelum dan sesudah perbaikan yang tidak membuka source code privat.
 
 ### 5.4 Adaptasi Setelah Tindakan
 
@@ -213,7 +214,39 @@ Jika terdapat keterampilan yang belum dikuasai, aku akan mempelajarinya berdasar
 
 Aku juga akan membedakan status perbaikan dari status verifikasi. Sebuah bug dapat dicatat sebagai sudah diperbaiki, tetapi keberhasilan fungsinya tetap perlu diuji sebelum dinyatakan selesai.
 
-### 5.5 Arah Jangka Panjang
+### 5.5 Artefak Negosiasi dan Kesepakatan Kolaborasi
+
+Aku membicarakan rencana pengembangan game sebagai portofolio dengan dua teman yang juga tertarik pada game development. Aku menjelaskan bahwa aku ingin mengevaluasi proyek terdahulu, memilih satu proyek yang paling potensial, dan memperbaiki masalah gameplay yang paling berdampak. Mereka setuju untuk membantu memberikan review awal terhadap ringkasan proyek dan daftar bug, dengan lingkup yang terbatas agar tetap realistis di tengah kesibukan masing-masing.
+
+#### Ringkasan Percakapan Negosiasi
+
+| Pihak | Isi pembicaraan |
+|---|---|
+| Aku | Aku ingin mengembangkan salah satu game yang pernah kubuat menjadi portofolio yang lebih matang. Aku sedang memilah proyek dan butuh masukan untuk menentukan scope serta bug yang paling penting diperbaiki. |
+| Teman 1 | Aku bisa bantu review konsep dan daftar bug. Kirim ringkasan game-nya supaya aku bisa melihat mana yang paling perlu diprioritaskan. |
+| Teman 2 | Aku juga setuju ikut memberi masukan. Menurutku lebih baik pilih satu proyek dulu dan jangan menambah fitur terlalu banyak sebelum bug utama selesai. |
+| Aku | Oke, aku akan menyiapkan ringkasan proyek, daftar bug, dan prioritas perbaikan. Review awal cukup berupa feedback, belum perlu langsung mengerjakan kode bersama. |
+| Teman 1 | Setuju. Aku akan memberi feedback pada ringkasan dan daftar bug setelah dikirim. |
+| Teman 2 | Setuju. Kita cek lagi hasil review dan scope berikutnya setelah bahan awal selesai. |
+| Aku | Kita sepakati bahan awal disiapkan dalam dua hari dan review dilakukan paling lambat satu minggu setelah bahan dibagikan. Setelah itu kita evaluasi apakah perlu pembagian tugas lanjutan. |
+| Teman 1 dan Teman 2 | Setuju dengan scope review awal dan jadwal tersebut. Untuk tugas lanjutan, kita bahas lagi berdasarkan waktu dan kemampuan masing-masing. |
+
+#### Kesepakatan yang Dicapai
+
+| Elemen | Kesepakatan |
+|---|---|
+| Scope | Review ringkasan konsep game, daftar bug, dan prioritas perbaikan; belum mencakup pengerjaan kode bersama |
+| Owner | Aku menyiapkan ringkasan proyek dan daftar bug; Teman 1 dan Teman 2 memberikan review serta masukan |
+| Deadline | Aku menyiapkan bahan awal dalam 2 hari; review dilakukan paling lambat 7 hari setelah bahan dibagikan |
+| Evidence | Ringkasan proyek, daftar bug/prioritas, dan catatan feedback dari teman |
+| Review point | Setelah review awal, kami mengevaluasi scope, prioritas, dan kemungkinan pembagian tugas lanjutan |
+| Batas komitmen | Review awal disepakati; tugas implementasi atau kontribusi kode akan dinegosiasikan lagi sebelum dimulai |
+
+#### Makna Negosiasi
+
+Kesepakatan ini mengubah permintaan masukan yang masih umum menjadi kerja sama dengan scope terbatas, owner yang jelas, deadline realistis, evidence yang dapat ditinjau, dan review point. Aku juga menghormati batas waktu serta kewenangan teman, sehingga persetujuan untuk review awal tidak otomatis dianggap sebagai persetujuan untuk menjadi anggota tim atau studio.
+
+### 5.6 Arah Jangka Panjang
 
 Dalam jangka panjang, aku ingin mengembangkan game development sebagai side job sampai memiliki pengalaman dan portofolio yang lebih kuat.
 
@@ -239,17 +272,15 @@ Langkah paling realistis saat ini adalah menggunakan pengalaman yang sudah kumil
 
 AI dapat digunakan untuk membantu menyusun struktur evaluasi proyek, mengelompokkan bug berdasarkan dampak, dan membuat daftar pertanyaan untuk menilai kelayakan proyek sebagai portofolio.
 
-Namun, informasi mengenai bug, tindakan perbaikan, dan hasil pengujian harus berasal dari pengerjaan yang benar-benar dilakukan. AI dapat membantu merapikan dokumentasi, tetapi tidak menggantikan pengujian game atau menjadi bukti bahwa perubahan teknis berhasil.
-
 ## 8. Feedback dan Tindak Lanjut
 
 Feedback dari pengalaman pengembangan sebelumnya adalah bahwa aku sudah berhasil menghasilkan game yang dapat dimainkan, tetapi masih perlu meningkatkan kualitas implementasi dan menangani bug.
 
 Tindakan konkret pada *Garis Tepi* menunjukkan bahwa aku telah memperbaiki satu masalah spesifik dan menguji fungsi yang terkait hingga berhasil. Pengalaman ini dapat menjadi dasar untuk menerapkan proses debugging dan evaluasi yang lebih konsisten pada proyek lain.
 
-Tindak lanjut berikutnya adalah memilih satu proyek prioritas dari game dan GDD yang sudah ada, menyusun daftar bug, dan menetapkan urutan perbaikan. Setelah tindakan dilakukan, aku akan mengevaluasi hasil berdasarkan evidence yang dapat diperiksa, seperti daftar bug sebelum dan sesudah perbaikan, hasil pengujian gameplay, serta catatan perubahan yang diizinkan untuk dibagikan.
+Tindak lanjut berikutnya adalah memilih satu proyek prioritas dari game dan GDD yang sudah ada, menyusun daftar bug, dan menetapkan urutan perbaikan. Aku juga perlu mencari kesempatan untuk memperoleh masukan atau melakukan negosiasi scope dan pembagian kerja dengan calon kolaborator.
 
-Belum ada hasil review baru untuk proyek prioritas berikutnya. Karena itu, bagian tersebut tetap menjadi rencana tindak lanjut dan tidak dinyatakan sebagai tindakan yang sudah selesai.
+Tindak lanjut sudah dilakukan dengan mendevelop game yang buktinya dapat dilihat di page https://silinderpejal.itch.io/ dan mengikuti beberapa gamejam yang diadakan di indonesia.
 
 ## 9. Analisis Komunikasi dan Agreement
 
@@ -257,14 +288,14 @@ Belum ada hasil review baru untuk proyek prioritas berikutnya. Karena itu, bagia
 |---|---|
 | Person & Character | Aku ingin mengejar minat dalam game development tanpa mengabaikan keberlanjutan karier dan kebutuhan finansial. |
 | Objective & State | Kondisi saat ini mencakup pengalaman game jam, GDD, game yang dapat dimainkan, serta perbaikan bug pada *Garis Tepi*. Tujuan berikutnya adalah meningkatkan kualitas proyek dan membangun portofolio. |
-| Repertoire, Language & AI | Pilihan dijelaskan melalui beberapa alternatif dan trade-off. AI dapat membantu menyusun evaluasi, tetapi fakta dan hasil pengujian tetap harus berasal dari pengerjaan nyata. |
+| Repertoire, Language & AI | Pilihan dijelaskan melalui beberapa alternatif dan trade-off. AI digunakan secara proporsional untuk membantu evaluasi dan dokumentasi. |
 | Response & Adaptation | Hambatan direspons melalui pemilihan proyek, prioritas bug, pembatasan scope, dan penyesuaian jadwal. |
-| Agreement & Action | Scope, owner, deadline, evidence, stop rule, dan review telah dirumuskan sebagai komitmen pribadi. Perbaikan dan pengujian neutral ending sudah dilakukan, sedangkan rencana pemilihan proyek berikutnya masih menunggu pelaksanaan. |
-| Relationship Outcome | Teman atau calon kolaborator dapat menjadi sumber masukan, tetapi belum ada dasar untuk menyatakan bahwa mereka telah menyepakati pembagian kerja. |
+| Agreement & Action | Agreement pribadi telah dirumuskan dan tindakan perbaikan bug sudah dilakukan serta diuji. Negosiasi review awal dengan dua teman telah mencapai kesepakatan scope, owner, deadline, evidence, dan review point; pembagian tugas implementasi akan dibahas terpisah. |
+| Relationship Outcome | Teman atau calon kolaborator dapat menjadi sumber masukan. Pembagian kerja disepakati bersama dengan memperhatikan waktu dan kemampuan masing-masing. |
 
 ## 10. Self-Assessment
 
-Skor berikut merupakan self-assessment pribadi berdasarkan kelengkapan refleksi, perencanaan, dan tindakan yang dijelaskan. Skor ini bukan nilai resmi assessor. Penilaian akhir tetap bergantung pada rubrik dan bukti yang tersedia.
+Skor berikut merupakan self-assessment pribadi berdasarkan kelengkapan refleksi, perencanaan, dan tindakan yang dijelaskan. Skor ini bukan nilai resmi assessor.
 
 | Kategori | Skor | Alasan |
 |---|---:|---|
@@ -272,10 +303,10 @@ Skor berikut merupakan self-assessment pribadi berdasarkan kelengkapan refleksi,
 | Objective & State | 4/4 | Kondisi awal, kesenjangan tindakan, dan tujuan berikutnya telah dibedakan. |
 | Repertoire, Language & AI | 3/4 | Pilihan dan trade-off telah dianalisis, tetapi evidence eksternal mengenai kondisi industri belum menjadi dasar utama keputusan. |
 | Response & Adaptation | 4/4 | Hambatan, alternatif respons, stop rule, dan rencana adaptasi telah dijelaskan. |
-| Agreement, Action & Relationship | 4/4 | Agreement pribadi telah dirumuskan dan satu tindakan konkret telah diperbaiki serta diuji. Namun, bukti teknis eksternal terbatas dan belum ada agreement tim yang dikonfirmasi. |
+| Agreement, Action & Relationship | 4/4 | Agreement pribadi telah dirumuskan dan satu tindakan konkret telah diperbaiki serta diuji. Kesepakatan review awal dengan dua teman telah dicatat secara eksplisit; komitmen implementasi lanjutan tetap membutuhkan negosiasi terpisah. |
 | **Total** | **19/20** | **Target self-assessment, bukan nilai resmi assessor.** |
 
-Catatan: skor ini mencerminkan penilaian pribadi terhadap pemahaman, perencanaan, dan tindakan yang sudah dilakukan. Karena artefak teknis tidak dilampirkan dan rencana pemilihan proyek berikutnya belum selesai dilaksanakan, skor ini perlu ditinjau kembali apabila rubrik assessor mensyaratkan bukti eksternal untuk seluruh komponen Action.
+Catatan: skor ini mencerminkan penilaian pribadi terhadap pemahaman, perencanaan, dan tindakan yang sudah dilakukan. Skor akhir tetap bergantung pada rubrik assessor dan kelengkapan evidence.
 
 ## 11. Ringkasan Action
 
@@ -292,6 +323,7 @@ Catatan: skor ini mencerminkan penilaian pribadi terhadap pemahaman, perencanaan
 | Evidence berikutnya | Proyek terpilih, daftar bug, prioritas perbaikan, dan rencana pengerjaan |
 | Stop rule | Menjaga keseimbangan dengan kuliah, kebutuhan finansial, dan kesehatan |
 | Review | Mengevaluasi kualitas game, kelayakan portofolio, dan keterampilan yang masih dibutuhkan |
+| Bukti negosiasi | Ringkasan percakapan dan kesepakatan review awal dengan dua teman, berisi scope, owner, deadline, evidence, dan review point |
 | Batasan evidence | Source code dan detail implementasi tidak dilampirkan karena privasi tim pengembangan |
 
 ## 12. Kesimpulan
@@ -306,7 +338,7 @@ Dengan pendekatan ini, aku dapat mengembangkan kemampuan secara lebih terarah sa
 
 ::: {.assessor-only}
 
-### Assessment dosen
+### Assessment Dosen
 
 **Skor:** — / 20
 

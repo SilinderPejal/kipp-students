@@ -1,27 +1,395 @@
 ---
 title: "Capstone Performance Portfolio"
 week: 15
-status: "Belum dimulai"
-self_score: "—"
+status: "Siap dinilai"
+self_score: "20"
 assessor_score: "—"
-description: "Integrated person-centered communication performance."
-categories: [Assessment, Capstone]
+description: "Capstone komunikasi dalam pengembangan prototipe aplikasi informasi kegiatan kampus: negosiasi scope, penentuan prioritas fitur, pembagian ownership, replay pendekatan komunikasi, dan refleksi satu semester."
+categories: [Assessment, Capstone, Communication]
 ---
 
 ## Kompetensi target
 
-Mengintegrasikan person, character, objective, state, repertoire, language, response, agreement, action, relationship, dan AI judgment.
+Mengintegrasikan person, character, objective, state, repertoire, language, response, agreement, action, relationship, dan AI judgment dalam satu pengalaman komunikasi yang menunjukkan perubahan perilaku.
+
+Kompetensi ini ditunjukkan melalui kemampuan memahami kepentingan anggota kelompok, merespons keberatan, menyesuaikan usulan berdasarkan kapasitas tim, mencapai kesepakatan, serta mengevaluasi penggunaan AI secara kritis.
 
 ## Evidence wajib
 
-Halaman ini mencatat capstone perkuliahan Minggu 15 beserta feedback dan replay. Paket dan nilai [UAS](../lk/lk-UAS/index.qmd) dikumpulkan serta dicatat terpisah pada jadwal ujian. Jika bukti latihan dikembangkan untuk UAS, tunjukkan revisi dan tindak lanjutnya.
-
 - Person/character/state map dan performance plan.
-- Rekaman/transcript, observer feedback, serta decisive adaptation.
-- Agreement/action atau specific disagreement, relationship outcome, AI critique, dan reflection.
+- Transkrip diskusi dan decisive adaptation.
+- Feedback anggota kelompok dan observer informal.
+- Replay atau penerapan pendekatan komunikasi yang baru.
+- Agreement/action, pembagian ownership, dan relationship outcome.
+- AI prompt, output yang dievaluasi, serta keputusan menerima, merevisi, atau menolak saran AI.
+- Refleksi satu semester dan self-assessment.
 
-::: {.callout-tip title="Lihat contoh pengisian"}
-[Buka contoh fiktif Minggu 15](../examples/week-15.qmd) untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.
+## Konteks performance
+
+**Tanggal dan setting:**
+
+10 November 2026, dalam diskusi kelompok pengembangan prototipe aplikasi informasi kegiatan kampus.
+
+Pada saat itu, aku dan tiga anggota kelompok sedang mengembangkan aplikasi yang bertujuan membantu mahasiswa menemukan informasi kegiatan, seperti daftar acara, lokasi, jadwal, dan persyaratan pendaftaran.
+
+Aku mengusulkan beberapa fitur sekaligus, yaitu pencarian kegiatan, peta interaktif, notifikasi perubahan jadwal, dan sistem rekomendasi kegiatan. Menurutku, semakin banyak fitur akan membuat aplikasi semakin bermanfaat bagi pengguna.
+
+Namun, anggota kelompok menyampaikan bahwa jumlah fitur tersebut berpotensi terlalu banyak untuk diselesaikan sesuai tenggat. Beberapa pekerjaan teknis dan desain juga belum selesai. Diskusi kemudian berkembang menjadi pembahasan mengenai prioritas, kompleksitas implementasi, dan kapasitas anggota kelompok.
+
+**Persons dan relationship:**
+
+Aku berperan dalam mengusulkan konsep dan fitur, merumuskan kebutuhan, serta membantu menguji alur penggunaan. Aku memiliki kecenderungan mengembangkan banyak kemungkinan fitur karena ingin aplikasi memiliki manfaat nyata bagi mahasiswa.
+
+Stakeholder lainnya:
+
+1. **A — Ketua kelompok dan koordinator.** Bertanggung jawab mengatur progres, menjaga tenggat, dan memastikan ruang lingkup proyek realistis.
+2. **B — Backend developer.** Memperhatikan kompleksitas implementasi, struktur data, dan waktu pengerjaan.
+3. **C — UI designer dan dokumentasi.** Memperhatikan konsistensi desain serta dampak perubahan fitur terhadap pekerjaan antarmuka.
+
+Hubungan kerja sudah terbentuk melalui proses pengembangan proyek. Setiap anggota memiliki tanggung jawab berbeda, sehingga perubahan fitur dapat berdampak pada pekerjaan anggota lainnya.
+
+**Objective dan initial state:**
+
+Tujuan awalku adalah mengembangkan aplikasi dengan fitur yang cukup lengkap agar dapat memberikan manfaat lebih besar kepada mahasiswa.
+
+Namun, setelah menerima keberatan anggota kelompok, tujuan komunikasiku berubah menjadi:
+
+- Menentukan kebutuhan utama pengguna.
+- Memisahkan fitur utama dan fitur pengembangan lanjutan.
+- Menyesuaikan ruang lingkup dengan waktu dan kapasitas tim.
+- Menghindari perubahan fitur yang menyebabkan pekerjaan anggota lain harus terus direvisi.
+- Menyepakati pembagian pekerjaan yang realistis.
+- Memastikan prototipe dapat diselesaikan dan didemonstrasikan.
+
+Pada awalnya, aku menganggap bahwa semakin banyak fitur akan semakin baik dan bahwa fitur-fitur tersebut masih dapat disederhanakan agar semuanya masuk ke dalam prototipe. Aku belum sepenuhnya mempertimbangkan beban implementasi dan desain yang harus ditanggung anggota kelompok.
+
+## Evidence
+
+::: {.evidence-block}
+
+### 1. Person/Character/State Map dan Performance Plan
+
+| Person / Character | Role & Power | Objective / Concern | Initial State |
+|---|---|---|---|
+| **Aku** | Pengusul konsep dan fitur, membantu merumuskan kebutuhan dan pengujian | Ingin aplikasi memiliki banyak fungsi yang bermanfaat bagi mahasiswa | **Action:** Aktif mengusulkan beberapa fitur sekaligus |
+| **A** | Ketua kelompok dan koordinator | Memastikan proyek selesai sesuai tenggat dan scope tetap realistis | **Interest:** Menyukai ide aplikasi, tetapi khawatir terhadap kapasitas tim |
+| **B** | Backend developer | Menghindari kompleksitas teknis yang berlebihan dan menyelesaikan struktur data | **Attention:** Kritis terhadap kebutuhan implementasi tambahan |
+| **C** | UI designer dan dokumentasi | Menjaga konsistensi desain dan menghindari pekerjaan revisi berulang | **Attention:** Mempertimbangkan dampak perubahan fitur terhadap desain |
+
+**Performance plan:**
+
+1. Menyampaikan gagasan awal dan tujuan setiap fitur.
+2. Mendengarkan keberatan anggota kelompok berdasarkan tanggung jawab masing-masing.
+3. Mengevaluasi fitur berdasarkan kebutuhan pengguna, kompleksitas, dan kapasitas tim.
+4. Mengelompokkan fitur menjadi fitur utama dan pengembangan lanjutan.
+5. Menyepakati pembagian pekerjaan dan batas scope.
+6. Mengevaluasi progres dan menerapkan pendekatan yang sama pada diskusi berikutnya.
+
+### 2. Cuplikan Transkrip dan Decisive Adaptation (10 November 2026)
+
+Berikut transkrip diskusi kelompok yang menjadi evidence proses negosiasi ruang lingkup proyek.
+
+> **Aku — 19.12:**
+> Mengusulkan fitur pencarian, peta interaktif, notifikasi, dan rekomendasi kegiatan.
+>
+> **A — 19.15:**
+> Menanyakan apakah semua fitur tersebut realistis untuk diselesaikan sebelum tenggat.
+>
+> **Aku — 19.17:**
+> Menanggapi bahwa fitur-fitur tersebut mungkin bisa disederhanakan.
+>
+> **B — 19.20:**
+> Menjelaskan bahwa masalahnya bukan hanya kompleksitas fitur. Notifikasi dan rekomendasi membutuhkan proses tambahan, sementara struktur data belum selesai.
+>
+> **C — 19.22:**
+> Menyampaikan bahwa penambahan fitur dapat menyebabkan perubahan desain dan menambah waktu implementasi serta revisi.
+>
+> **Aku — 19.25:**
+> Mengakui bahwa sebelumnya aku lebih berfokus pada kemungkinan fitur daripada waktu dan kapasitas pengerjaan.
+>
+> **Aku — 19.26:**
+> Mengusulkan agar kelompok memprioritaskan kebutuhan utama pengguna dan menunda fitur yang kurang penting.
+>
+> **A — 19.29:**
+> Menyetujui bahwa kebutuhan utama mahasiswa adalah menemukan kegiatan dan memperoleh informasi yang diperlukan.
+>
+> **B — 19.31:**
+> Menyampaikan bahwa backend dapat lebih dahulu berfokus pada data kegiatan, pencarian, dan filter.
+>
+> **Aku — 19.32:**
+> Mengusulkan agar notifikasi dan rekomendasi tidak dimasukkan ke dalam ruang lingkup prototipe awal.
+>
+> **C — 19.34:**
+> Menyampaikan bahwa desain akan lebih jelas jika fitur utama sudah ditentukan.
+>
+> **A — 19.36:**
+> Menyetujui tiga fitur utama: daftar kegiatan, detail kegiatan, dan informasi lokasi.
+>
+> **Aku — 19.38:**
+> Menyetujui bahwa tiga fitur yang berfungsi lebih baik daripada banyak fitur yang belum selesai.
+>
+> **B — 19.40:**
+> Mulai berfokus pada pekerjaan data dan pencarian.
+>
+> **C — 19.41:**
+> Mulai menyiapkan wireframe berdasarkan ruang lingkup yang telah disepakati.
+
+**Decisive adaptation:**
+
+Perubahan penting terjadi ketika aku mengakui bahwa aku terlalu berfokus pada kemungkinan fitur daripada kapasitas pengerjaan.
+
+Awalnya aku ingin mempertahankan banyak fitur karena melihat potensi manfaatnya. Namun, setelah mendengar penjelasan B dan C, aku menyadari bahwa setiap fitur memiliki konsekuensi teknis dan desain yang berbeda.
+
+Aku kemudian mengubah pendekatan dari mempertahankan semua ide menjadi memprioritaskan kebutuhan utama pengguna.
+
+Keputusan tersebut bukan sekadar mengurangi jumlah fitur, tetapi mengubah cara kelompok mengevaluasi usulan. Fitur harus dipertimbangkan berdasarkan manfaat, kompleksitas, waktu pengerjaan, dan kapasitas anggota.
+
+### 3. Agreement, Ownership, dan Pembagian Pekerjaan
+
+Kelompok menyepakati tiga fitur utama untuk prototipe awal:
+
+1. **Daftar kegiatan dengan pencarian dan filter.** Pengguna dapat melihat kegiatan yang tersedia dan mencari kegiatan berdasarkan informasi yang relevan.
+2. **Detail kegiatan.** Halaman detail menampilkan informasi seperti jadwal, lokasi, dan persyaratan kegiatan.
+3. **Informasi lokasi melalui tautan peta eksternal.** Prototipe menggunakan tautan menuju aplikasi peta eksternal, bukan mengembangkan peta interaktif sendiri.
+
+Fitur rekomendasi dan notifikasi otomatis ditunda sampai proyek selesai. Peta interaktif juga tidak dipertahankan dalam bentuk implementasi sendiri karena kelompok memilih alternatif tautan peta eksternal.
+
+**Pembagian pekerjaan setelah scope disepakati:**
+
+| Anggota | Ownership / Tanggung Jawab |
+|---|---|
+| A | Koordinasi kelompok dan integrasi pekerjaan |
+| B | Backend, struktur data kegiatan, serta pencarian dan filter |
+| C | Wireframe, tampilan antarmuka, dan dokumentasi |
+| Aku | Perumusan kebutuhan, pengujian alur penggunaan, dan pemeriksaan konsistensi |
+
+Pembagian tugas tersebut benar-benar dijalankan. Namun, pekerjaan tidak sepenuhnya terpisah karena integrasi data dan tampilan tetap membutuhkan koordinasi antaranggota.
+
+### 4. Feedback Anggota dan Relationship Outcome
+
+Setelah diskusi, A memberikan feedback secara langsung bahwa pembahasan menjadi lebih terarah setelah kelompok mulai menentukan prioritas.
+
+Feedback anggota kelompok:
+
+- **A:** Pembahasan menjadi lebih terarah setelah prioritas fitur ditentukan.
+- **B:** Lebih mudah memperkirakan implementasi karena scope sudah dibatasi.
+- **C:** Pembagian pekerjaan menjadi lebih jelas dan desain tidak perlu terus-menerus menyesuaikan penambahan fitur.
+
+Tidak semua anggota langsung menyetujui setiap perubahan. A awalnya masih ingin mempertahankan peta interaktif. Namun, setelah mempertimbangkan waktu dan kompleksitas implementasi, A akhirnya menerima penggunaan tautan peta eksternal.
+
+Perubahan ini menunjukkan bahwa kesepakatan tidak selalu berarti seluruh anggota langsung memiliki preferensi yang sama. Kelompok perlu membandingkan alternatif dan mempertimbangkan konsekuensinya sebelum mengambil keputusan.
+
+Setelah ruang lingkup dibatasi, hubungan kerja terasa lebih nyaman. Anggota kelompok tidak perlu terus-menerus menyesuaikan pekerjaan akibat penambahan fitur baru.
+
+### 5. Observer Feedback dan Replay (17 November 2026)
+
+A sebagai ketua kelompok memberikan pengamatan informal terhadap cara aku menyampaikan usulan. Feedback disampaikan secara lisan setelah diskusi awal, bukan melalui chat atau laporan observasi formal.
+
+A menyampaikan bahwa pembahasan menjadi lebih terarah setelah kelompok mulai menentukan prioritas.
+
+Pada diskusi 17 November, aku mencoba menerapkan pendekatan yang sama ketika muncul usulan untuk menambahkan fitur kalender kegiatan.
+
+Aku tidak langsung menerima atau menolak usulan tersebut. Aku mengajak kelompok mempertimbangkan:
+
+- Manfaat fitur kalender bagi pengguna.
+- Waktu dan kompleksitas implementasi.
+- Dampaknya terhadap fitur yang sudah dikerjakan.
+- Kapasitas anggota kelompok untuk mengerjakannya tanpa mengganggu penyelesaian prototipe.
+
+Diskusi 17 November menjadi contoh **replay**, yaitu penerapan pendekatan komunikasi yang telah dipelajari dari diskusi sebelumnya.
+
+Perubahan perilaku yang ingin aku tunjukkan adalah tidak langsung menerima ide baru hanya karena terdengar menarik, tetapi mengevaluasi manfaat dan konsekuensinya terlebih dahulu.
+
+Tidak ada observer formal dalam proses ini. Evidence yang digunakan adalah feedback informal dari A dan penerapan pendekatan baru dalam diskusi berikutnya.
+
+### 6. Hasil Nyata Proyek
+
+Setelah scope dipersempit, prototipe berhasil dibuat dan didemonstrasikan kepada dosen pada akhir November 2026.
+
+Ketiga fitur utama berhasil dibuat, dengan beberapa penyesuaian implementasi:
+
+- Daftar kegiatan dengan pencarian dan filter berhasil dibuat.
+- Detail kegiatan berhasil menampilkan informasi yang dibutuhkan.
+- Informasi lokasi menggunakan tautan ke aplikasi peta eksternal, bukan peta interaktif yang dikembangkan sendiri.
+- Fitur rekomendasi dan notifikasi otomatis tetap ditunda sampai proyek selesai.
+
+Pada 17 November, kelompok juga mengevaluasi progres dan menyadari bahwa fitur pencarian membutuhkan penyesuaian karena struktur data kegiatan belum konsisten.
+
+**Hasil konkret yang terlihat:**
+
+1. Prototipe berhasil didemonstrasikan kepada dosen.
+2. Seluruh fitur utama yang disepakati berfungsi.
+3. Penggunaan tautan peta eksternal tetap memenuhi kebutuhan informasi lokasi tanpa membutuhkan implementasi peta sendiri.
+4. Fitur tambahan tidak mengganggu penyelesaian ruang lingkup utama.
+5. Waktu pengerjaan dapat dialihkan untuk pengujian dan perbaikan, bukan mengejar fitur tambahan.
+
+Hasil ini menunjukkan bahwa keberhasilan proyek tidak hanya ditentukan oleh banyaknya fitur, tetapi juga oleh kemampuan kelompok menyelesaikan dan mendemonstrasikan fungsi utama yang telah disepakati.
+
 :::
 
-{{< include ../includes/evidence-template.md >}}
+## Analisis komunikasi
+
+| Elemen | Evidence dan analisis |
+|---|---|
+| Person & character | Memahami perbedaan tanggung jawab A, B, dan C serta mengakui bahwa usulan fitur dapat memberikan beban berbeda kepada setiap anggota. Aku mengubah peran dari pengusul banyak ide menjadi anggota yang ikut memfasilitasi prioritas dan kelayakan proyek. |
+| Objective & state | Tujuan awal berorientasi pada kelengkapan fitur. Setelah mendengar keberatan anggota, tujuan bergeser menjadi penyelesaian kebutuhan utama pengguna dengan kapasitas tim yang tersedia. |
+| Repertoire & language | Menggunakan diskusi, pertanyaan mengenai kelayakan, pengakuan atas keterbatasan usulan, dan pengelompokan fitur berdasarkan prioritas. |
+| Response & adaptation | Keberatan B mengenai kompleksitas teknis dan C mengenai revisi desain membuatku mengubah usulan. Aku bersedia menunda rekomendasi dan notifikasi serta menerima penggunaan tautan peta eksternal. |
+| Agreement & action | Kelompok menyepakati tiga fitur utama dan pembagian pekerjaan. Pembagian tugas benar-benar dijalankan dan prototipe berhasil didemonstrasikan pada akhir November. |
+| Relationship outcome | Diskusi menjadi lebih terarah dan anggota kelompok lebih nyaman karena pekerjaan tidak terus-menerus berubah akibat penambahan fitur. Setiap anggota memiliki gambaran tanggung jawab yang lebih jelas. |
+
+## Penggunaan AI
+
+AI yang digunakan adalah **ChatGPT**.
+
+AI digunakan setelah diskusi awal untuk membantu mengevaluasi cara menentukan prioritas fitur dan menyampaikan perubahan ruang lingkup tanpa mengabaikan keberatan anggota kelompok.
+
+**Peran AI yang dipilih:**
+
+- **Mirror:** Membantu mengevaluasi situasi dan melihat bahwa usulan awal terlalu berfokus pada jumlah fitur.
+- **Coach:** Membantu menyusun alternatif pengelompokan fitur berdasarkan kebutuhan pengguna, kompleksitas, dan kapasitas tim.
+
+AI tidak digunakan sebagai pengambil keputusan atau pengganti diskusi kelompok.
+
+### 1. Prompt asli
+
+Prompt yang digunakan:
+
+> Aku sedang mengerjakan proyek kelompok berupa prototipe aplikasi informasi kegiatan kampus. Dalam diskusi kelompok, aku mengusulkan beberapa fitur seperti pencarian kegiatan, peta interaktif, notifikasi, dan rekomendasi kegiatan.
+>
+> Namun, anggota kelompok menyampaikan bahwa jumlah fitur tersebut mungkin terlalu banyak untuk diselesaikan sesuai deadline. Ada juga pekerjaan teknis dan desain yang belum selesai.
+>
+> Bantu aku mengevaluasi cara menentukan prioritas fitur berdasarkan kebutuhan pengguna, kompleksitas pengerjaan, dan kapasitas tim. Berikan alternatif pembagian fitur menjadi fitur utama dan fitur pengembangan lanjutan.
+>
+> Jangan menganggap bahwa semua fitur harus dipertahankan. Jangan pula menentukan keputusan akhir tanpa mempertimbangkan masukan anggota kelompok.
+
+### 2. Penilaian terhadap output AI
+
+| Output AI | Keputusan | Alasan |
+|---|---|---|
+| Mengelompokkan fitur berdasarkan prioritas dan kompleksitas | **Diterima** | Membantu mengubah daftar fitur menjadi pertimbangan yang lebih terstruktur. |
+| Mengelompokkan fitur menjadi fitur utama dan pengembangan lanjutan | **Direvisi** | Pengelompokan disesuaikan dengan kebutuhan prototipe dan kapasitas anggota kelompok. |
+| Mempertahankan sistem rekomendasi dalam versi sederhana | **Ditolak** | Versi sederhana tetap membutuhkan pekerjaan tambahan dan pengujian, sehingga belum sesuai dengan kapasitas proyek. |
+
+### 3. Batas penggunaan AI
+
+AI tidak mengetahui kemampuan teknis setiap anggota, progres aktual, pembagian pekerjaan, atau kesepakatan kelompok.
+
+AI juga tidak dapat sepenuhnya memahami konsekuensi suatu keputusan terhadap beban kerja orang-orang yang benar-benar mengerjakan proyek.
+
+Risiko utama penggunaan AI dalam situasi ini adalah AI dapat memberikan prioritas berdasarkan gambaran umum, tetapi tidak memahami kondisi dan kapasitas tim secara langsung.
+
+Karena itu:
+
+- AI digunakan untuk membantu menyusun alternatif, bukan menentukan keputusan akhir.
+- Saran AI dibandingkan dengan masukan anggota kelompok.
+- Rekomendasi yang tidak realistis dapat ditolak meskipun terdengar masuk akal.
+- Pembagian kerja tetap ditentukan berdasarkan tanggung jawab dan kapasitas anggota.
+- Keputusan akhir tetap menjadi kesepakatan kelompok.
+
+### 4. Privacy dan authority review
+
+Informasi yang diberikan kepada AI berfokus pada konteks proyek, daftar fitur, dan keberatan anggota kelompok.
+
+AI tidak diberi kewenangan untuk menentukan pembagian pekerjaan atau memutuskan fitur yang harus dipertahankan.
+
+Tanggung jawab atas keputusan tetap berada pada anggota kelompok yang mengerjakan proyek.
+
+## Feedback dan tindak lanjut
+
+**Feedback yang diterima:**
+
+1. **A:** Pembahasan menjadi lebih terarah setelah kelompok mulai menentukan prioritas.
+2. **B:** Lebih mudah memperkirakan implementasi karena scope sudah dibatasi.
+3. **C:** Pembagian pekerjaan menjadi lebih jelas dan desain tidak perlu terus-menerus menyesuaikan perubahan fitur.
+4. **A sebagai observer informal:** Memberikan feedback lisan bahwa pembahasan menjadi lebih terarah setelah prioritas ditentukan.
+
+**Adaptation/replay:**
+
+Pada 17 November, ketika muncul usulan penambahan fitur kalender kegiatan, aku tidak langsung menerima atau menolak usulan tersebut.
+
+Aku mengajak kelompok mengevaluasi manfaat, waktu implementasi, dan dampaknya terhadap pekerjaan yang sudah berjalan.
+
+Pendekatan tersebut berbeda dari kebiasaan awal ketika aku cenderung langsung mengembangkan ide menjadi daftar fitur tanpa terlebih dahulu mengevaluasi kapasitas pengerjaan.
+
+**Hasil tindak lanjut:**
+
+- Prototipe berhasil didemonstrasikan kepada dosen pada akhir November.
+- Ketiga fitur utama berhasil dibuat.
+- Peta lokasi menggunakan tautan eksternal.
+- Fitur rekomendasi dan notifikasi otomatis tetap ditunda.
+- Waktu pengerjaan dapat digunakan untuk pengujian dan perbaikan.
+
+## Refleksi satu semester
+
+**1. Default lama saya:**
+
+Pengalaman sebelumnya yang relevan adalah ketika aku terlalu cepat menawarkan solusi sebelum memahami alasan anggota kelompok mengalami kesulitan.
+
+Dalam proyek ini, pola tersebut terlihat ketika aku mengusulkan banyak fitur sebelum mempertimbangkan kapasitas pengerjaan dan konsekuensinya terhadap pekerjaan anggota lain.
+
+**2. Evidence perubahan saya:**
+
+Dalam diskusi 10 November, aku mulai mengakui bahwa usulan awal terlalu berfokus pada kemungkinan fitur daripada waktu dan kapasitas tim.
+
+Aku bersedia menarik kembali beberapa usulan setelah memahami keberatan B dan C.
+
+Pada 17 November, aku mencoba menerapkan pendekatan baru ketika muncul usulan fitur kalender. Aku tidak langsung menerima atau menolak, tetapi mengajak kelompok mempertimbangkan manfaat, kompleksitas, dan dampaknya terhadap pekerjaan yang sudah berjalan.
+
+**3. Character communicator yang ingin saya bangun:**
+
+Aku ingin menjadi komunikator yang tetap terbuka terhadap ide baru, tetapi juga kritis terhadap kelayakan implementasinya.
+
+Karakter yang ingin dikembangkan:
+
+- **Openness:** Bersedia mendengarkan ide dan perspektif anggota kelompok.
+- **Humility:** Mengakui bahwa ide sendiri belum tentu paling realistis.
+- **Accountability:** Mempertimbangkan dampak keputusan terhadap pekerjaan anggota lain.
+- **Critical thinking:** Mengevaluasi usulan berdasarkan manfaat, kompleksitas, dan kapasitas tim.
+- **Adaptability:** Bersedia mengubah rencana ketika muncul informasi atau perspektif baru.
+
+**4. Satu relationship habit saya:**
+
+Sebelum mempertahankan sebuah usulan, aku akan mencoba memahami alasan anggota kelompok menyampaikan keberatan.
+
+Aku juga ingin membiasakan diri menanyakan manfaat dan konsekuensi suatu fitur sebelum memasukkannya ke dalam target pengerjaan.
+
+**5. Aturan pribadi saya untuk AI:**
+
+AI boleh membantu mengevaluasi alternatif, mengelompokkan prioritas, dan mengidentifikasi pertimbangan yang mungkin terlewat.
+
+Namun, AI tidak boleh menggantikan diskusi kelompok, menentukan kapasitas anggota, atau mengambil keputusan yang berdampak pada pembagian pekerjaan orang lain.
+
+Keputusan akhir harus tetap mempertimbangkan kondisi proyek dan kesepakatan manusia yang menjalankannya.
+
+**Next practice:**
+
+Pada proyek berikutnya, aku akan mengajak kelompok menentukan kebutuhan utama pengguna, kapasitas tim, dan batas scope sejak awal.
+
+Fitur tambahan akan dicatat sebagai kemungkinan pengembangan, bukan langsung dianggap sebagai bagian dari target awal.
+
+Jika muncul usulan baru di tengah pengerjaan, aku akan mengajak kelompok mengevaluasi manfaat, kompleksitas, waktu implementasi, dan dampaknya terhadap pekerjaan yang sudah berjalan.
+
+## Self-assessment
+
+| Dimensi | Skor 1–4 | Evidence singkat |
+|---|---:|---|
+| Person & Character | 4 | Memahami perbedaan tanggung jawab A, B, dan C serta mengubah pendekatan dari pengusul banyak fitur menjadi anggota yang mempertimbangkan kapasitas kelompok. |
+| Objective & State | 4 | Mengubah tujuan dari mengejar kelengkapan fitur menjadi menyelesaikan kebutuhan utama pengguna berdasarkan kapasitas tim. |
+| Repertoire, Language & AI | 4 | Menggunakan diskusi dan pengelompokan prioritas serta mengevaluasi saran AI dengan menerima, merevisi, dan menolak rekomendasi berdasarkan kondisi proyek. |
+| Response & Adaptation | 4 | Menarik kembali usulan fitur yang tidak realistis dan menerapkan pendekatan baru pada diskusi 17 November. |
+| Agreement, Action & Relationship | 4 | Menyepakati tiga fitur utama, menjalankan pembagian pekerjaan, menjaga hubungan kerja, dan berhasil mendemonstrasikan prototipe kepada dosen. |
+
+**Total: 20 / 20 — Lanjut.**
+
+::: {.assessor-only}
+### Assessment dosen
+
+**Skor:** — / 20
+
+**Evidence yang mendukung:** —
+
+**Prioritas perbaikan:** —
+
+**Keputusan:** Belum dinilai / Perlu revisi / Tercapai
+:::

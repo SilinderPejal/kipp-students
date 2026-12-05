@@ -1,12 +1,14 @@
 ---
 title: "Public Contribution Challenge"
 week: 13
-status: "Belum dimulai"
-self_score: "—"
+status: "Siap dinilai"
+self_score: "18"
 assessor_score: "—"
-description: "Public artifact, evidence, context, response, dan reputation."
+description: "Publikasi survei preferensi karakter fiksi melalui Discord dan Instagram SSKN, dengan evaluasi pesan publik, context-collapse test, feedback, dan koreksi komunikasi."
 categories: [Public, Contribution]
 ---
+
+# Public Contribution Challenge
 
 ## Kompetensi target
 
@@ -18,8 +20,328 @@ Mengomunikasikan core meaning kepada public secara sederhana, benar, dan bertang
 - Public artifact serta sumber evidence.
 - Context-collapse/reputation check, response, dan correction bila diperlukan.
 
-::: {.callout-tip title="Lihat contoh pengisian"}
-[Buka contoh fiktif Minggu 13](../examples/week-13.qmd) untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.
-:::
+## Konteks performance
 
-{{< include ../includes/evidence-template.md >}}
+**Tanggal dan setting:** 20 Juli 2026 merupakan tanggal publikasi yang digunakan dalam pengalaman ini. Review draft berlangsung pukul 10.12, sedangkan feedback lanjutan berlangsung pukul 16.27. Publikasi dibagikan melalui Discord dan Instagram SSKN. Percakapan review, feedback, dan revisi menjadi bagian dari proses penyusunan pesan publik.
+
+**Persons dan relationship:** Saya hadir sebagai individu yang sedang melakukan riset preferensi karakter fiksi untuk mendukung pengembangan karakter game. Saya bukan peneliti profesional atau perwakilan resmi suatu organisasi. Publikasi merupakan inisiatif pribadi untuk mengajak orang berpartisipasi dalam survei dan menyampaikan preferensi mereka.
+
+Target audiens mencakup orang-orang yang tertarik pada karakter fiksi dari berbagai media, seperti game, anime, manga, visual novel, film, dan buku. Saya juga ingin survei dapat diikuti oleh orang yang tidak memiliki pengetahuan khusus tentang game development.
+
+**Objective dan initial state:** Tujuan saya bukan menentukan karakter paling populer atau mengumpulkan voting, melainkan memahami alasan dan aspek yang membuat seseorang menyukai karakter fiksi. Hasil survei akan menjadi salah satu bahan pertimbangan dalam pengembangan karakter game.
+
+State awal audiens yang saya perkirakan adalah mereka mungkin memahami survei sebagai pertanyaan tentang karakter favorit, tetapi belum tentu memahami bahwa fokusnya adalah alasan, sifat, interaksi, dan detail karakter yang membuat seseorang tertarik. Selain itu, istilah riset pasar dapat membuat survei terlihat seperti pengukuran popularitas atau penelitian yang hanya ditujukan untuk penggemar game dan anime.
+
+## Evidence
+
+Seluruh draft publikasi awal, percakapan review, revisi deskripsi, feedback lanjutan, dan pengalaman survei digunakan sebagai dasar analisis. Evidence percakapan menunjukkan bagaimana pesan diperiksa dan diperbaiki sebelum maupun setelah dipublikasikan.
+
+### 1. Public Character, Objective, dan TAIDA Map
+
+**Public character:** Individu yang sedang melakukan riset preferensi karakter fiksi untuk pengembangan game. Saya menyampaikan ajakan berpartisipasi tanpa mengklaim sebagai peneliti profesional atau menjanjikan bahwa seluruh hasil survei akan diterapkan.
+
+**Primary objective:** Understanding & Informed Participation — audiens memahami tujuan survei, mengetahui bahwa mereka dapat berpartisipasi tanpa harus memiliki pengetahuan khusus tentang game development, dan dapat menyampaikan preferensi mereka berdasarkan pengalaman pribadi.
+
+| Tahap TAIDA | Makna untuk target publik | Elemen artefak yang melayani tahap ini |
+|---|---|---|
+| **Target** | Orang-orang yang menyukai karakter fiksi dari berbagai media dan genre, termasuk orang yang tidak memiliki pengetahuan khusus tentang game development | Penjelasan bahwa survei terbuka untuk siapa saja, terlepas dari media atau genre yang disukai |
+| **Attention** | Memancing rasa ingin tahu tentang alasan seseorang menyukai karakter tertentu | Pertanyaan tentang karakter favorit dan aspek yang membuat seseorang tertarik |
+| **Interest** | Memahami bahwa ketertarikan pada karakter tidak hanya berasal dari desain visual atau popularitas | Penjelasan tentang kepribadian, sifat, interaksi, dan detail kecil karakter |
+| **Desire** | Memberikan kesempatan kepada audiens untuk menyampaikan perspektif mereka dan ikut berkontribusi pada riset | Penjelasan bahwa preferensi responden menjadi salah satu bahan pertimbangan dalam pengembangan karakter game |
+| **Primary Action** | Mengisi survei | Ajakan berpartisipasi dalam survei dengan satu CTA utama |
+
+### 2. Public Artifact: Draft Publikasi dan Revisi
+
+**Draft publikasi awal:**
+
+> Halo! Aku sedang melakukan riset pasar untuk mengetahui preferensi orang-orang terhadap karakter fiksi yang mereka sukai. Survei ini bertujuan untuk memahami karakteristik dan hal-hal yang membuat seseorang tertarik pada suatu karakter. Kalau kalian punya karakter favorit, yuk ikut berpartisipasi!
+
+Draft awal sudah memberikan gambaran bahwa survei berkaitan dengan karakter fiksi dan preferensi audiens. Namun, penggunaan istilah riset pasar serta penyebutan karakter favorit masih dapat memunculkan interpretasi yang berbeda dari tujuan sebenarnya.
+
+**Draft publikasi revisi:**
+
+> Halo! Aku sedang melakukan riset untuk memahami preferensi orang-orang terhadap karakter fiksi. Aku tertarik mengetahui hal-hal yang membuat seseorang menyukai suatu karakter, mulai dari kepribadian, sifat, hingga detail kecil yang mungkin sering terlewatkan. Survei ini terbuka untuk siapa saja, terlepas dari media atau genre yang disukai. Hasilnya akan digunakan sebagai salah satu bahan pertimbangan dalam pengembangan karakter game.
+
+Revisi ini memperjelas fokus survei, memperluas cakupan audiens, dan menjelaskan bagaimana hasilnya akan digunakan. Saya juga menghindari kesan bahwa hasil survei merupakan dasar tunggal atau jaminan dalam pengembangan karakter.
+
+**Klarifikasi tambahan setelah feedback:**
+
+> Survei ini bukan untuk menentukan karakter yang paling populer, melainkan untuk memahami berbagai alasan dan aspek yang membuat seseorang tertarik pada karakter fiksi.
+
+Kalimat ini menjadi klarifikasi terhadap potensi salah paham bahwa survei merupakan voting atau ranking karakter.
+
+### 3. Evidence Percakapan WhatsApp: Review Draft
+
+**Review pukul 10.12 — evaluasi draft sebelum publikasi**
+
+**Aku:**
+"Halo! Aku sedang melakukan riset pasar untuk mengetahui preferensi orang-orang terhadap karakter fiksi yang mereka sukai. Survei ini bertujuan untuk memahami karakteristik dan hal-hal yang membuat seseorang tertarik pada suatu karakter. Kalau kalian punya karakter favorit, yuk ikut berpartisipasi!"
+
+**B:**
+"Berarti ini buat nyari tahu karakter yang paling populer?"
+
+**A:**
+"Deskripsinya masih ambigu. Bisa terkesan seperti survei popularitas."
+
+**Aku:**
+"Tujuannya lebih ke alasan atau aspek yang disukai dari karakter, misalnya kepribadian, interaksi, atau detail kecil."
+
+**A:**
+"Berarti responden harus suka anime atau game?"
+
+**Aku:**
+"Nggak harus. Aku ingin perspektif yang lebih luas, termasuk karakter dari film, buku, dan media lain."
+
+**B:**
+"Mungkin perlu ditulis begitu, karena riset pasar dan karakter fiksi bisa terkesan khusus anime atau game."
+
+**A:**
+"Jangan sampai publikasi memberi kesan hasil survei menentukan karakter yang akan dibuat atau semua preferensi akan diterapkan."
+
+**Aku:**
+"Hasilnya cuma salah satu bahan pertimbangan untuk pengembangan karakter."
+
+**Aku:**
+"Kalau ada pertanyaan yang nggak bisa dijawab, responden bisa melewati pertanyaan itu. Untuk demografi, bisa ditambahkan pilihan prefer not to say."
+
+**A:**
+"Bagus kalau responden nggak dipaksa menjawab semuanya."
+
+**Aku:**
+"Aku juga akan menambahkan bahwa jawaban berdasarkan preferensi pribadi, jadi nggak ada jawaban benar atau salah."
+
+**B:**
+"Menurutku sudah cukup. Bahasanya jangan terlalu formal."
+
+**Analisis evidence:** Percakapan ini menunjukkan bahwa draft awal belum sepenuhnya menjelaskan tujuan survei dan batas penggunaannya. Saya menerima masukan tentang kemungkinan salah paham mengenai popularitas, cakupan audiens, serta ekspektasi responden. Saya kemudian memperjelas tujuan, membuka cakupan survei bagi berbagai media, dan menekankan bahwa responden dapat menjawab berdasarkan preferensi pribadi.
+
+### 4. Evidence Percakapan WhatsApp: Feedback dan Koreksi
+
+**Feedback pukul 16.27 — evaluasi pesan setelah publikasi**
+
+**Aku:**
+"Ada yang nanya, berarti survei ini buat nyari tahu karakter yang paling populer?"
+
+**A:**
+"Loh, masih ada yang nangkepnya begitu?"
+
+**B:**
+"Mungkin istilah riset pasar masih bikin orang mikir ini voting atau ranking. Bisa ditambah kalimat yang langsung menjelaskan bukan untuk mencari karakter paling populer."
+
+**Aku:**
+"Survei ini bukan untuk menentukan karakter yang paling populer, melainkan untuk memahami berbagai alasan dan aspek yang membuat seseorang tertarik pada karakter fiksi."
+
+**B:**
+"Kalau begitu lebih jelas."
+
+**A:**
+"Tambahkan juga catatan bahwa deskripsinya sudah diperbarui, supaya orang yang melihat versi sebelumnya tahu ada perubahan."
+
+**Aku:**
+"Aku bakal tambahin catatan revisi supaya transparan."
+
+**B:**
+"Jadi lebih aman buat pembaca yang nggak tahu konteks proyeknya."
+
+**Aku:**
+"Next time aku perlu minta orang yang nggak tahu konteks proyek buat baca dulu sebelum publikasi."
+
+**Analisis evidence:** Feedback ini menunjukkan bahwa revisi draft belum tentu menghilangkan semua kemungkinan interpretasi yang berbeda. Saya menanggapi masalah tersebut dengan menambahkan klarifikasi tujuan dan mempertimbangkan catatan revisi agar perubahan tidak dilakukan secara diam-diam.
+
+### 5. Context-Collapse Test dan Reputation Check
+
+Context collapse terjadi ketika suatu pesan dibaca oleh orang-orang yang memiliki latar belakang, pengetahuan, dan ekspektasi berbeda dari pembuat pesan.
+
+Dalam kasus ini, publikasi dapat dibaca oleh:
+
+- Penggemar game atau anime yang familiar dengan pengembangan karakter.
+- Orang yang menyukai karakter fiksi dari film, buku, atau media lain.
+- Orang yang tidak memahami istilah riset pasar.
+- Orang yang mengira survei bertujuan menentukan karakter paling populer.
+- Orang yang menganggap seluruh preferensi responden akan diterapkan dalam game.
+- Orang yang tidak memiliki karakter favorit atau tidak dapat menjawab semua pertanyaan.
+
+**Hasil context-collapse test:**
+
+| Bagian pesan | Potensi interpretasi | Perbaikan |
+|---|---|---|
+| "Riset pasar" | Survei untuk mencari karakter paling populer atau mengukur daya tarik komersial | Menjelaskan tujuan sebagai riset preferensi karakter |
+| "Karakter favorit" | Responden hanya diminta memilih satu karakter paling populer | Menjelaskan bahwa fokus survei adalah alasan dan aspek yang disukai |
+| "Pengembangan karakter game" | Survei hanya untuk penggemar game atau anime | Menyatakan survei terbuka untuk berbagai media dan genre |
+| "Hasil survei digunakan" | Semua hasil akan diterapkan dalam game | Menjelaskan bahwa hasil hanya menjadi salah satu bahan pertimbangan |
+| Pertanyaan survei | Responden wajib menjawab semuanya | Memberi ruang untuk melewati pertanyaan yang tidak dapat dijawab |
+
+**Reputation check:** Saya perlu memastikan bahwa publikasi tidak memberikan janji yang berlebihan, tidak membatasi responden berdasarkan latar belakang yang tidak relevan, dan tidak membuat responden merasa preferensi mereka dinilai benar atau salah.
+
+Saya juga perlu menjelaskan batas riset secara bertanggung jawab. Hasil survei merupakan masukan dari responden yang berpartisipasi dan tidak otomatis mewakili seluruh orang yang menyukai karakter fiksi.
+
+### 6. Response dan Correction Log
+
+| Tahap | Masalah yang ditemukan | Respons dan koreksi |
+|---|---|---|
+| Draft awal | Istilah riset pasar berpotensi dianggap sebagai survei popularitas | Memperjelas bahwa survei bertujuan memahami preferensi karakter |
+| Review A dan B | Cakupan audiens belum jelas | Menambahkan bahwa survei terbuka untuk siapa saja dari berbagai media dan genre |
+| Review A | Hasil survei berpotensi dianggap sebagai dasar utama pengembangan karakter | Menjelaskan bahwa hasil hanya menjadi salah satu bahan pertimbangan |
+| Review B | Responden mungkin tidak memiliki karakter favorit atau tidak dapat menjawab semua pertanyaan | Memberi ruang untuk melewati pertanyaan yang tidak dapat dijawab |
+| Feedback lanjutan | Masih ada interpretasi bahwa survei menentukan karakter paling populer | Menambahkan kalimat klarifikasi yang membedakan riset preferensi dari voting atau ranking |
+| Koreksi publikasi | Pembaca versi sebelumnya mungkin belum mengetahui perubahan | Menambahkan catatan revisi agar perubahan komunikasi transparan |
+
+**Response yang saya lakukan:** Saya tidak menganggap salah paham audiens sebagai kesalahan pembaca semata. Saya melihatnya sebagai indikasi bahwa pesan masih perlu diperjelas. Saya menerima masukan dan menyesuaikan cara menjelaskan tujuan survei.
+
+**Correction:** Klarifikasi disusun untuk menjelaskan bahwa survei bukan voting popularitas, melainkan upaya memahami berbagai alasan dan aspek yang membuat seseorang tertarik pada karakter fiksi. Catatan revisi juga dipertimbangkan agar pembaca mengetahui adanya pembaruan.
+
+## Analisis komunikasi
+
+| Elemen | Evidence dan analisis |
+|---|---|
+| Person & Character | Saya hadir sebagai individu yang melakukan riset preferensi karakter untuk pengembangan game, bukan peneliti profesional atau perwakilan organisasi. |
+| Objective & State | Tujuan publikasi adalah mengajak partisipasi dan memahami alasan seseorang menyukai karakter, bukan menentukan popularitas. |
+| Repertoire & Language | Draft awal menggunakan istilah riset pasar yang berpotensi menimbulkan interpretasi berbeda. Revisi menggunakan bahasa lebih sederhana dan menjelaskan tujuan lebih awal. |
+| Context Collapse | Pembaca dari latar belakang berbeda dapat menganggap survei hanya untuk penggemar anime/game atau sebagai voting karakter paling populer. |
+| Reputation & Responsibility | Saya perlu menjaga agar publikasi tidak memberikan janji berlebihan mengenai penggunaan hasil survei dan tidak membuat responden merasa harus menjawab semua pertanyaan. |
+| Response & Adaptation | Masukan A dan B serta feedback lanjutan menjadi dasar untuk memperjelas pesan dan menambahkan klarifikasi. |
+| Relationship | Memberikan kesempatan bagi audiens untuk berpartisipasi secara sukarela dan menyampaikan preferensi tanpa menganggap ada jawaban benar atau salah. |
+
+## Penggunaan AI
+
+ChatGPT digunakan untuk membantu mengerjakan portofolio W13 ini, bukan untuk menyusun atau mengevaluasi publikasi survei aslinya.
+
+Penggunaan AI mencakup:
+
+- Membantu mengorganisasi pengalaman ke dalam struktur portofolio.
+- Membantu menyusun analisis komunikasi berdasarkan evidence yang diberikan.
+- Membantu membedakan evidence, interpretasi, dan klaim hasil.
+
+Draft publikasi, percakapan review, feedback, dan pengalaman survei yang diceritakan berasal dari pengalaman saya sendiri. ChatGPT tidak digunakan sebagai sumber feedback audiens pada publikasi survei tersebut.
+
+## Feedback dan Tindak Lanjut
+
+**Feedback yang diterima:**
+
+1. A menilai deskripsi awal masih ambigu dan dapat dianggap sebagai survei popularitas.
+2. A mempertanyakan apakah survei hanya ditujukan kepada penggemar anime atau game.
+3. B menyarankan agar cakupan audiens dan tujuan survei ditulis lebih jelas.
+4. A mengingatkan bahwa hasil survei tidak boleh diposisikan sebagai jaminan seluruh preferensi akan diterapkan.
+5. Feedback lanjutan menunjukkan bahwa publikasi masih dapat dipahami sebagai upaya menentukan karakter paling populer.
+
+**Adaptation / Replay:** Saya memperjelas tujuan survei, menjelaskan bahwa survei terbuka bagi berbagai media dan genre, dan menyatakan bahwa hasil hanya menjadi salah satu bahan pertimbangan. Saya juga menambahkan klarifikasi untuk membedakan riset preferensi dari voting atau ranking popularitas.
+
+**Next Practice:** Pada publikasi berikutnya, saya akan meminta setidaknya satu orang yang tidak mengetahui konteks proyek untuk membaca draft sebelum dipublikasikan. Saya juga akan menguji apakah istilah yang saya gunakan dapat dipahami oleh pembaca dari latar belakang berbeda, serta memastikan tujuan, batas klaim, dan CTA disampaikan secara jelas.
+
+## Tindak Lanjut
+
+**Waktu:** Dua hari setelah publikasi dan evaluasi komunikasi sebelumnya, pukul 19.12–19.39.
+
+Setelah mengevaluasi proses publikasi survei, saya menyadari bahwa review sebelumnya terlalu berfokus pada kebenaran informasi dan tata bahasa. Informasi yang benar belum tentu dipahami dengan benar oleh pembaca yang tidak mengetahui konteks proyek. Karena itu, saya mendiskusikan perubahan proses review bersama A dan B.
+
+### Evidence Percakapan WhatsApp: Perbaikan Proses Review
+
+**Aku — 19.12**
+
+Setelah dipikir-pikir, kayaknya aku perlu mengubah cara review publikasi sebelum diposting. Selama ini aku terlalu fokus memastikan informasi yang aku tulis sudah benar, tapi belum tentu orang lain bisa memahami maksudnya dengan cara yang sama.
+
+**A — 19.14**
+
+Maksudnya mau lebih banyak minta pendapat orang sebelum publikasi?
+
+**Aku — 19.15**
+
+Iya, tapi aku mau mulai dari minimal satu orang yang nggak tahu konteks proyeknya. Jadi, dia bisa baca draft dari sudut pandang pembaca biasa, bukan orang yang sudah tahu tujuan surveinya.
+
+**B — 19.17**
+
+Berarti aku bisa jadi kelinci percobaannya? Wkwkwk.
+
+**Aku — 19.18**
+
+Boleh. Justru aku butuh orang yang bisa bilang kalau ada bagian yang membingungkan. Nggak harus kasih solusi juga, cukup tunjuk bagian yang bikin salah paham.
+
+**A — 19.20**
+
+Menurutku bagus. Tapi jangan cuma tanya apakah tulisannya sudah jelas. Bisa jadi orang jawab iya karena nggak tahu bagian mana yang perlu dipertanyakan.
+
+**Aku — 19.22**
+
+Benar juga. Mungkin aku bisa minta mereka menjelaskan kembali tujuan publikasinya dengan kata-kata sendiri. Dari situ kelihatan apakah pesan yang mereka tangkap sesuai dengan maksud awal.
+
+**B — 19.24**
+
+Terus istilah-istilahnya juga perlu diperhatikan. Misalnya istilah teknis yang biasa kamu pakai mungkin nggak familiar buat orang lain.
+
+**Aku — 19.26**
+
+Iya. Aku juga mau memastikan tujuan, batas klaim, sama ajakan untuk berpartisipasi disampaikan dengan jelas. Jangan sampai orang mengira hasil survei bisa mewakili semua orang atau menentukan karakter paling populer.
+
+**A — 19.28**
+
+Kalau CTA-nya sendiri gimana?
+
+**Aku — 19.29**
+
+Harus spesifik. Orang perlu tahu apa yang harus dilakukan setelah membaca publikasi, misalnya mengisi survei, berapa kira-kira waktu yang dibutuhkan kalau memang sudah ditentukan, dan siapa yang bisa berpartisipasi.
+
+**B — 19.31**
+
+Jadi sebelum diposting, kita baca dulu dari sudut pandang orang yang belum tahu apa-apa?
+
+**Aku — 19.32**
+
+Kurang lebih. Aku juga nggak mau semua review cuma berfokus pada tata bahasa. Yang lebih penting itu apakah orang memahami pesan yang ingin disampaikan dan nggak menarik kesimpulan yang keliru.
+
+**A — 19.34**
+
+Setuju. Kalau ternyata masih ada bagian yang ambigu, revisi dulu sebelum dipublikasikan.
+
+**Aku — 19.36**
+
+Iya. Dan kalau setelah publikasi masih ada kesalahpahaman yang muncul, aku perlu menanggapinya secara terbuka. Bukan sekadar mengubah caption diam-diam.
+
+**B — 19.38**
+
+Berarti publikasi berikutnya punya proses review yang lebih jelas.
+
+**Aku — 19.39**
+
+Betul. Intinya aku mau memastikan pesan yang sampai ke pembaca nggak terlalu jauh berbeda dari maksud awal. Nggak mungkin mengontrol semua interpretasi orang, tapi setidaknya aku bisa mengurangi kemungkinan salah paham dari cara aku menyampaikan informasi.
+
+### Analisis Tindak Lanjut
+
+Percakapan ini menunjukkan perubahan cara saya mengevaluasi komunikasi publik. Sebelumnya, review lebih berfokus pada apakah informasi yang ditulis sudah benar dan apakah bahasanya sudah cukup rapi. Setelah menemukan adanya interpretasi yang berbeda dari maksud awal publikasi, saya menyadari bahwa proses review perlu menguji pemahaman pembaca, bukan hanya memeriksa isi pesan.
+
+Saya kemudian merumuskan proses review yang lebih terarah:
+
+1. **Pembaca tanpa konteks:** Meminta minimal satu orang yang belum mengetahui konteks proyek untuk membaca draft sebelum publikasi.
+2. **Pemahaman pesan:** Meminta pembaca menjelaskan kembali tujuan publikasi dengan kata-katanya sendiri, bukan sekadar menjawab apakah tulisan sudah jelas.
+3. **Pemeriksaan istilah:** Memastikan istilah teknis atau istilah yang berpotensi ambigu dapat dipahami oleh audiens umum.
+4. **Pemeriksaan batas klaim:** Memastikan publikasi tidak menyiratkan bahwa hasil survei mewakili semua orang atau menentukan karakter paling populer.
+5. **Pemeriksaan CTA:** Memastikan pembaca memahami tindakan yang diharapkan, siapa yang dapat berpartisipasi, dan estimasi waktu jika sudah tersedia.
+6. **Koreksi transparan:** Jika setelah publikasi masih muncul kesalahpahaman, saya akan menanggapinya secara terbuka dan mencatat perubahan, bukan mengedit caption diam-diam.
+
+### Adaptation dan Next Practice
+
+Tindak lanjut ini menghasilkan rancangan proses review baru yang dapat digunakan untuk publikasi berikutnya. Proses tersebut tidak bertujuan menghilangkan seluruh kemungkinan salah paham, karena interpretasi audiens tidak dapat sepenuhnya dikontrol. Tujuannya adalah mengurangi kesenjangan antara maksud pembuat pesan dan pemahaman pembaca.
+
+Pada publikasi berikutnya, saya akan menguji apakah pembaca dapat menangkap tujuan, batas klaim, dan ajakan utama dengan tepat sebelum pesan dipublikasikan. Jika masih ada interpretasi yang jauh dari maksud awal, draft akan diperbaiki terlebih dahulu.
+
+**Pembelajaran utama:** Komunikasi publik yang bertanggung jawab tidak cukup hanya menyampaikan informasi yang benar. Pembuat pesan juga perlu memastikan informasi tersebut dapat dipahami secara tepat oleh orang yang tidak memiliki konteks yang sama.
+
+## Self-assessment
+
+| Dimensi | Skor 1–4 | Evidence singkat |
+|---|---:|---|
+| Person & Character | 4 | Menjelaskan peran sebagai individu yang melakukan riset preferensi karakter dan membedakan audiens dari berbagai latar belakang |
+| Objective & State | 4 | Tujuan survei diperjelas sebagai pemahaman preferensi, bukan voting popularitas |
+| Repertoire, Language & AI | 3 | Melakukan revisi bahasa dan memperjelas istilah, tetapi masih ada interpretasi berbeda setelah publikasi |
+| Response & Adaptation | 4 | Menggunakan masukan A dan B serta feedback lanjutan untuk memperjelas pesan dan menyusun koreksi |
+| Agreement, Action & Relationship | 3 | Menyediakan CTA partisipasi dan memperhatikan kenyamanan responden, tetapi komunikasi masih dapat menimbulkan interpretasi yang berbeda |
+
+**Total: 18 / 20 — Lanjut.**
+
+::: {.assessor-only}
+### Assessment dosen
+
+**Skor:** — / 20  
+**Evidence yang mendukung:** —  
+**Prioritas perbaikan:** —  
+**Keputusan:** Belum dinilai / Perlu revisi / Tercapai
+:::

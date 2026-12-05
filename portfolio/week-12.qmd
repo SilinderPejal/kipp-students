@@ -1,25 +1,278 @@
 ---
 title: "Community Communication Challenge"
 week: 12
-status: "Belum dimulai"
-self_score: "—"
+status: "Siap dinilai"
+self_score: "20"
 assessor_score: "—"
-description: "Framing, deliberation, sufficient agreement, dan collective action."
+description: "Deliberasi pengelolaan komunitas Discord mengenai kebebasan berekspresi, kenyamanan anggota, aturan moderasi, safeguards, dan evaluasi penerapan aturan."
 categories: [Community, Deliberation]
 ---
 
 ## Kompetensi target
 
-Memfasilitasi community communication melintasi perbedaan dan power menuju action yang layak.
+Memfasilitasi community communication melintasi perbedaan kepentingan dan power menuju action yang layak.
 
 ## Evidence wajib
 
 - Community person map dan fact/story/value/position.
 - Sedikitnya tiga frames dan lima options.
-- Deliberation evidence, safeguard, action, dan review plan.
+- Deliberation evidence, safeguards, action, dan review plan.
 
-::: {.callout-tip title="Lihat contoh pengisian"}
-[Buka contoh fiktif Minggu 12](../examples/week-12.qmd) untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.
+## Konteks performance
+
+**Tanggal dan setting:** Diskusi berlangsung pada **9 Maret 2026 melalui Discord**, dalam pembahasan mengenai pengelolaan sebuah komunitas online. Diskusi dilakukan sekitar pukul 19.32–20.29. Pembahasan berfokus pada permasalahan interaksi antaranggota, batas kebebasan berekspresi, serta bagaimana pengurus sebaiknya menangani konflik dan keluhan.
+
+**Persons dan relationship:** Komunitas online dengan anggota yang memiliki ketertarikan dan gaya berinteraksi beragam. Pihak utama yang terlibat dalam deliberasi:
+
+- **A** — Administrator sekaligus pengelola komunitas. Memiliki otoritas untuk menyusun aturan, memberikan peringatan, dan mengambil tindakan moderasi.
+- **B** — Anggota yang cukup aktif dalam diskusi komunitas. Mengutamakan kebebasan berekspresi dan khawatir aturan terlalu ketat akan membuat anggota takut berbicara.
+- **Aku** — Anggota yang aktif menyampaikan pendapat dan mencoba mencari alternatif penyelesaian. Tidak memiliki otoritas formal untuk menentukan aturan, tetapi berusaha mengarahkan diskusi agar tidak hanya berfokus pada dua posisi yang bertentangan.
+- **Anggota yang merasa tidak nyaman** — Pihak yang terdampak oleh interaksi yang terlalu personal atau perdebatan yang berlangsung terlalu jauh. Tidak semua dari mereka terlibat langsung dalam diskusi.
+- **Anggota yang memilih diam** — Pihak yang mungkin memiliki keberatan tetapi tidak merasa nyaman menyampaikannya secara terbuka. Posisi mereka menjadi salah satu perspektif yang aku coba bawa ke dalam deliberasi.
+
+**Objective dan initial state:** Permasalahan muncul ketika beberapa diskusi di server mulai berubah menjadi perdebatan yang dianggap terlalu personal oleh sebagian anggota. Ada anggota yang merasa kurang nyaman, tetapi ada pula anggota yang menganggap bahwa perbedaan pendapat dan perdebatan merupakan hal normal dalam komunitas.
+
+A ingin memperketat aturan agar konflik dapat ditangani lebih cepat dan jelas. B khawatir aturan terlalu ketat akan membatasi kebebasan anggota dan membuat server menjadi sepi. Aku mencoba menemukan solusi yang tidak harus memilih salah satu pendekatan secara ekstrem.
+
+Objective-ku adalah membantu menemukan kesepakatan mengenai aturan moderasi yang lebih jelas dan adil, tanpa mengorbankan kebebasan berekspresi. Aku juga ingin memastikan bahwa anggota yang merasa tidak nyaman memiliki jalur untuk menyampaikan keluhan, sementara anggota yang dilaporkan tetap mendapat perlindungan dari tindakan yang tidak adil.
+
+## Evidence
+
+Seluruh evidence deliberasi berasal dari percakapan Discord pada 12 Oktober 2025 pukul 19.32–20.29. Kontribusiku dalam diskusi meliputi mempertanyakan framing awal, membedakan kritik dengan serangan personal, mengangkat perspektif anggota yang memilih diam, menyusun alternatif moderasi, serta mengusulkan safeguards dan evaluasi penerapan aturan.
+
+### 1. Community Person Map — Fact, Story, Value, dan Position
+
+| Person | Fact yang dibawa | Story / Interpretation | Value utama | Position awal |
+|---|---|---|---|---|
+| **A** (administrator) | Beberapa diskusi terakhir mulai dianggap kelewatan dan ada anggota yang merasa tidak nyaman | "Kalau nggak ada aturan yang tegas, admin juga bakal kesulitan menangani masalah" | Ketertiban, keamanan, dan tanggung jawab pengurus | Memperketat aturan server dan memastikan tindakan moderasi dapat dilakukan dengan jelas |
+| **B** (anggota aktif) | Komunitas terdiri dari orang-orang dengan pendapat berbeda dan perdebatan bisa muncul secara alami | "Kalau aturan terlalu ketat, nanti orang malah takut ngomong. Akhirnya server jadi sepi" | Kebebasan berekspresi dan interaksi yang fleksibel | Tidak ingin semua perdebatan dianggap sebagai masalah yang membutuhkan intervensi admin |
+| **Aku** (anggota aktif dalam deliberasi) | Ada perdebatan, keluhan mengenai komentar yang dianggap personal, dan anggota yang merasa tidak nyaman | "Masalahnya mungkin bukan sekadar perbedaan pendapat, tetapi cara orang menyampaikan pendapat dan bagaimana aturan diterapkan" | Keadilan, kebebasan, transparansi, dan perlindungan anggota | Memperjelas aturan dan prosedur moderasi tanpa membatasi kritik secara berlebihan |
+| **Anggota yang merasa tidak nyaman** | Beberapa anggota merasa interaksi tertentu sudah melewati batas | "Kalau suasana diskusi terus seperti ini, mungkin lebih baik tidak ikut berinteraksi" | Kenyamanan, keamanan, dan rasa dihargai | Membutuhkan lingkungan yang tidak membuat mereka merasa diserang atau terpaksa menghadapi konflik |
+| **Anggota yang memilih diam** | Tidak semua anggota menyampaikan keberatan secara terbuka | "Mungkin menyampaikan pendapat tidak akan mengubah keadaan atau justru membuat konflik semakin besar" | Kesempatan berpartisipasi dan rasa aman | Belum tentu memiliki posisi yang jelas; perlu ruang untuk menyampaikan keluhan tanpa harus terlibat dalam perdebatan publik |
+
+Menurutku, pemetaan ini penting karena komunitas tidak bisa dianggap hanya terdiri dari dua kelompok, yaitu pihak yang ingin aturan ketat dan pihak yang ingin kebebasan. Ada pula anggota yang mungkin tidak ingin terlibat dalam perdebatan, tetapi tetap terdampak oleh keputusan yang dibuat.
+
+### 2. Tiga Frames yang Diuji Bersama
+
+1. **Frame Ketertiban dan Perlindungan Anggota**
+
+   Fokus pada kebutuhan untuk mencegah konflik, memberikan batas yang jelas, dan memastikan administrator dapat menangani perilaku yang merugikan anggota.
+
+   Frame ini paling dekat dengan pandangan A. Kelemahannya adalah apabila aturan terlalu ketat atau indikator pelanggaran terlalu subjektif, anggota dapat merasa takut menyampaikan pendapat dan kritik yang sebenarnya wajar bisa dianggap sebagai pelanggaran.
+
+2. **Frame Kebebasan Berekspresi dan Interaksi Fleksibel**
+
+   Fokus pada hak anggota untuk menyampaikan pendapat, berdiskusi, dan menghadapi perbedaan tanpa terlalu banyak campur tangan pengurus.
+
+   Frame ini paling dekat dengan pandangan B. Kelemahannya adalah apabila kebebasan terlalu diutamakan tanpa mekanisme perlindungan, anggota yang merasa dirugikan dapat kesulitan memperoleh bantuan dan konflik bisa berkembang terlalu jauh.
+
+3. **Frame Komunitas yang Adil, Terbuka, dan Bertanggung Jawab**
+
+   Fokus pada bagaimana komunitas dapat tetap memberikan kebebasan berekspresi sekaligus melindungi anggota dari perilaku yang memang merugikan.
+
+   Frame ini menjadi arah yang aku dorong selama deliberasi. Aturan tidak perlu membatasi kritik hanya karena seseorang merasa tidak suka dikritik, tetapi juga tidak boleh mengabaikan serangan personal, pelecehan, atau perilaku yang terus mengganggu seseorang setelah diminta berhenti.
+
+   Frame ini membuka kemungkinan bahwa ketertiban dan kebebasan tidak harus saling bertentangan apabila aturan dan penerapannya memiliki dasar yang jelas.
+
+### 3. Lima Options dan Trade-Off yang Dibahas
+
+**Opsi 1 — Memperketat seluruh aturan dan memberikan sanksi lebih tegas**
+
+   Pengurus memperketat aturan interaksi dan memberikan tindakan moderasi lebih cepat terhadap anggota yang dianggap memicu konflik.
+
+   Kelebihannya adalah pengurus memiliki dasar yang lebih jelas untuk menangani masalah. Kekurangannya, aturan yang terlalu ketat dapat membatasi diskusi dan membuat anggota takut menyampaikan kritik.
+
+**Opsi 2 — Mempertahankan aturan yang ada dan membiarkan anggota menyelesaikan konflik secara mandiri**
+
+   Pengurus tidak terlalu banyak ikut campur selama tidak ada pelanggaran yang jelas.
+
+   Kelebihannya adalah anggota memiliki ruang lebih besar untuk berdiskusi dan menyelesaikan perbedaan pendapat. Kekurangannya, anggota yang merasa dirugikan mungkin tidak mendapatkan perlindungan yang cukup apabila konflik berkembang menjadi serangan personal.
+
+**Opsi 3 — Memperjelas batas antara kritik dan serangan personal**
+
+   Aturan dibuat dengan indikator yang lebih jelas mengenai perilaku yang dianggap melanggar, seperti serangan terhadap identitas atau pribadi seseorang, pelecehan, dan tindakan yang terus mengganggu seseorang setelah diminta berhenti.
+
+   Opsi ini mengurangi ketergantungan pada penilaian subjektif administrator. Kritik terhadap pendapat atau karya tetap diperbolehkan, termasuk kritik yang keras, selama tidak berubah menjadi serangan terhadap orangnya.
+
+**Opsi 4 — Menerapkan moderasi bertingkat dengan alasan dan mekanisme keberatan**
+
+   Penanganan dibedakan berdasarkan tingkat pelanggaran. Pelanggaran ringan dapat ditangani melalui peringatan, sedangkan pelanggaran serius dapat ditindak langsung oleh admin. Anggota yang dikenai tindakan tetap memiliki kesempatan untuk menjelaskan situasinya atau mengajukan keberatan.
+
+   Kelebihannya adalah pengurus dapat menangani masalah secara cepat tanpa mengabaikan keadilan. Kekurangannya, prosedur yang terlalu panjang dapat menghambat tindakan dalam situasi serius, sehingga perlu ada ruang bagi intervensi cepat.
+
+**Opsi 5 — Menyediakan kanal laporan privat dan evaluasi aturan secara berkala**
+
+   Anggota dapat menyampaikan keluhan secara pribadi tanpa harus memperdebatkan masalahnya di ruang publik. Laporan diperiksa berdasarkan konteks dan aturan, bukan otomatis dianggap sebagai bukti pelanggaran. Aturan kemudian dievaluasi setelah masa percobaan.
+
+   Kelebihannya adalah anggota yang kurang nyaman berbicara terbuka tetap memiliki akses untuk menyampaikan keberatan. Kekurangannya, kanal laporan juga bisa disalahgunakan untuk melaporkan setiap pendapat yang tidak disukai, sehingga laporan perlu diperiksa secara adil.
+
+Dari opsi-opsi tersebut, pendekatan yang paling sesuai adalah menggabungkan opsi 3, 4, dan 5. Menurutku, komunitas membutuhkan batas perilaku yang jelas, tindakan moderasi yang proporsional, dan mekanisme agar anggota dapat menyampaikan keluhan tanpa harus menghadapi konflik secara terbuka.
+
+### 4. Cuplikan Deliberation dan Perubahan Framing
+
+Pada awal diskusi, A dan B memiliki pandangan yang cukup bertolak belakang. A ingin aturan lebih ketat agar pengurus dapat menangani konflik sebelum semakin besar, sedangkan B khawatir aturan yang terlalu ketat akan membuat anggota takut berbicara.
+
+Aku mencoba mengubah pembahasan dari pertanyaan apakah aturan harus diperketat atau dilonggarkan menjadi pertanyaan mengenai apa sebenarnya yang perlu dibatasi.
+
+> **A, 19.32:** "Menurutku kita perlu mulai memperketat aturan server. Beberapa diskusi terakhir sudah mulai kelewatan dan ada anggota yang merasa nggak nyaman."
+
+> **B, 19.34:** "Tapi menurutku nggak semua perdebatan harus dianggap masalah. Namanya juga komunitas yang isinya banyak orang dengan pendapat berbeda."
+
+> **Aku, 19.36:** "Aku setuju kalau perbedaan pendapat itu wajar, tapi menurutku kita juga nggak bisa mengabaikan anggota yang merasa nggak nyaman. Pertanyaannya, sebenarnya masalahnya ada di perbedaan pendapatnya atau cara orang menyampaikan pendapat?"
+
+Menurutku, pertanyaan ini membantu membuka ruang untuk melihat bahwa perbedaan pendapat bukan satu-satunya penyebab masalah. Cara orang menyampaikan pendapat dan dampak perilakunya terhadap anggota lain juga perlu diperhatikan.
+
+Ketika B menyampaikan kekhawatirannya bahwa aturan yang terlalu ketat akan membuat anggota takut berbicara, aku mencoba mengangkat perspektif anggota yang memilih diam.
+
+> **Aku, 19.42:** "Tapi B, kalau kita membiarkan semuanya atas nama kebebasan berekspresi, gimana dengan anggota yang akhirnya memilih diam karena nggak nyaman? Mereka juga bagian dari komunitas."
+
+Hal ini penting karena tidak adanya keluhan secara terbuka tidak selalu berarti semua anggota merasa nyaman.
+
+Kemudian, ketika B mempertanyakan apakah setiap orang yang tersinggung harus membuat orang lain dihukum, aku mencoba membedakan kritik dan serangan personal.
+
+> **B, 19.44:** "Iya, tapi kita juga nggak bisa menganggap setiap orang yang tersinggung berarti orang lain harus dihukum. Kadang memang ada pendapat yang nggak enak didengar."
+
+> **Aku, 19.47:** "Nah, ini yang perlu dibedakan. Kritik yang nggak enak didengar itu beda dengan serangan personal. Orang boleh nggak setuju, bahkan mengkritik sesuatu dengan keras, selama yang dikritik memang pendapat atau karyanya, bukan menyerang orangnya."
+
+Ketika A menyampaikan bahwa batas pelanggaran bisa menjadi subjektif jika hanya mengandalkan penilaian admin, aku mencoba mengusulkan indikator yang lebih jelas.
+
+> **A, 19.49:** "Masalahnya batasnya subjektif. Kalau kita cuma mengandalkan penilaian admin, nanti malah ada yang merasa diperlakukan nggak adil."
+
+> **Aku, 19.52:** "Justru itu. Menurutku kita nggak seharusnya membuat aturan yang bergantung pada apakah admin merasa suatu komentar menyinggung atau nggak. Kita perlu indikator yang lebih jelas. Misalnya, apakah komentar tersebut menyerang identitas atau pribadi seseorang, mengandung pelecehan, atau terus mengganggu seseorang setelah diminta berhenti."
+
+Pembahasan kemudian berkembang ke bagaimana tindakan moderasi seharusnya dilakukan.
+
+> **Aku, 20.04:** "Setuju. Mungkin kita bisa membedakan penanganan berdasarkan tingkat pelanggaran. Kalau ringan, cukup peringatan. Kalau serius, admin bisa langsung mengambil tindakan. Tapi anggota yang dikenai tindakan tetap harus punya kesempatan untuk menjelaskan atau mengajukan keberatan."
+
+B menerima usulan tersebut dengan syarat tindakan moderasi disertai alasan yang jelas.
+
+> **B, 20.07:** "Aku bisa menerima itu. Asalkan admin juga menjelaskan alasan tindakan yang diambil. Jangan sampai ada anggota yang kena sanksi tanpa tahu kesalahannya apa."
+
+Aku kemudian mengusulkan mekanisme laporan privat dan peninjauan ulang tindakan moderasi.
+
+> **Aku, 20.11:** "Menurutku nggak masalah, selama tindakan itu bisa ditinjau ulang. Kita juga bisa menyediakan kanal laporan privat. Jadi anggota nggak harus memperdebatkan masalahnya di ruang publik, apalagi kalau mereka memang nggak nyaman."
+
+Aku juga menekankan bahwa laporan tidak boleh langsung dianggap sebagai bukti pelanggaran.
+
+> **Aku, 20.16:** "Ya, laporan tetap harus diperiksa berdasarkan konteks dan aturan yang berlaku. Laporan bukan berarti otomatis ada pelanggaran. Kita juga harus melindungi orang yang dilaporkan dari tuduhan yang nggak berdasar."
+
+Menurutku, bagian ini menjadi penting karena mekanisme perlindungan juga harus memiliki safeguards agar tidak disalahgunakan.
+
+### 5. Sufficient Agreement, Dissent, Safeguards, Collective Action, dan Review Plan
+
+**Sufficient Agreement**
+
+Pada akhir diskusi, A merangkum kesepakatan:
+
+> **A, 20.20:** "Oke, aku coba rangkum. Kita perjelas aturan, bedakan pelanggaran ringan dan serius, sediakan kanal laporan privat, dan setiap tindakan moderasi harus punya alasan yang jelas."
+
+B menyetujui hasil tersebut, tetapi tetap menekankan bahwa kritik dan perbedaan pendapat tidak boleh dianggap pelanggaran selama tidak menyerang pribadi.
+
+> **B, 20.22:** "Aku setuju. Tapi aku masih ingin memastikan kritik dan perbedaan pendapat nggak dianggap pelanggaran selama nggak menyerang pribadi."
+
+A juga menyetujui hal tersebut.
+
+> **A, 20.24:** "Setuju. Aku juga nggak ingin anggota takut menyampaikan pendapat. Aku cuma ingin interaksinya tetap punya batas yang jelas."
+
+Aku kemudian memastikan bahwa kesepakatan tersebut juga mencakup evaluasi, bukan hanya perubahan aturan.
+
+> **Aku, 20.26:** "Berarti kita sepakat, ya. Kita coba terapkan aturan ini dulu selama satu bulan. Setelah itu kita evaluasi, apakah interaksi anggota membaik atau justru ada masalah baru dari penerapannya. Kalau ada yang kurang tepat, aturannya bisa direvisi lagi."
+
+Kesepakatan ini dapat dianggap sufficient agreement karena ketiga pihak menerima arah penyelesaian yang sama, meskipun masih memiliki perhatian masing-masing.
+
+A mendapatkan dasar yang lebih jelas untuk melakukan moderasi. B tetap mendapatkan ruang untuk mempertahankan kebebasan berekspresi. Aku mendapatkan mekanisme yang lebih transparan dan adil bagi anggota yang merasa dirugikan maupun anggota yang dilaporkan.
+
+**Specific Dissent**
+
+Meskipun kesepakatan tercapai, masih ada perbedaan perhatian yang dipertahankan.
+
+- **A** tetap ingin administrator memiliki kewenangan untuk mengambil tindakan langsung terhadap pelanggaran serius tanpa harus menunggu persetujuan anggota lain.
+- **B** tetap khawatir aturan dapat digunakan untuk membatasi kritik dan ingin memastikan bahwa anggota tidak mendapatkan sanksi hanya karena pendapatnya berbeda.
+- **Aku** menerima bahwa pengurus perlu memiliki kewenangan untuk bertindak, tetapi menekankan pentingnya alasan yang jelas dan mekanisme peninjauan ulang.
+
+Perbedaan ini tidak sampai menggagalkan kesepakatan, tetapi menjadi hal yang perlu diperhatikan saat aturan diterapkan.
+
+**Safeguards yang disepakati**
+
+1. Tindakan moderasi harus didasarkan pada perilaku yang dilakukan, bukan karena pengurus tidak menyukai pendapat seseorang.
+2. Kritik terhadap pendapat atau karya tetap diperbolehkan selama tidak berubah menjadi serangan personal atau perilaku yang merugikan anggota.
+3. Penanganan dibedakan berdasarkan tingkat pelanggaran, sehingga pelanggaran ringan tidak langsung diperlakukan sama dengan pelanggaran serius.
+4. Anggota yang dikenai tindakan moderasi memiliki kesempatan untuk menjelaskan situasinya atau mengajukan keberatan.
+5. Pengurus perlu memberikan alasan yang jelas ketika mengambil tindakan moderasi.
+6. Kanal laporan privat disediakan untuk anggota yang tidak nyaman menyampaikan keluhan secara terbuka.
+7. Laporan harus diperiksa berdasarkan konteks dan aturan yang berlaku. Laporan tidak otomatis berarti pelanggaran.
+8. Tindakan moderasi dapat ditinjau ulang apabila anggota merasa tindakan tersebut tidak sesuai dengan pelanggaran yang terjadi.
+
+**Collective Action**
+
+Kesepakatan menghasilkan beberapa tindakan yang akan dilakukan:
+
+- A akan menyusun revisi aturan dan menjelaskannya kepada anggota komunitas.
+- B akan membantu menyampaikan perspektif anggota agar aturan tidak hanya dilihat dari sisi pengurus.
+- Aku akan membantu memberikan masukan mengenai batas antara kritik dan serangan personal, keadilan penerapan aturan, serta kemungkinan dampak kebijakan terhadap anggota yang kurang aktif berbicara.
+- Aturan yang diperbarui akan dicoba selama satu bulan sebelum dievaluasi.
+
+**Review Plan**
+
+Evaluasi direncanakan setelah satu bulan penerapan aturan.
+
+Hal-hal yang akan diperhatikan meliputi:
+
+- Apakah interaksi anggota menjadi lebih nyaman.
+- Apakah konflik atau perdebatan yang melewati batas mulai berkurang.
+- Apakah anggota masih aktif menyampaikan pendapat dan berpartisipasi dalam komunitas.
+- Apakah ada anggota yang merasa tindakan moderasi tidak adil.
+- Apakah kanal laporan privat digunakan secara tepat.
+- Apakah ada masalah baru yang muncul akibat penerapan aturan.
+
+Evaluasi ini belum menjadi hasil yang sudah terukur, tetapi merupakan bagian dari kesepakatan yang dibuat dalam diskusi.
+
+## Analisis komunikasi
+
+| Elemen | Evidence dan analisis |
+|---|---|
+| Person & character | Memetakan A sebagai administrator dengan otoritas formal, B sebagai anggota aktif yang mempertahankan kebebasan berekspresi, dan anggota yang merasa tidak nyaman atau memilih diam sebagai pihak yang terdampak. Tidak menganggap seluruh anggota memiliki kebutuhan dan posisi yang sama. |
+| Objective & state | Memisahkan fakta adanya perdebatan dan keluhan dari asumsi bahwa konflik pasti disebabkan oleh kurangnya aturan atau terlalu bebasnya interaksi. Mengidentifikasi nilai yang ingin dilindungi, seperti ketertiban, kebebasan, keadilan, dan kenyamanan. |
+| Repertoire & language | Menggunakan pertanyaan terbuka untuk mengubah framing awal, membedakan kritik dengan serangan personal, dan mengusulkan indikator perilaku yang lebih jelas. Mengangkat perspektif anggota yang memilih diam agar pembahasan tidak hanya berpusat pada pihak yang aktif berbicara. |
+| Response & adaptation | Ketika A dan B memiliki pandangan yang bertolak belakang, aku mencoba mengarahkan pembahasan menuju aturan yang lebih jelas dan penerapan moderasi yang proporsional. Ketika muncul kekhawatiran mengenai subjektivitas admin, aku mengusulkan indikator pelanggaran dan mekanisme peninjauan ulang. |
+| Agreement/action | Menghasilkan kesepakatan untuk memperjelas aturan, membedakan pelanggaran ringan dan serius, menyediakan kanal laporan privat, menjelaskan alasan tindakan moderasi, serta mengevaluasi penerapan aturan setelah satu bulan. |
+| Relationship outcome | Diskusi berakhir dengan kesepakatan tanpa harus menghilangkan seluruh perbedaan pendapat. A dan B mulai menerima bahwa ketertiban dan kebebasan dapat dijaga bersama. Namun, dampak terhadap hubungan antaranggota komunitas secara keseluruhan masih perlu diamati setelah aturan diterapkan. |
+
+## Penggunaan AI
+
+AI digunakan setelah deliberasi untuk membantu menyusun evidence portfolio, mengorganisasi hasil diskusi, serta memeriksa apakah analisis telah mencakup person map, fact/story/value/position, frames, options, safeguards, agreement, dan review plan.
+
+AI tidak digunakan untuk menentukan keputusan komunitas, menggantikan pendapat A dan B, atau membuat seolah-olah anggota yang tidak hadir telah menyampaikan pandangan tertentu.
+
+## Feedback dan tindak lanjut
+
+**Feedback yang tersedia:** Dalam percakapan, A dan B menerima arah penyelesaian yang aku usulkan. A menyetujui bahwa kritik dan perbedaan pendapat tidak boleh membuat anggota takut berbicara, sedangkan B menerima perlunya tindakan moderasi dengan alasan yang jelas dan prosedur yang adil.
+
+Namun, belum ada feedback formal dari observer atau hasil evaluasi satu bulan yang dapat dijadikan evidence. Karena itu, feedback dalam portfolio ini dibatasi pada respons langsung yang muncul selama deliberasi.
+
+**Adaptation/replay:** Dalam deliberasi berikutnya, aku ingin lebih cepat mengidentifikasi apakah diskusi sedang terjebak pada dua pilihan ekstrem. Aku akan mencoba merangkum kepentingan setiap pihak sebelum mengusulkan solusi, sehingga pembahasan lebih terarah dan tidak terlalu panjang.
+
+Aku juga ingin memastikan bahwa kesepakatan tidak hanya mencakup tindakan pengurus, tetapi juga cara anggota dapat menyampaikan keberatan dan bagaimana hasil kebijakan dievaluasi.
+
+**Next practice:** Mempertahankan prinsip *persons before factions, facts before assumptions, options before decisions, safeguards before action* untuk tantangan komunikasi publik berskala lebih luas di Minggu 13 (*Communicating with the World*).
+
+## Self-assessment
+
+| Dimensi | Skor 1–4 | Evidence singkat |
+|---|---:|---|
+| Person & Character | 4 | Memetakan administrator, anggota aktif, dan anggota yang merasa tidak nyaman atau memilih diam sebagai pihak dengan kepentingan dan power berbeda |
+| Objective & State | 4 | Membedakan fakta konflik dari asumsi penyebabnya, mengidentifikasi nilai ketertiban, kebebasan, keadilan, dan kenyamanan, serta menguji tiga frames |
+| Repertoire, Language & AI | 4 | Menggunakan pertanyaan terbuka, membedakan kritik dengan serangan personal, mempertimbangkan lima options, serta menggunakan AI setelah deliberasi untuk menyusun evidence tanpa menggantikan suara anggota |
+| Response & Adaptation | 4 | Mengubah framing dari aturan ketat versus kebebasan menjadi aturan yang jelas dan adil; mengusulkan indikator pelanggaran, moderasi bertingkat, dan mekanisme keberatan |
+| Agreement, Action & Relationship | 4 | Mencapai sufficient agreement, menyusun safeguards, membagi action antara A, B, dan aku, serta menetapkan evaluasi satu bulan. Skor penuh diberikan atas kualitas proses deliberasi dan rencana tindak lanjut, bukan klaim keberhasilan implementasi yang belum diukur |
+
+**Total: 20 / 20 — Lanjut.**
+
+::: {.assessor-only}
+### Assessment dosen
+
+**Skor:** — / 20  
+**Evidence yang mendukung:** —  
+**Prioritas perbaikan:** —  
+**Keputusan:** Belum dinilai / Perlu revisi / Tercapai
 :::
-
-{{< include ../includes/evidence-template.md >}}

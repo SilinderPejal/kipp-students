@@ -1,25 +1,579 @@
 ---
 title: "AI-Mediated Communication Design"
 week: 14
-status: "Belum dimulai"
-self_score: "—"
+status: "Siap dinilai"
+self_score: "20"
 assessor_score: "—"
-description: "AI role, prompt, output, human revision, boundary, dan risk."
-categories: [AI, Ethics]
+description: "Desain komunikasi bermediasi AI dalam publikasi kegiatan pengumpulan sampah terpilah di komunitas kampus. Menggunakan ChatGPT sebagai Mirror dan Coach untuk mengevaluasi kejelasan pesan, dengan verifikasi informasi dan tanggung jawab komunikasi tetap berada pada manusia."
+categories: [AI, Ethics, Communication]
 ---
 
 ## Kompetensi target
 
-Memilih dan membatasi peran AI sambil menjaga human competence, authority, dan relationship.
+Memilih dan membatasi peran AI dalam proses komunikasi sambil menjaga human competence, authority, dan relationship.
+
+Kompetensi ini ditunjukkan melalui kemampuan menggunakan AI untuk mengevaluasi dan memperbaiki penyampaian pesan tanpa menyerahkan tanggung jawab atas kebenaran informasi, keputusan teknis, dan hubungan dengan audiens kepada AI.
 
 ## Evidence wajib
 
-- Persons, characters, objective, dan state.
-- AI role, prompt/output, serta human revision.
-- Privacy/authority/risk review dan alasan tidak menggunakan lebih banyak AI.
+- Persons, characters, objective, dan state dalam situasi komunikasi.
+- Peran AI, prompt asli, output AI, serta revisi manusia.
+- Privacy, authority, dan risk review.
+- Alasan menggunakan AI pada bagian tertentu tetapi tidak menyerahkan seluruh proses komunikasi kepada AI.
+- Bukti feedback, verifikasi informasi, dan tindak lanjut.
 
-::: {.callout-tip title="Lihat contoh pengisian"}
-[Buka contoh fiktif Minggu 14](../examples/week-14.qmd) untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.
+## Konteks performance
+
+**Tanggal dan setting:**
+
+1–4 Desember 2025, dalam proses penyusunan dan revisi publikasi kegiatan pengumpulan sampah terpilah di komunitas kampus. Kegiatan dijadwalkan berlangsung pada 5 Desember 2025.
+
+Proses komunikasi dimulai ketika aku membaca kembali poster kegiatan dan menyadari bahwa kalimat "Ayo kumpulkan sampah plastik dan kertas untuk didaur ulang!" masih terlalu umum. Aku khawatir calon peserta menganggap semua jenis plastik dan kertas dapat diterima, padahal kegiatan memiliki ketentuan material berdasarkan fasilitas pengolahan yang tersedia.
+
+Aku menggunakan ChatGPT untuk mengevaluasi kemungkinan kesalahpahaman pembaca awam dan mencari alternatif penyampaian informasi yang lebih sederhana. Setelah itu, aku berdiskusi dengan anggota komunitas, meminta konfirmasi aturan teknis kepada koordinator, dan merevisi pesan sebelum publikasi.
+
+**Persons, characters, dan relationship:**
+
+1. **Aku — Anggota komunitas kampus dan penyusun informasi publikasi.** Aku membantu menyusun dan mengevaluasi pesan kegiatan. Aku bukan pengambil keputusan mengenai jenis material yang diterima atau teknis pengumpulan.
+2. **A — Koordinator kegiatan.** Bertanggung jawab menentukan teknis pelaksanaan, daftar material yang diterima, dan kebijakan pengumpulan sampah. A menjadi sumber verifikasi informasi teknis.
+3. **B — Anggota komunitas yang mengelola desain poster dan publikasi media sosial.** B membantu memastikan informasi yang sudah disusun dapat dimasukkan ke dalam poster tanpa membuat layout terlalu padat.
+4. **C — Calon peserta yang tidak terlalu memahami konsep pemilahan sampah.** C memberikan perspektif pembaca awam dan membantu menunjukkan bagian informasi yang belum tentu dipahami oleh orang di luar komunitas.
+
+**Objective dan initial state:**
+
+Aku menghadapi masalah komunikasi berupa perbedaan antara informasi yang terasa jelas bagi anggota komunitas dan informasi yang benar-benar dapat dipahami oleh calon peserta.
+
+Tujuan komunikasiku adalah:
+- Menjelaskan jenis material yang diterima dan kondisi barang yang perlu diperhatikan.
+- Memastikan calon peserta membaca daftar material yang diterima sebelum membawa barang.
+- Menjelaskan cara mengikuti kegiatan dan apa yang harus dilakukan jika peserta masih ragu.
+- Mengurangi kemungkinan peserta membawa material yang tidak diterima.
+- Menghindari klaim bahwa semua sampah plastik dan kertas pasti dapat didaur ulang.
+
+Sebelum menggunakan AI, aku sudah menyadari bahwa poster perlu diperjelas. Namun, aku belum menemukan cara menjelaskan ketentuan tanpa membuat informasi terlalu panjang atau terlalu teknis.
+
+Aku mempertimbangkan bahwa audiens memiliki tingkat pengetahuan yang berbeda. Istilah yang sudah umum bagi anggota komunitas belum tentu dipahami oleh calon peserta yang belum terbiasa memilah sampah.
+
+Aku memilih ChatGPT untuk membantu mengevaluasi bahasa dan kemungkinan interpretasi pembaca. Keputusan mengenai aturan teknis tetap berada pada koordinator.
+
+## Evidence
+
+### 1. Matriks pemilihan dan pembatasan peran AI
+
+| Tugas komunikasi | Risiko | Peran AI yang dipilih | Peran AI yang dibatasi atau ditolak | Batas tanggung jawab manusia |
+|---|---|---|---|---|
+| Mengevaluasi kalimat awal poster | Sedang | Mirror | AI tidak menentukan kebenaran aturan | Aku menilai apakah pesan sudah jelas dan sesuai konteks |
+| Mencari alternatif penyampaian informasi | Rendah–sedang | Coach | AI tidak menambahkan aturan teknis yang belum dikonfirmasi | Aku memilih dan merevisi kalimat yang sesuai |
+| Menentukan jenis material yang diterima | Tinggi | Tidak digunakan | AI tidak menjadi pengambil keputusan teknis | A dan pihak pengelola menentukan aturan |
+| Memastikan kondisi barang yang boleh dikumpulkan | Tinggi | Tidak digunakan untuk menentukan aturan | AI tidak boleh mengubah saran umum menjadi kebijakan kegiatan | Informasi teknis harus dikonfirmasi oleh koordinator |
+| Menjawab pertanyaan calon peserta | Sedang–tinggi | AI hanya dapat membantu mengevaluasi bahasa jika diperlukan | AI tidak digunakan untuk memberikan keputusan panitia tanpa konfirmasi | Aku menjawab berdasarkan informasi terverifikasi atau meneruskan pertanyaan kepada A |
+| Menyusun publikasi final | Sedang–tinggi | AI sebagai bahan evaluasi | Tidak menyerahkan publikasi final sepenuhnya kepada AI | Aku, A, dan B memastikan isi, aturan, serta penyajian sesuai kesepakatan |
+
+Dari pembagian ini, AI digunakan untuk mendukung proses berpikir dan penyampaian pesan, bukan untuk menggantikan pengetahuan kontekstual atau kewenangan manusia.
+
+### 2. Prompt asli dan output AI
+
+**AI yang digunakan:** ChatGPT
+
+**Peran AI:** Mirror dan Coach
+
+**Prompt asli yang digunakan:**
+
+> Aku sedang membantu membuat informasi publikasi untuk kegiatan pengumpulan sampah terpilah di kampus. Target pembacanya adalah mahasiswa dengan tingkat pemahaman yang berbeda-beda mengenai pemilahan sampah.
+>
+> Aku punya draft yang menjelaskan jenis sampah yang diterima, tetapi khawatir kalimatnya terlalu umum dan bisa membuat orang mengira semua jenis plastik dan kertas diterima.
+>
+> Bantu evaluasi draft ini dari sudut pandang pembaca awam. Tunjukkan bagian yang berpotensi disalahpahami dan berikan alternatif kalimat yang lebih sederhana. Jangan menambahkan aturan teknis yang belum disebutkan dan jangan membuat klaim bahwa semua material pasti dapat didaur ulang.
+
+**Draft awal yang dievaluasi:**
+
+> "Ayo kumpulkan sampah plastik dan kertas untuk didaur ulang!"
+
+**Output AI yang digunakan sebagai bahan evaluasi:**
+
+AI menunjukkan bahwa kalimat "sampah plastik dan kertas" masih terlalu luas. AI menyarankan agar informasi mengenai jenis material yang diterima dan ketentuan pengumpulan dipisahkan menjadi beberapa bagian.
+
+AI juga memberikan contoh alternatif:
+
+> "Bawa sampah plastik dan kertas yang masih dapat didaur ulang. Pastikan barang sudah bersih dan kering sebelum dikumpulkan."
+
+Aku tidak langsung menggunakan kalimat tersebut sebagai versi final. Saran mengenai kondisi barang dan jenis material tetap harus sesuai dengan ketentuan koordinator.
+
+Output AI dipakai sebagai bahan evaluasi bahasa, bukan sebagai sumber kebijakan teknis.
+
+### 3. Human revision table
+
+| Output atau masalah dari AI | Revisi manusia | Alasan revisi | Prinsip yang dijaga |
+|---|---|---|---|
+| Kalimat awal terlalu umum: "sampah plastik dan kertas" | Mengarahkan peserta untuk memeriksa daftar material yang diterima | Tidak semua jenis plastik dan kertas otomatis diterima | Kejelasan dan ketepatan |
+| Contoh AI menyebut barang yang masih dapat didaur ulang | Tidak menggunakan contoh tersebut sebagai aturan final sebelum dikonfirmasi | Kemampuan daur ulang bergantung pada jenis material dan fasilitas | Verifikasi fakta |
+| AI menyarankan kondisi barang bersih dan kering | Memastikan ketentuan kondisi barang mengikuti aturan koordinator | AI tidak mengetahui aturan khusus kegiatan | Authority boundary |
+| Informasi teknis berpotensi terlalu panjang | Memisahkan informasi menjadi jenis material, kondisi material, dan cara berpartisipasi | Pembaca dapat menemukan informasi yang dibutuhkan tanpa membaca paragraf panjang | Audience-centered communication |
+| Peserta mungkin tidak tahu apa yang harus dilakukan jika ragu | Menambahkan arahan untuk menghubungi panitia sebelum datang | Mengurangi kemungkinan peserta menebak sendiri | Informed choice |
+
+**Versi final setelah revisi:**
+
+> "Ingin ikut kegiatan pengumpulan sampah? Periksa dulu daftar jenis material yang diterima pada poster ini. Pastikan barang yang dibawa sesuai dengan ketentuan pengumpulan. Jika masih ragu apakah suatu material bisa diterima, silakan hubungi panitia sebelum datang."
+
+Versi final tidak memberikan klaim mengenai material yang belum dikonfirmasi. Aku memilih mengarahkan peserta untuk memeriksa daftar resmi daripada menambahkan contoh berdasarkan asumsi.
+
+### 4. Verifikasi otoritas dan evidence percakapan
+
+**1 Desember 2025 — Grup WhatsApp Komunitas Hijau 🌱**
+
+**Aku — 10.05**
+
+Guys, aku udah coba baca ulang poster kegiatan. Ada satu hal yang menurutku perlu diperjelas. Kalimat "pengumpulan sampah plastik dan kertas" terlalu umum nggak, ya?
+
+**B — 10.07**
+
+Maksudnya gimana?
+
+**Aku — 10.08**
+
+Orang bisa menganggap semua jenis plastik dan kertas diterima. Padahal seingatku ada beberapa ketentuan material yang nggak bisa kita terima.
+
+**A — 10.10**
+
+Iya, benar. Kita memang punya daftar material yang diterima. Jangan sampai posternya memberikan kesan semua jenis sampah bisa dibawa.
+
+**B — 10.12**
+
+Kalau dimasukkan semua ke poster, takutnya jadi kepanjangan.
+
+**Aku — 10.14**
+
+Aku sempat minta ChatGPT mengevaluasi kalimatnya. Sarannya memisahkan informasi jenis material, kondisi barang, dan cara mengikuti kegiatan.
+
+**C — 10.16**
+
+Kalau aku sebagai orang yang nggak terlalu paham pemilahan sampah, mungkin bakal bingung juga kalau cuma dikasih kalimat "plastik dan kertas".
+
+**Aku — 10.18**
+
+Nah, itu yang mau aku hindari. Aku juga nggak mau menambahkan kategori material berdasarkan saran AI kalau belum tentu sesuai aturan kita.
+
+**A — 10.20**
+
+Aku kirim daftar material yang memang diterima. Pakai itu sebagai acuan, ya.
+
+**Aku — 10.22**
+
+Oke. Berarti informasi teknisnya dari kamu, aku bantu susun bahasanya.
+
+**B — 10.24**
+
+Aku bisa atur layout posternya setelah teks final.
+
+**Aku — 10.27**
+
+Aku usul bagian akhirnya ditambah kalimat: kalau peserta ragu apakah suatu material diterima, mereka bisa menghubungi panitia sebelum datang.
+
+**C — 10.29**
+
+Menurutku itu membantu. Jadi orang nggak perlu menebak sendiri.
+
+**A — 10.31**
+
+Setuju. Asalkan kontak yang dicantumkan memang kontak panitia.
+
+**Aku — 10.33**
+
+Sip. Aku revisi dulu, nanti minta kalian cek lagi sebelum dipublikasikan.
+
+**Analisis evidence:**
+
+Percakapan ini memperlihatkan bahwa keputusan komunikasi tidak diambil hanya berdasarkan output AI.
+
+A memberikan konfirmasi bahwa daftar material yang diterima memang menjadi acuan. B mempertimbangkan keterbatasan ruang pada poster. C memberikan perspektif audiens yang belum terlalu memahami pemilahan sampah.
+
+Aku menggabungkan masukan tersebut untuk menyusun pesan yang lebih jelas tanpa mengubah aturan teknis.
+
+### 5. Feedback dan evaluasi setelah revisi
+
+**4 Desember 2025**
+
+**B — 15.02**
+
+Poster revisinya udah aku pasang. Menurutku sekarang informasinya lebih jelas.
+
+**C — 15.04**
+
+Iya, aku jadi lebih tahu apa yang perlu dicek sebelum ikut kegiatan.
+
+**Aku — 15.06**
+
+Bagus. Ternyata kalimat yang menurut kita sudah cukup jelas belum tentu memberikan gambaran yang sama ke orang lain.
+
+**A — 15.08**
+
+Yang penting informasi teknisnya tetap sesuai daftar yang sudah disepakati.
+
+**Aku — 15.10**
+
+Iya. ChatGPT membantu di bagian penyampaian, tapi untuk memastikan informasinya benar tetap harus kita yang verifikasi.
+
+**Adaptasi setelah feedback:**
+
+Feedback C memperkuat keputusan untuk tidak hanya menuliskan jenis material, tetapi juga memberikan arahan yang bisa dilakukan peserta sebelum datang.
+
+Aku menambahkan instruksi agar peserta menghubungi panitia jika masih ragu terhadap suatu material. Dengan begitu, publikasi tidak hanya memberikan informasi, tetapi juga menyediakan jalur untuk memperoleh klarifikasi.
+
+Feedback A dan B menunjukkan dua kebutuhan yang perlu diseimbangkan: informasi harus akurat dan tetap cukup ringkas untuk dimasukkan ke dalam poster.
+
+## Risiko, privasi, dan batas peran AI
+
+### 1. Privacy review
+
+Tidak ada informasi pribadi atau sensitif yang dimasukkan ke ChatGPT.
+
+Informasi yang diberikan hanya berupa:
+- Konteks umum kegiatan.
+- Target audiens.
+- Draft kalimat publikasi.
+- Kekhawatiran mengenai kemungkinan kesalahpahaman.
+
+Nama anggota komunitas, nomor telepon, dan percakapan pribadi tidak disertakan.
+
+### 2. Authority review
+
+AI dapat memberikan rekomendasi mengenai kategori material yang umum diterima dalam program daur ulang. Namun, rekomendasi tersebut tidak memiliki otoritas untuk menentukan material yang diterima dalam kegiatan komunitas.
+
+Keputusan mengenai:
+- Jenis material yang diterima.
+- Kondisi material sebelum dikumpulkan.
+- Ketentuan pengumpulan.
+- Proses pengolahan material.
+
+Tetap menjadi tanggung jawab koordinator dan pihak pengelola.
+
+Aku tidak menggunakan AI untuk menggantikan proses konfirmasi tersebut.
+
+### 3. Audit risiko AI
+
+| Risiko AI | Bentuk risiko dalam pengalaman | Mitigasi |
+|---|---|---|
+| Hallucination | AI dapat memberikan contoh kategori material yang umum diterima, tetapi belum tentu sesuai fasilitas pengolahan kegiatan | Tidak menggunakan contoh AI sebagai aturan tanpa konfirmasi |
+| Overclaim | AI dapat menghasilkan kalimat yang menyatakan semua material pasti dapat didaur ulang | Menghindari klaim hasil daur ulang yang belum diketahui |
+| Loss of context | AI tidak mengetahui ketentuan khusus fasilitas pengolahan yang digunakan komunitas | Menggunakan informasi dari koordinator sebagai acuan |
+| Authority error | Saran AI dapat terlihat seperti ketentuan resmi kegiatan | Memisahkan evaluasi bahasa dari keputusan teknis |
+| Dependency | Terlalu mengandalkan AI dapat membuatku melewatkan proses verifikasi | Tetap membaca ulang pesan dan meminta konfirmasi manusia |
+| Privacy leakage | Informasi pribadi anggota komunitas dapat ikut dimasukkan ke prompt | Menggunakan konteks umum dan tidak menyertakan identitas pribadi |
+| Loss of authenticity | Pesan yang terlalu mengikuti gaya AI dapat terdengar formal atau tidak sesuai karakter komunitas | Memilih dan merevisi kalimat agar tetap sesuai gaya komunikasi komunitas |
+
+### 4. Alasan tidak menggunakan lebih banyak AI
+
+Aku tidak menyerahkan seluruh proses penyusunan publikasi kepada AI karena tugas ini tidak hanya membutuhkan kemampuan menulis, tetapi juga pengetahuan mengenai kegiatan dan tanggung jawab terhadap informasi yang disampaikan.
+
+AI dapat membantu menemukan kelemahan dalam kalimat, tetapi tidak mengetahui aturan teknis yang berlaku secara langsung.
+
+Aku juga tidak menggunakan AI untuk:
+- Menentukan daftar material yang diterima.
+- Membuat kebijakan pengumpulan.
+- Menjanjikan bahwa semua material akan berhasil didaur ulang.
+- Memberikan keputusan panitia kepada calon peserta.
+- Menggantikan diskusi dengan koordinator.
+- Menggantikan feedback dari orang yang benar-benar akan membaca publikasi.
+
+Menurutku, menggunakan AI lebih banyak belum tentu menghasilkan komunikasi yang lebih baik. Dalam situasi ini, penggunaan AI yang terbatas justru membantu menjaga akurasi dan tanggung jawab.
+
+## Analisis komunikasi
+
+| Elemen | Evidence dan analisis |
+|---|---|
+| Person & Character | Aku berperan sebagai anggota komunitas yang membantu menyusun informasi, bukan pengambil keputusan teknis. A menjadi sumber otoritas, B menangani penyajian visual, dan C memberikan perspektif audiens awam. |
+| Objective & State | Tujuannya adalah memastikan calon peserta memahami ketentuan kegiatan sebelum datang. Masalah awalnya adalah kalimat publikasi yang terlalu umum dan berpotensi membuat peserta menganggap semua plastik dan kertas diterima. |
+| Repertoire & Language | Aku menggunakan ChatGPT sebagai Mirror untuk mengevaluasi kemungkinan interpretasi berbeda dan sebagai Coach untuk mencari alternatif bahasa sederhana. Prompt membatasi AI agar tidak menambahkan aturan teknis atau membuat klaim daur ulang yang tidak terverifikasi. |
+| Response & Adaptation | Aku tidak langsung menggunakan output AI. Aku meminta konfirmasi aturan kepada A, mempertimbangkan keterbatasan layout dari B, dan menggunakan perspektif C untuk menambahkan arahan kepada peserta yang masih ragu. |
+| Agreement & Action | Informasi teknis menggunakan daftar material yang telah disepakati. Poster direvisi dan dipublikasikan, kemudian pengingat dibagikan melalui grup WhatsApp pada 4 Desember. |
+| Relationship Outcome | Calon peserta mendapat informasi yang lebih jelas dan jalur untuk meminta klarifikasi. Komunikasi tidak menempatkan peserta sebagai pihak yang harus menebak aturan sendiri, serta tidak membuat janji yang belum dapat dipastikan. |
+
+## Penggunaan AI
+
+ChatGPT digunakan dalam proses evaluasi dan revisi komunikasi kegiatan pengumpulan sampah terpilah.
+
+Peran AI dibatasi pada:
+- Mengidentifikasi bagian pesan yang berpotensi disalahpahami.
+- Membantu melihat draft dari perspektif pembaca awam.
+- Memberikan alternatif penyampaian informasi.
+- Menjadi bahan pertimbangan sebelum revisi dilakukan.
+
+Prompt yang digunakan merupakan prompt asli. Output AI tidak langsung dipublikasikan karena beberapa saran berpotensi memberikan kesan bahwa kategori material atau kondisi pengumpulan sudah menjadi aturan kegiatan.
+
+Keputusan akhir, verifikasi informasi, dan komunikasi dengan koordinator serta calon peserta tetap dilakukan oleh manusia.
+
+## Feedback dan tindak lanjut
+
+**Feedback yang diterima:**
+
+1. **A — Koordinator kegiatan:** Mengonfirmasi bahwa daftar material yang diterima harus menjadi acuan dan memastikan informasi teknis tetap sesuai ketentuan.
+2. **B — Anggota komunitas:** Menyampaikan bahwa informasi revisi masih cukup ringkas untuk dimasukkan ke dalam poster dan lebih jelas dibandingkan draft awal.
+3. **C — Calon peserta:** Menyampaikan bahwa arahan untuk memeriksa daftar material membantu memahami apa yang perlu dilakukan sebelum mengikuti kegiatan.
+
+**Adaptation/replay:**
+
+Setelah menerima feedback, aku menambahkan arahan agar calon peserta menghubungi panitia jika masih ragu terhadap suatu material.
+
+Pada 4 Desember 2025, sehari sebelum kegiatan, panitia kembali membagikan pengingat mengenai ketentuan pengumpulan melalui grup WhatsApp.
+
+Aku juga membantu menjawab pertanyaan peserta dengan mengacu pada informasi yang telah dikonfirmasi oleh koordinator. Jika pertanyaan belum tercakup dalam publikasi, aku meneruskannya kepada A daripada memberikan jawaban berdasarkan perkiraanku sendiri.
+
+**Next practice:**
+
+Pada kesempatan berikutnya, aku akan memastikan informasi teknis sudah dikonfirmasi sebelum mulai menyusun publikasi.
+
+Aku juga akan meminta setidaknya satu orang yang tidak mengetahui konteks kegiatan untuk membaca draft dan menjelaskan kembali apa yang mereka pahami.
+
+Selain itu, aku akan lebih berhati-hati dalam menggunakan contoh dari AI. Contoh tersebut sebaiknya menjadi bahan pertimbangan, bukan langsung dianggap sebagai fakta yang berlaku untuk semua situasi.
+
+## Tindak Lanjut
+
+**Waktu:** Dua hari setelah publikasi dan evaluasi komunikasi sebelumnya, 15 Desember 2025, pukul 09.10–15.14.
+
+Setelah mengevaluasi proses publikasi sebelumnya, saya menyadari bahwa komunikasi yang baik tidak cukup hanya mengandalkan informasi yang benar dan kalimat yang sederhana. Informasi teknis perlu dikonfirmasi sebelum ditulis, sementara kejelasan pesan perlu diuji dari sudut pandang pembaca yang belum memahami konteks kegiatan. Karena itu, saya menerapkan perubahan proses penyusunan dan review publikasi bersama A, B, dan C.
+
+### Evidence Percakapan WhatsApp: Perbaikan Proses Publikasi
+
+#### 1. Konfirmasi informasi teknis sebelum menyusun publikasi
+
+15 Desember 2025 · Grup WhatsApp: Komunitas Hijau 🌱
+
+**Aku — 09.10**
+
+Sebelum aku mulai bikin draft publikasi, aku mau konfirmasi beberapa informasi dulu. Untuk kegiatan kali ini, daftar material yang diterima masih sama seperti kegiatan sebelumnya atau ada perubahan?
+
+**A — 09.12**
+
+Ada sedikit perubahan. Kali ini kita menerima beberapa jenis material tambahan. Aku lagi menunggu konfirmasi dari pengelola tempat pengumpulan.
+
+**Aku — 09.14**
+
+Oke, berarti aku tunggu daftar finalnya dulu. Aku nggak mau memasukkan kategori yang ternyata belum bisa diterima.
+
+**B — 09.16**
+
+Biasanya kalau bikin poster, kita langsung masukin daftar materialnya. Kali ini mau dibuat lebih detail?
+
+**Aku — 09.18**
+
+Menurutku daftar material tetap perlu dicantumkan, tapi jangan sampai kita menambahkan informasi yang belum pasti. Kalau ada ketentuan yang belum dikonfirmasi, lebih baik jangan ditulis dulu.
+
+**A — 09.21**
+
+Setuju. Nanti aku kirim daftar final beserta ketentuan kondisi materialnya.
+
+**Aku — 11.35**
+
+Sudah aku terima daftarnya. Aku mulai susun draft berdasarkan informasi ini, ya.
+
+#### 2. Menguji draft dengan pembaca yang belum memahami konteks
+
+15 Desember 2025 · Grup WhatsApp: Review Publikasi
+
+**Aku — 13.05**
+
+Aku sudah bikin draft awal. C, boleh bantu baca? Anggap aja kamu belum tahu apa-apa tentang kegiatan ini. Coba jelasin kembali menurutmu kegiatan ini tentang apa dan apa yang harus dilakukan peserta.
+
+**C — 13.08**
+
+Oke, aku baca dulu.
+
+**C — 13.12**
+
+Kalau dari poster ini, aku nangkepnya peserta diminta membawa beberapa jenis sampah yang sudah dipilah. Tapi aku masih bingung, apakah semua barang harus dicuci dulu atau cukup dipisahkan berdasarkan jenisnya?
+
+**Aku — 13.14**
+
+Nah, berarti bagian persiapan materialnya masih kurang jelas. Kalau dari daftar ketentuan yang dikirim A, memang ada beberapa jenis material yang harus bersih dan kering.
+
+**C — 13.16**
+
+Terus kalau ada barang yang jenisnya nggak ada di daftar, berarti nggak boleh dibawa?
+
+**Aku — 13.18**
+
+Untuk sementara, lebih aman kalau peserta mengonfirmasi dulu ke panitia daripada menganggap semua barang bisa diterima.
+
+**B — 13.20**
+
+Berarti kita tambahkan keterangan itu di poster?
+
+**Aku — 13.21**
+
+Iya. Aku juga mau pisahkan daftar material yang diterima dengan instruksi persiapannya supaya lebih gampang dibaca.
+
+#### 3. Mengevaluasi saran AI dan memeriksa kebenarannya
+
+15 Desember 2025 · Grup WhatsApp: Review Publikasi
+
+**Aku — 13.35**
+
+Aku tadi coba minta ChatGPT kasih contoh penjelasan yang lebih sederhana. Ada saran untuk menambahkan contoh material yang bisa diterima supaya pembaca lebih mudah memahami kategorinya.
+
+**B — 13.37**
+
+Contohnya langsung dimasukin aja?
+
+**Aku — 13.38**
+
+Nggak semuanya. Ada beberapa contoh yang belum tentu sesuai daftar dari pengelola. Aku mau cocokkan dulu sebelum dipakai.
+
+**A — 13.40**
+
+Bagus. Jangan sampai contoh tambahan malah bikin orang membawa barang yang sebenarnya nggak diterima.
+
+**C — 13.42**
+
+Menurutku contoh memang membantu, tapi kalau salah justru bikin bingung.
+
+**Aku — 13.44**
+
+Iya. Jadi aku pakai saran AI untuk memperbaiki cara menjelaskan, bukan menjadikan contoh yang diberikan sebagai sumber informasi teknis.
+
+**A — 13.46**
+
+Aku sudah cek ulang. Contoh yang kamu ambil sudah sesuai dengan daftar final.
+
+**Aku — 13.48**
+
+Oke, berarti yang itu bisa dipakai. Sisanya aku hapus karena belum ada konfirmasi.
+
+#### 4. Hasil revisi dan persetujuan publikasi
+
+15 Desember 2025 · Grup WhatsApp: Komunitas Hijau 🌱
+
+**Aku — 15.02**
+
+Ini draft revisinya. Sekarang ada tiga bagian: daftar material yang diterima, cara mempersiapkannya, dan kontak panitia kalau ada yang masih ingin ditanyakan.
+
+**C — 15.04**
+
+Aku baca lagi. Sekarang lebih gampang dipahami. Aku juga jadi tahu apa yang harus dilakukan sebelum datang.
+
+**B — 15.06**
+
+Layout-nya sudah aku sesuaikan. Daftar material dan instruksinya aku pisahkan supaya nggak terlalu padat.
+
+**A — 15.08**
+
+Aku sudah cek informasi teknisnya. Sudah sesuai dengan ketentuan yang diberikan pengelola.
+
+**Aku — 15.10**
+
+Oke, berarti dari sisi informasi dan keterbacaan sudah diperiksa. Kita bisa lanjut publikasi.
+
+**B — 15.12**
+
+Siap, aku jadwalkan post-nya.
+
+**Aku — 15.14**
+
+Makasih. Kali ini ternyata lebih enak kalau informasi teknisnya dibereskan dulu sebelum mulai menyusun kalimat.
+
+### Analisis Tindak Lanjut
+
+Percakapan ini menunjukkan perubahan cara saya mengevaluasi komunikasi publik. Sebelumnya, saya lebih berfokus pada bagaimana menyusun kalimat yang jelas dan sederhana. Namun, proses tersebut belum tentu memastikan bahwa informasi yang disampaikan sudah benar-benar lengkap, terverifikasi, dan dipahami dengan tepat oleh pembaca.
+
+Saya kemudian menerapkan proses penyusunan publikasi yang lebih terarah:
+
+1. **Konfirmasi informasi teknis:** Memastikan daftar material dan ketentuan persiapannya sudah dikonfirmasi oleh pihak yang berwenang sebelum mulai menulis.
+2. **Pengujian pemahaman pembaca:** Meminta seseorang yang belum memahami konteks kegiatan untuk membaca draft dan menjelaskan kembali apa yang dipahaminya.
+3. **Pemisahan informasi:** Memisahkan daftar material yang diterima, instruksi persiapan, dan informasi kontak panitia agar pembaca lebih mudah menemukan informasi yang dibutuhkan.
+4. **Evaluasi saran AI:** Menggunakan AI untuk memperbaiki penyampaian informasi, tetapi memeriksa contoh dan rekomendasinya terhadap ketentuan resmi sebelum digunakan.
+5. **Pemeriksaan sebelum publikasi:** Memastikan koordinator memeriksa ketepatan informasi teknis, sementara anggota yang menangani desain menyesuaikan layout agar informasi mudah dibaca.
+6. **Penanganan ketidakpastian:** Jika terdapat informasi yang belum dikonfirmasi atau material yang belum jelas status penerimaannya, pembaca diarahkan untuk menghubungi panitia daripada membuat asumsi sendiri.
+
+### Adaptation dan Next Practice
+
+Tindak lanjut ini menghasilkan perubahan dalam proses kerja saya. Penyusunan publikasi tidak lagi dimulai dengan langsung merancang kalimat, tetapi dengan memastikan informasi yang menjadi dasar pesan sudah lengkap dan terverifikasi.
+
+Saya juga mulai menggunakan pengujian pemahaman pembaca sebagai bagian dari review. Dengan meminta seseorang menjelaskan kembali isi publikasi, saya dapat menemukan bagian yang masih ambigu tanpa hanya mengandalkan penilaian pribadi.
+
+Pada publikasi berikutnya, saya akan menerapkan urutan kerja yang sama: mengonfirmasi informasi teknis, menyusun draft, menguji pemahaman pembaca, memeriksa saran AI, lalu meminta validasi sebelum publikasi.
+
+**Pembelajaran utama:** Komunikasi publik yang bertanggung jawab memerlukan tiga hal yang berjalan bersama: ketepatan informasi, kejelasan penyampaian, dan pemahaman penerima. Informasi yang benar belum tentu dipahami dengan benar, sehingga proses review perlu menguji keduanya tanpa mengorbankan akurasi.
+
+## Tindak Lanjut
+
+**Waktu:** 28 November 2026, pukul 10.15–10.22.
+
+Setelah mengevaluasi proses penentuan scope dan diskusi mengenai usulan fitur QR code, aku menyadari bahwa kesepakatan mengenai batas proyek perlu ditegaskan agar tidak hanya menjadi keputusan sementara dalam percakapan. Tanpa rangkuman yang jelas, kelompok berisiko memiliki pemahaman berbeda mengenai fitur yang harus diselesaikan dan fitur yang hanya menjadi rencana pengembangan.
+
+Karena itu, aku merangkum kembali hasil diskusi bersama anggota kelompok melalui WhatsApp. Tujuannya adalah memastikan semua anggota memiliki pemahaman yang sama mengenai scope awal, fitur lanjutan, dan prioritas pengerjaan.
+
+### Evidence Percakapan WhatsApp: Menegaskan Kesepakatan Scope
+
+**GRUP PROYEK INVENTARIS | 28 NOVEMBER 2026**
+
+**Aku — 10.15**
+
+Aku rangkum hasil diskusi kemarin ya. Scope awal tetap mencakup pencatatan inventaris, status ketersediaan barang, dan transaksi peminjaman serta pengembalian.
+
+**Aku — 10.16**
+
+QR code, notifikasi otomatis, dan laporan statistik masuk daftar pengembangan lanjutan.
+
+**A — 10.18**
+
+Sudah sesuai. Aku akan pantau progres fitur utama dulu.
+
+**B — 10.19**
+
+Backend tetap sesuai pembagian awal.
+
+**C — 10.20**
+
+Desain juga nggak perlu dirombak. Aku lanjut sesuai rancangan awal.
+
+**Aku — 10.22**
+
+Oke, nanti kalau ada usulan fitur baru lagi, kita evaluasi dulu dampaknya sebelum mengubah target pengerjaan.
+
+### Analisis Tindak Lanjut
+
+Percakapan ini menunjukkan bahwa aku tidak hanya berusaha mencapai kesepakatan saat diskusi berlangsung, tetapi juga memastikan keputusan tersebut dipahami bersama oleh seluruh anggota kelompok.
+
+Ada tiga hal yang menjadi tindak lanjut dari proses komunikasi tersebut:
+
+1. **Memperjelas scope awal:** Aku merangkum fitur yang menjadi target utama, yaitu pencatatan inventaris, status ketersediaan barang, serta transaksi peminjaman dan pengembalian. Dengan begitu, kelompok memiliki acuan yang sama mengenai hasil yang perlu diselesaikan.
+
+2. **Mendokumentasikan fitur lanjutan:** QR code, notifikasi otomatis, dan laporan statistik tetap dicatat sebagai kemungkinan pengembangan berikutnya. Ide tersebut tidak diabaikan, tetapi juga tidak otomatis menjadi tambahan pekerjaan dalam proyek yang sedang berjalan.
+
+3. **Menjaga konsistensi pembagian tugas:** Setelah scope ditegaskan, A dapat memantau progres fitur utama, B melanjutkan implementasi backend, dan C meneruskan desain antarmuka tanpa perlu melakukan perubahan berdasarkan fitur yang belum disepakati.
+
+Tindak lanjut ini juga membantu mengurangi kemungkinan perubahan pekerjaan yang tidak terencana. Ketika muncul ide baru, kelompok memiliki dasar untuk mengevaluasinya terlebih dahulu, bukan langsung mengubah target pengerjaan.
+
+### Adaptation dan Next Practice
+
+Dari pengalaman ini, aku mulai menerapkan kebiasaan untuk tidak hanya membahas batas proyek pada awal pengerjaan, tetapi juga mendokumentasikan dan mengingatkan kembali kesepakatan tersebut ketika muncul usulan perubahan.
+
+Untuk proyek berikutnya, aku ingin mempertahankan proses berikut:
+
+1. **Menentukan kebutuhan utama sejak awal:** Mengidentifikasi masalah pengguna yang perlu diselesaikan sebelum menyusun daftar fitur.
+2. **Mempertimbangkan kapasitas tim:** Membahas kompleksitas implementasi, waktu, dan pekerjaan yang sudah berjalan sebelum menetapkan target.
+3. **Memisahkan scope utama dan pengembangan lanjutan:** Mencatat ide tambahan tanpa langsung menjadikannya kewajiban dalam versi awal.
+4. **Mengevaluasi perubahan secara bersama:** Memberikan ruang kepada setiap anggota untuk menjelaskan dampak usulan baru terhadap bagian pekerjaan masing-masing.
+5. **Menegaskan hasil keputusan:** Merangkum perubahan atau kesepakatan agar seluruh anggota memiliki acuan yang sama.
+
+**Pembelajaran utama:** Menentukan batas proyek bukan berarti membatasi kreativitas atau menolak ide baru. Batas proyek membantu kelompok menjaga fokus, sementara dokumentasi ide lanjutan tetap memberikan ruang untuk pengembangan di masa depan. Komunikasi yang efektif juga tidak berhenti ketika semua anggota menyetujui suatu keputusan, tetapi perlu memastikan keputusan tersebut dipahami dan dapat dijadikan acuan bersama.
+
+## Self-assessment
+
+| Dimensi | Skor 1–4 | Evidence singkat |
+|---|---:|---|
+| Person & Character | 4 | Memahami perbedaan peran anggota komunitas, koordinator, pembuat desain, dan calon peserta serta menjaga batas wewenang dalam komunikasi |
+| Objective & State | 4 | Menetapkan tujuan untuk memperjelas ketentuan kegiatan dan mengurangi kemungkinan peserta membawa material yang tidak diterima |
+| Repertoire & Language | 4 | Menggunakan AI sebagai Mirror dan Coach melalui prompt asli, mengevaluasi output, serta merevisi bahasa tanpa menjadikan saran AI sebagai aturan teknis |
+| Response & Adaptation | 4 | Meminta konfirmasi A, menerima masukan B dan C, menolak saran AI yang belum terverifikasi, serta menambahkan arahan untuk menghubungi panitia |
+| Agreement, Action & Relationship | 4 | Menjaga informasi teknis sesuai ketentuan, mempublikasikan poster revisi, dan membantu menjawab pertanyaan peserta berdasarkan informasi terverifikasi |
+
+**Total: 20 / 20 — Lanjut.**
+
+::: {.assessor-only}
+### Assessment dosen
+
+**Skor:** — / 20  
+**Evidence yang mendukung:** —  
+**Prioritas perbaikan:** —  
+**Keputusan:** Belum dinilai / Perlu revisi / Tercapai
 :::
-
-{{< include ../includes/evidence-template.md >}}
