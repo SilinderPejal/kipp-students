@@ -1,0 +1,1211 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="id" xml:lang="id"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.10.18">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+<meta name="description" content="Capstone komunikasi dalam pengembangan prototipe aplikasi informasi kegiatan kampus: negosiasi scope, penentuan prioritas fitur, pembagian ownership, replay pendekatan komunikasi, dan refleksi satu semester.">
+
+<title>Capstone Performance Portfolio – Portfolio KIPP-2</title>
+<style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+</style>
+
+
+<script src="../site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="../site_libs/quarto-nav/headroom.min.js"></script>
+<script src="../site_libs/clipboard/clipboard.min.js"></script>
+<script src="../site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="../site_libs/quarto-search/fuse.min.js"></script>
+<script src="../site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="../">
+<link href="../portfolio/UAS/index.html" rel="next">
+<link href="../portfolio/week-14.html" rel="prev">
+<link href="../assets/logo.png" rel="icon" type="image/png">
+<script src="../site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="../site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="../site_libs/quarto-html/popper.min.js"></script>
+<script src="../site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="../site_libs/quarto-html/anchor.min.js"></script>
+<link href="../site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-64a204ab8560d761af7679ceaba22944.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="../site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="../site_libs/bootstrap/bootstrap-e068420ea456326da06e1a0f8a236e46.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "navbar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "end",
+  "type": "overlay",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "Tidak ada hasil",
+    "search-matching-documents-text": "dokumen cocok",
+    "search-copy-link-title": "Salin tautan untuk mencari",
+    "search-hide-matches-text": "Sembunyikan kecocokan lainnya",
+    "search-more-match-text": "kecocokan lainnya di dokumen ini",
+    "search-more-matches-text": "kecocokan lainnya di dokumen ini",
+    "search-clear-button-title": "Hapus",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Batal",
+    "search-submit-button-title": "Kirim",
+    "search-label": "Mencari"
+  }
+}</script>
+<style>html{ scroll-behavior: smooth; }</style>
+
+
+</head>
+
+<body class="nav-sidebar docked nav-fixed quarto-light">
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+    <nav class="navbar navbar-expand-lg " data-bs-theme="dark">
+      <div class="navbar-container container-fluid">
+      <div class="navbar-brand-container mx-auto">
+    <a href="../index.html" class="navbar-brand navbar-brand-logo">
+    <img src="../assets/logo.png" alt="" class="navbar-logo light-content">
+    <img src="../assets/logo.png" alt="" class="navbar-logo dark-content">
+    </a>
+    <a class="navbar-brand" href="../index.html">
+    <span class="navbar-title">Portfolio KIPP-2</span>
+    </a>
+  </div>
+            <div id="quarto-search" class="" title="Mencari"></div>
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" role="menu" aria-expanded="false" aria-label="Alihkan navigasi" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+  <span class="navbar-toggler-icon"></span>
+</button>
+          <div class="collapse navbar-collapse" id="navbarCollapse">
+            <ul class="navbar-nav navbar-nav-scroll me-auto">
+  <li class="nav-item">
+    <a class="nav-link" href="../index.html"> 
+<span class="menu-text">Beranda</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../course/index.html"> 
+<span class="menu-text">Perkuliahan</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link active" href="../portfolio/index.html" aria-current="page"> 
+<span class="menu-text">Portfolio</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../examples/index.html"> 
+<span class="menu-text">Contoh</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../lk/index.html"> 
+<span class="menu-text">Lembar Kerja</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../slides.html"> 
+<span class="menu-text">Slide</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../slides-pdf/index.html"> 
+<span class="menu-text">Slide PDF</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../assessment/index.html"> 
+<span class="menu-text">Assessment</span></a>
+  </li>  
+</ul>
+            <ul class="navbar-nav navbar-nav-scroll ms-auto">
+  <li class="nav-item">
+    <a class="nav-link" href="../about.html"> 
+<span class="menu-text">Profil</span></a>
+  </li>  
+</ul>
+          </div> <!-- /navcollapse -->
+            <div class="quarto-navbar-tools">
+</div>
+      </div> <!-- /container-fluid -->
+    </nav>
+  <nav class="quarto-secondary-nav">
+    <div class="container-fluid d-flex">
+      <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Alihkan bilah sisi" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+        <i class="bi bi-layout-text-sidebar-reverse"></i>
+      </button>
+        <nav class="quarto-page-breadcrumbs" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../portfolio/week-15.html">Capstone Performance Portfolio</a></li></ol></nav>
+        <a class="flex-grow-1" role="navigation" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Alihkan bilah sisi" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
+        </a>
+    </div>
+  </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article page-navbar">
+<!-- sidebar -->
+  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation docked overflow-auto">
+    <div class="sidebar-menu-container"> 
+    <ul class="list-unstyled mt-1">
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../portfolio/index.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Indeks Portfolio</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../portfolio/week-01.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Character Map</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../portfolio/week-02.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Intra-Self Communication Journal</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../portfolio/week-03.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Relationship Conversation</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../portfolio/week-04.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Five-Language Translation Portfolio</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../portfolio/week-05.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Professional Discovery Interview</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../portfolio/week-06.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Target–Attention Challenge</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../portfolio/week-07.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Problem–Solution Interest Pitch</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../portfolio/week-08.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Portfolio Minggu 8 — UTS KIPP</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../portfolio/week-09.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Desire-State Communication</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../portfolio/week-10.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Portfolio Minggu 10 — Action &amp; Agreement Challenge</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../portfolio/week-11.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Portfolio Minggu 11 — Multi-Person Negotiation Challenge</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../portfolio/week-12.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Community Communication Challenge</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../portfolio/week-13.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Public Contribution Challenge</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../portfolio/week-14.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">AI-Mediated Communication Design</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../portfolio/week-15.html" class="sidebar-item-text sidebar-link active">
+ <span class="menu-text">Capstone Performance Portfolio</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../portfolio/UAS/index.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Portfolio UAS — KIPP Triune Academic Commons</span></a>
+  </div>
+</li>
+    </ul>
+    </div>
+</nav>
+<div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" class="toc-active">
+    <h2 id="toc-title">Di halaman ini</h2>
+   
+  <ul>
+  <li><a href="#kompetensi-target" id="toc-kompetensi-target" class="nav-link active" data-scroll-target="#kompetensi-target">Kompetensi target</a></li>
+  <li><a href="#evidence-wajib" id="toc-evidence-wajib" class="nav-link" data-scroll-target="#evidence-wajib">Evidence wajib</a></li>
+  <li><a href="#konteks-performance" id="toc-konteks-performance" class="nav-link" data-scroll-target="#konteks-performance">Konteks performance</a></li>
+  <li><a href="#evidence" id="toc-evidence" class="nav-link" data-scroll-target="#evidence">Evidence</a></li>
+  <li><a href="#analisis-komunikasi" id="toc-analisis-komunikasi" class="nav-link" data-scroll-target="#analisis-komunikasi">Analisis komunikasi</a></li>
+  <li><a href="#penggunaan-ai" id="toc-penggunaan-ai" class="nav-link" data-scroll-target="#penggunaan-ai">Penggunaan AI</a>
+  <ul class="collapse">
+  <li><a href="#prompt-asli" id="toc-prompt-asli" class="nav-link" data-scroll-target="#prompt-asli">1. Prompt asli</a></li>
+  <li><a href="#penilaian-terhadap-output-ai" id="toc-penilaian-terhadap-output-ai" class="nav-link" data-scroll-target="#penilaian-terhadap-output-ai">2. Penilaian terhadap output AI</a></li>
+  <li><a href="#batas-penggunaan-ai" id="toc-batas-penggunaan-ai" class="nav-link" data-scroll-target="#batas-penggunaan-ai">3. Batas penggunaan AI</a></li>
+  <li><a href="#privacy-dan-authority-review" id="toc-privacy-dan-authority-review" class="nav-link" data-scroll-target="#privacy-dan-authority-review">4. Privacy dan authority review</a></li>
+  </ul></li>
+  <li><a href="#feedback-dan-tindak-lanjut" id="toc-feedback-dan-tindak-lanjut" class="nav-link" data-scroll-target="#feedback-dan-tindak-lanjut">Feedback dan tindak lanjut</a></li>
+  <li><a href="#refleksi-satu-semester" id="toc-refleksi-satu-semester" class="nav-link" data-scroll-target="#refleksi-satu-semester">Refleksi satu semester</a></li>
+  <li><a href="#self-assessment" id="toc-self-assessment" class="nav-link" data-scroll-target="#self-assessment">Self-assessment</a>
+  <ul class="collapse">
+  <li><a href="#assessment-dosen" id="toc-assessment-dosen" class="nav-link" data-scroll-target="#assessment-dosen">Assessment dosen</a></li>
+  </ul></li>
+  </ul>
+</nav>
+    </div>
+<!-- main -->
+<main class="content" id="quarto-document-content">
+
+<header id="title-block-header" class="quarto-title-block default">
+<div class="quarto-title">
+<h1 class="title">Capstone Performance Portfolio</h1>
+  <div class="quarto-categories">
+    <div class="quarto-category">Assessment</div>
+    <div class="quarto-category">Capstone</div>
+    <div class="quarto-category">Communication</div>
+  </div>
+  </div>
+
+<div>
+  <div class="description">
+    Capstone komunikasi dalam pengembangan prototipe aplikasi informasi kegiatan kampus: negosiasi scope, penentuan prioritas fitur, pembagian ownership, replay pendekatan komunikasi, dan refleksi satu semester.
+  </div>
+</div>
+
+
+<div class="quarto-title-meta">
+
+    
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<section id="kompetensi-target" class="level2">
+<h2 class="anchored" data-anchor-id="kompetensi-target">Kompetensi target</h2>
+<p>Mengintegrasikan person, character, objective, state, repertoire, language, response, agreement, action, relationship, dan AI judgment dalam satu pengalaman komunikasi yang menunjukkan perubahan perilaku.</p>
+<p>Kompetensi ini ditunjukkan melalui kemampuan memahami kepentingan anggota kelompok, merespons keberatan, menyesuaikan usulan berdasarkan kapasitas tim, mencapai kesepakatan, serta mengevaluasi penggunaan AI secara kritis.</p>
+</section>
+<section id="evidence-wajib" class="level2">
+<h2 class="anchored" data-anchor-id="evidence-wajib">Evidence wajib</h2>
+<ul>
+<li>Person/character/state map dan performance plan.</li>
+<li>Transkrip diskusi dan decisive adaptation.</li>
+<li>Feedback anggota kelompok dan observer informal.</li>
+<li>Replay atau penerapan pendekatan komunikasi yang baru.</li>
+<li>Agreement/action, pembagian ownership, dan relationship outcome.</li>
+<li>AI prompt, output yang dievaluasi, serta keputusan menerima, merevisi, atau menolak saran AI.</li>
+<li>Refleksi satu semester dan self-assessment.</li>
+</ul>
+</section>
+<section id="konteks-performance" class="level2">
+<h2 class="anchored" data-anchor-id="konteks-performance">Konteks performance</h2>
+<p><strong>Tanggal dan setting:</strong></p>
+<p>10 November 2026, dalam diskusi kelompok pengembangan prototipe aplikasi informasi kegiatan kampus.</p>
+<p>Pada saat itu, aku dan tiga anggota kelompok sedang mengembangkan aplikasi yang bertujuan membantu mahasiswa menemukan informasi kegiatan, seperti daftar acara, lokasi, jadwal, dan persyaratan pendaftaran.</p>
+<p>Aku mengusulkan beberapa fitur sekaligus, yaitu pencarian kegiatan, peta interaktif, notifikasi perubahan jadwal, dan sistem rekomendasi kegiatan. Menurutku, semakin banyak fitur akan membuat aplikasi semakin bermanfaat bagi pengguna.</p>
+<p>Namun, anggota kelompok menyampaikan bahwa jumlah fitur tersebut berpotensi terlalu banyak untuk diselesaikan sesuai tenggat. Beberapa pekerjaan teknis dan desain juga belum selesai. Diskusi kemudian berkembang menjadi pembahasan mengenai prioritas, kompleksitas implementasi, dan kapasitas anggota kelompok.</p>
+<p><strong>Persons dan relationship:</strong></p>
+<p>Aku berperan dalam mengusulkan konsep dan fitur, merumuskan kebutuhan, serta membantu menguji alur penggunaan. Aku memiliki kecenderungan mengembangkan banyak kemungkinan fitur karena ingin aplikasi memiliki manfaat nyata bagi mahasiswa.</p>
+<p>Stakeholder lainnya:</p>
+<ol type="1">
+<li><strong>A — Ketua kelompok dan koordinator.</strong> Bertanggung jawab mengatur progres, menjaga tenggat, dan memastikan ruang lingkup proyek realistis.</li>
+<li><strong>B — Backend developer.</strong> Memperhatikan kompleksitas implementasi, struktur data, dan waktu pengerjaan.</li>
+<li><strong>C — UI designer dan dokumentasi.</strong> Memperhatikan konsistensi desain serta dampak perubahan fitur terhadap pekerjaan antarmuka.</li>
+</ol>
+<p>Hubungan kerja sudah terbentuk melalui proses pengembangan proyek. Setiap anggota memiliki tanggung jawab berbeda, sehingga perubahan fitur dapat berdampak pada pekerjaan anggota lainnya.</p>
+<p><strong>Objective dan initial state:</strong></p>
+<p>Tujuan awalku adalah mengembangkan aplikasi dengan fitur yang cukup lengkap agar dapat memberikan manfaat lebih besar kepada mahasiswa.</p>
+<p>Namun, setelah menerima keberatan anggota kelompok, tujuan komunikasiku berubah menjadi:</p>
+<ul>
+<li>Menentukan kebutuhan utama pengguna.</li>
+<li>Memisahkan fitur utama dan fitur pengembangan lanjutan.</li>
+<li>Menyesuaikan ruang lingkup dengan waktu dan kapasitas tim.</li>
+<li>Menghindari perubahan fitur yang menyebabkan pekerjaan anggota lain harus terus direvisi.</li>
+<li>Menyepakati pembagian pekerjaan yang realistis.</li>
+<li>Memastikan prototipe dapat diselesaikan dan didemonstrasikan.</li>
+</ul>
+<p>Pada awalnya, aku menganggap bahwa semakin banyak fitur akan semakin baik dan bahwa fitur-fitur tersebut masih dapat disederhanakan agar semuanya masuk ke dalam prototipe. Aku belum sepenuhnya mempertimbangkan beban implementasi dan desain yang harus ditanggung anggota kelompok.</p>
+</section>
+<section id="evidence" class="level2">
+<h2 class="anchored" data-anchor-id="evidence">Evidence</h2>
+<div class="evidence-block">
+<section id="personcharacterstate-map-dan-performance-plan" class="level3">
+<h3 class="anchored" data-anchor-id="personcharacterstate-map-dan-performance-plan">1. Person/Character/State Map dan Performance Plan</h3>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 25%">
+<col style="width: 25%">
+<col style="width: 25%">
+<col style="width: 25%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Person / Character</th>
+<th>Role &amp; Power</th>
+<th>Objective / Concern</th>
+<th>Initial State</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>Aku</strong></td>
+<td>Pengusul konsep dan fitur, membantu merumuskan kebutuhan dan pengujian</td>
+<td>Ingin aplikasi memiliki banyak fungsi yang bermanfaat bagi mahasiswa</td>
+<td><strong>Action:</strong> Aktif mengusulkan beberapa fitur sekaligus</td>
+</tr>
+<tr class="even">
+<td><strong>A</strong></td>
+<td>Ketua kelompok dan koordinator</td>
+<td>Memastikan proyek selesai sesuai tenggat dan scope tetap realistis</td>
+<td><strong>Interest:</strong> Menyukai ide aplikasi, tetapi khawatir terhadap kapasitas tim</td>
+</tr>
+<tr class="odd">
+<td><strong>B</strong></td>
+<td>Backend developer</td>
+<td>Menghindari kompleksitas teknis yang berlebihan dan menyelesaikan struktur data</td>
+<td><strong>Attention:</strong> Kritis terhadap kebutuhan implementasi tambahan</td>
+</tr>
+<tr class="even">
+<td><strong>C</strong></td>
+<td>UI designer dan dokumentasi</td>
+<td>Menjaga konsistensi desain dan menghindari pekerjaan revisi berulang</td>
+<td><strong>Attention:</strong> Mempertimbangkan dampak perubahan fitur terhadap desain</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Performance plan:</strong></p>
+<ol type="1">
+<li>Menyampaikan gagasan awal dan tujuan setiap fitur.</li>
+<li>Mendengarkan keberatan anggota kelompok berdasarkan tanggung jawab masing-masing.</li>
+<li>Mengevaluasi fitur berdasarkan kebutuhan pengguna, kompleksitas, dan kapasitas tim.</li>
+<li>Mengelompokkan fitur menjadi fitur utama dan pengembangan lanjutan.</li>
+<li>Menyepakati pembagian pekerjaan dan batas scope.</li>
+<li>Mengevaluasi progres dan menerapkan pendekatan yang sama pada diskusi berikutnya.</li>
+</ol>
+</section>
+<section id="cuplikan-transkrip-dan-decisive-adaptation-10-november-2026" class="level3">
+<h3 class="anchored" data-anchor-id="cuplikan-transkrip-dan-decisive-adaptation-10-november-2026">2. Cuplikan Transkrip dan Decisive Adaptation (10 November 2026)</h3>
+<p>Berikut transkrip diskusi kelompok yang menjadi evidence proses negosiasi ruang lingkup proyek.</p>
+<blockquote class="blockquote">
+<p><strong>Aku — 19.12:</strong> Mengusulkan fitur pencarian, peta interaktif, notifikasi, dan rekomendasi kegiatan.</p>
+<p><strong>A — 19.15:</strong> Menanyakan apakah semua fitur tersebut realistis untuk diselesaikan sebelum tenggat.</p>
+<p><strong>Aku — 19.17:</strong> Menanggapi bahwa fitur-fitur tersebut mungkin bisa disederhanakan.</p>
+<p><strong>B — 19.20:</strong> Menjelaskan bahwa masalahnya bukan hanya kompleksitas fitur. Notifikasi dan rekomendasi membutuhkan proses tambahan, sementara struktur data belum selesai.</p>
+<p><strong>C — 19.22:</strong> Menyampaikan bahwa penambahan fitur dapat menyebabkan perubahan desain dan menambah waktu implementasi serta revisi.</p>
+<p><strong>Aku — 19.25:</strong> Mengakui bahwa sebelumnya aku lebih berfokus pada kemungkinan fitur daripada waktu dan kapasitas pengerjaan.</p>
+<p><strong>Aku — 19.26:</strong> Mengusulkan agar kelompok memprioritaskan kebutuhan utama pengguna dan menunda fitur yang kurang penting.</p>
+<p><strong>A — 19.29:</strong> Menyetujui bahwa kebutuhan utama mahasiswa adalah menemukan kegiatan dan memperoleh informasi yang diperlukan.</p>
+<p><strong>B — 19.31:</strong> Menyampaikan bahwa backend dapat lebih dahulu berfokus pada data kegiatan, pencarian, dan filter.</p>
+<p><strong>Aku — 19.32:</strong> Mengusulkan agar notifikasi dan rekomendasi tidak dimasukkan ke dalam ruang lingkup prototipe awal.</p>
+<p><strong>C — 19.34:</strong> Menyampaikan bahwa desain akan lebih jelas jika fitur utama sudah ditentukan.</p>
+<p><strong>A — 19.36:</strong> Menyetujui tiga fitur utama: daftar kegiatan, detail kegiatan, dan informasi lokasi.</p>
+<p><strong>Aku — 19.38:</strong> Menyetujui bahwa tiga fitur yang berfungsi lebih baik daripada banyak fitur yang belum selesai.</p>
+<p><strong>B — 19.40:</strong> Mulai berfokus pada pekerjaan data dan pencarian.</p>
+<p><strong>C — 19.41:</strong> Mulai menyiapkan wireframe berdasarkan ruang lingkup yang telah disepakati.</p>
+</blockquote>
+<p><strong>Decisive adaptation:</strong></p>
+<p>Perubahan penting terjadi ketika aku mengakui bahwa aku terlalu berfokus pada kemungkinan fitur daripada kapasitas pengerjaan.</p>
+<p>Awalnya aku ingin mempertahankan banyak fitur karena melihat potensi manfaatnya. Namun, setelah mendengar penjelasan B dan C, aku menyadari bahwa setiap fitur memiliki konsekuensi teknis dan desain yang berbeda.</p>
+<p>Aku kemudian mengubah pendekatan dari mempertahankan semua ide menjadi memprioritaskan kebutuhan utama pengguna.</p>
+<p>Keputusan tersebut bukan sekadar mengurangi jumlah fitur, tetapi mengubah cara kelompok mengevaluasi usulan. Fitur harus dipertimbangkan berdasarkan manfaat, kompleksitas, waktu pengerjaan, dan kapasitas anggota.</p>
+</section>
+<section id="agreement-ownership-dan-pembagian-pekerjaan" class="level3">
+<h3 class="anchored" data-anchor-id="agreement-ownership-dan-pembagian-pekerjaan">3. Agreement, Ownership, dan Pembagian Pekerjaan</h3>
+<p>Kelompok menyepakati tiga fitur utama untuk prototipe awal:</p>
+<ol type="1">
+<li><strong>Daftar kegiatan dengan pencarian dan filter.</strong> Pengguna dapat melihat kegiatan yang tersedia dan mencari kegiatan berdasarkan informasi yang relevan.</li>
+<li><strong>Detail kegiatan.</strong> Halaman detail menampilkan informasi seperti jadwal, lokasi, dan persyaratan kegiatan.</li>
+<li><strong>Informasi lokasi melalui tautan peta eksternal.</strong> Prototipe menggunakan tautan menuju aplikasi peta eksternal, bukan mengembangkan peta interaktif sendiri.</li>
+</ol>
+<p>Fitur rekomendasi dan notifikasi otomatis ditunda sampai proyek selesai. Peta interaktif juga tidak dipertahankan dalam bentuk implementasi sendiri karena kelompok memilih alternatif tautan peta eksternal.</p>
+<p><strong>Pembagian pekerjaan setelah scope disepakati:</strong></p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 50%">
+<col style="width: 50%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Anggota</th>
+<th>Ownership / Tanggung Jawab</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>A</td>
+<td>Koordinasi kelompok dan integrasi pekerjaan</td>
+</tr>
+<tr class="even">
+<td>B</td>
+<td>Backend, struktur data kegiatan, serta pencarian dan filter</td>
+</tr>
+<tr class="odd">
+<td>C</td>
+<td>Wireframe, tampilan antarmuka, dan dokumentasi</td>
+</tr>
+<tr class="even">
+<td>Aku</td>
+<td>Perumusan kebutuhan, pengujian alur penggunaan, dan pemeriksaan konsistensi</td>
+</tr>
+</tbody>
+</table>
+<p>Pembagian tugas tersebut benar-benar dijalankan. Namun, pekerjaan tidak sepenuhnya terpisah karena integrasi data dan tampilan tetap membutuhkan koordinasi antaranggota.</p>
+</section>
+<section id="feedback-anggota-dan-relationship-outcome" class="level3">
+<h3 class="anchored" data-anchor-id="feedback-anggota-dan-relationship-outcome">4. Feedback Anggota dan Relationship Outcome</h3>
+<p>Setelah diskusi, A memberikan feedback secara langsung bahwa pembahasan menjadi lebih terarah setelah kelompok mulai menentukan prioritas.</p>
+<p>Feedback anggota kelompok:</p>
+<ul>
+<li><strong>A:</strong> Pembahasan menjadi lebih terarah setelah prioritas fitur ditentukan.</li>
+<li><strong>B:</strong> Lebih mudah memperkirakan implementasi karena scope sudah dibatasi.</li>
+<li><strong>C:</strong> Pembagian pekerjaan menjadi lebih jelas dan desain tidak perlu terus-menerus menyesuaikan penambahan fitur.</li>
+</ul>
+<p>Tidak semua anggota langsung menyetujui setiap perubahan. A awalnya masih ingin mempertahankan peta interaktif. Namun, setelah mempertimbangkan waktu dan kompleksitas implementasi, A akhirnya menerima penggunaan tautan peta eksternal.</p>
+<p>Perubahan ini menunjukkan bahwa kesepakatan tidak selalu berarti seluruh anggota langsung memiliki preferensi yang sama. Kelompok perlu membandingkan alternatif dan mempertimbangkan konsekuensinya sebelum mengambil keputusan.</p>
+<p>Setelah ruang lingkup dibatasi, hubungan kerja terasa lebih nyaman. Anggota kelompok tidak perlu terus-menerus menyesuaikan pekerjaan akibat penambahan fitur baru.</p>
+</section>
+<section id="observer-feedback-dan-replay-17-november-2026" class="level3">
+<h3 class="anchored" data-anchor-id="observer-feedback-dan-replay-17-november-2026">5. Observer Feedback dan Replay (17 November 2026)</h3>
+<p>A sebagai ketua kelompok memberikan pengamatan informal terhadap cara aku menyampaikan usulan. Feedback disampaikan secara lisan setelah diskusi awal, bukan melalui chat atau laporan observasi formal.</p>
+<p>A menyampaikan bahwa pembahasan menjadi lebih terarah setelah kelompok mulai menentukan prioritas.</p>
+<p>Pada diskusi 17 November, aku mencoba menerapkan pendekatan yang sama ketika muncul usulan untuk menambahkan fitur kalender kegiatan.</p>
+<p>Aku tidak langsung menerima atau menolak usulan tersebut. Aku mengajak kelompok mempertimbangkan:</p>
+<ul>
+<li>Manfaat fitur kalender bagi pengguna.</li>
+<li>Waktu dan kompleksitas implementasi.</li>
+<li>Dampaknya terhadap fitur yang sudah dikerjakan.</li>
+<li>Kapasitas anggota kelompok untuk mengerjakannya tanpa mengganggu penyelesaian prototipe.</li>
+</ul>
+<p>Diskusi 17 November menjadi contoh <strong>replay</strong>, yaitu penerapan pendekatan komunikasi yang telah dipelajari dari diskusi sebelumnya.</p>
+<p>Perubahan perilaku yang ingin aku tunjukkan adalah tidak langsung menerima ide baru hanya karena terdengar menarik, tetapi mengevaluasi manfaat dan konsekuensinya terlebih dahulu.</p>
+<p>Tidak ada observer formal dalam proses ini. Evidence yang digunakan adalah feedback informal dari A dan penerapan pendekatan baru dalam diskusi berikutnya.</p>
+</section>
+<section id="hasil-nyata-proyek" class="level3">
+<h3 class="anchored" data-anchor-id="hasil-nyata-proyek">6. Hasil Nyata Proyek</h3>
+<p>Setelah scope dipersempit, prototipe berhasil dibuat dan didemonstrasikan kepada dosen pada akhir November 2026.</p>
+<p>Ketiga fitur utama berhasil dibuat, dengan beberapa penyesuaian implementasi:</p>
+<ul>
+<li>Daftar kegiatan dengan pencarian dan filter berhasil dibuat.</li>
+<li>Detail kegiatan berhasil menampilkan informasi yang dibutuhkan.</li>
+<li>Informasi lokasi menggunakan tautan ke aplikasi peta eksternal, bukan peta interaktif yang dikembangkan sendiri.</li>
+<li>Fitur rekomendasi dan notifikasi otomatis tetap ditunda sampai proyek selesai.</li>
+</ul>
+<p>Pada 17 November, kelompok juga mengevaluasi progres dan menyadari bahwa fitur pencarian membutuhkan penyesuaian karena struktur data kegiatan belum konsisten.</p>
+<p><strong>Hasil konkret yang terlihat:</strong></p>
+<ol type="1">
+<li>Prototipe berhasil didemonstrasikan kepada dosen.</li>
+<li>Seluruh fitur utama yang disepakati berfungsi.</li>
+<li>Penggunaan tautan peta eksternal tetap memenuhi kebutuhan informasi lokasi tanpa membutuhkan implementasi peta sendiri.</li>
+<li>Fitur tambahan tidak mengganggu penyelesaian ruang lingkup utama.</li>
+<li>Waktu pengerjaan dapat dialihkan untuk pengujian dan perbaikan, bukan mengejar fitur tambahan.</li>
+</ol>
+<p>Hasil ini menunjukkan bahwa keberhasilan proyek tidak hanya ditentukan oleh banyaknya fitur, tetapi juga oleh kemampuan kelompok menyelesaikan dan mendemonstrasikan fungsi utama yang telah disepakati.</p>
+</section>
+</div>
+</section>
+<section id="analisis-komunikasi" class="level2">
+<h2 class="anchored" data-anchor-id="analisis-komunikasi">Analisis komunikasi</h2>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 50%">
+<col style="width: 50%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Elemen</th>
+<th>Evidence dan analisis</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Person &amp; character</td>
+<td>Memahami perbedaan tanggung jawab A, B, dan C serta mengakui bahwa usulan fitur dapat memberikan beban berbeda kepada setiap anggota. Aku mengubah peran dari pengusul banyak ide menjadi anggota yang ikut memfasilitasi prioritas dan kelayakan proyek.</td>
+</tr>
+<tr class="even">
+<td>Objective &amp; state</td>
+<td>Tujuan awal berorientasi pada kelengkapan fitur. Setelah mendengar keberatan anggota, tujuan bergeser menjadi penyelesaian kebutuhan utama pengguna dengan kapasitas tim yang tersedia.</td>
+</tr>
+<tr class="odd">
+<td>Repertoire &amp; language</td>
+<td>Menggunakan diskusi, pertanyaan mengenai kelayakan, pengakuan atas keterbatasan usulan, dan pengelompokan fitur berdasarkan prioritas.</td>
+</tr>
+<tr class="even">
+<td>Response &amp; adaptation</td>
+<td>Keberatan B mengenai kompleksitas teknis dan C mengenai revisi desain membuatku mengubah usulan. Aku bersedia menunda rekomendasi dan notifikasi serta menerima penggunaan tautan peta eksternal.</td>
+</tr>
+<tr class="odd">
+<td>Agreement &amp; action</td>
+<td>Kelompok menyepakati tiga fitur utama dan pembagian pekerjaan. Pembagian tugas benar-benar dijalankan dan prototipe berhasil didemonstrasikan pada akhir November.</td>
+</tr>
+<tr class="even">
+<td>Relationship outcome</td>
+<td>Diskusi menjadi lebih terarah dan anggota kelompok lebih nyaman karena pekerjaan tidak terus-menerus berubah akibat penambahan fitur. Setiap anggota memiliki gambaran tanggung jawab yang lebih jelas.</td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="penggunaan-ai" class="level2">
+<h2 class="anchored" data-anchor-id="penggunaan-ai">Penggunaan AI</h2>
+<p>AI yang digunakan adalah <strong>ChatGPT</strong>.</p>
+<p>AI digunakan setelah diskusi awal untuk membantu mengevaluasi cara menentukan prioritas fitur dan menyampaikan perubahan ruang lingkup tanpa mengabaikan keberatan anggota kelompok.</p>
+<p><strong>Peran AI yang dipilih:</strong></p>
+<ul>
+<li><strong>Mirror:</strong> Membantu mengevaluasi situasi dan melihat bahwa usulan awal terlalu berfokus pada jumlah fitur.</li>
+<li><strong>Coach:</strong> Membantu menyusun alternatif pengelompokan fitur berdasarkan kebutuhan pengguna, kompleksitas, dan kapasitas tim.</li>
+</ul>
+<p>AI tidak digunakan sebagai pengambil keputusan atau pengganti diskusi kelompok.</p>
+<section id="prompt-asli" class="level3">
+<h3 class="anchored" data-anchor-id="prompt-asli">1. Prompt asli</h3>
+<p>Prompt yang digunakan:</p>
+<blockquote class="blockquote">
+<p>Aku sedang mengerjakan proyek kelompok berupa prototipe aplikasi informasi kegiatan kampus. Dalam diskusi kelompok, aku mengusulkan beberapa fitur seperti pencarian kegiatan, peta interaktif, notifikasi, dan rekomendasi kegiatan.</p>
+<p>Namun, anggota kelompok menyampaikan bahwa jumlah fitur tersebut mungkin terlalu banyak untuk diselesaikan sesuai deadline. Ada juga pekerjaan teknis dan desain yang belum selesai.</p>
+<p>Bantu aku mengevaluasi cara menentukan prioritas fitur berdasarkan kebutuhan pengguna, kompleksitas pengerjaan, dan kapasitas tim. Berikan alternatif pembagian fitur menjadi fitur utama dan fitur pengembangan lanjutan.</p>
+<p>Jangan menganggap bahwa semua fitur harus dipertahankan. Jangan pula menentukan keputusan akhir tanpa mempertimbangkan masukan anggota kelompok.</p>
+</blockquote>
+</section>
+<section id="penilaian-terhadap-output-ai" class="level3">
+<h3 class="anchored" data-anchor-id="penilaian-terhadap-output-ai">2. Penilaian terhadap output AI</h3>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 33%">
+<col style="width: 33%">
+<col style="width: 33%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Output AI</th>
+<th>Keputusan</th>
+<th>Alasan</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Mengelompokkan fitur berdasarkan prioritas dan kompleksitas</td>
+<td><strong>Diterima</strong></td>
+<td>Membantu mengubah daftar fitur menjadi pertimbangan yang lebih terstruktur.</td>
+</tr>
+<tr class="even">
+<td>Mengelompokkan fitur menjadi fitur utama dan pengembangan lanjutan</td>
+<td><strong>Direvisi</strong></td>
+<td>Pengelompokan disesuaikan dengan kebutuhan prototipe dan kapasitas anggota kelompok.</td>
+</tr>
+<tr class="odd">
+<td>Mempertahankan sistem rekomendasi dalam versi sederhana</td>
+<td><strong>Ditolak</strong></td>
+<td>Versi sederhana tetap membutuhkan pekerjaan tambahan dan pengujian, sehingga belum sesuai dengan kapasitas proyek.</td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="batas-penggunaan-ai" class="level3">
+<h3 class="anchored" data-anchor-id="batas-penggunaan-ai">3. Batas penggunaan AI</h3>
+<p>AI tidak mengetahui kemampuan teknis setiap anggota, progres aktual, pembagian pekerjaan, atau kesepakatan kelompok.</p>
+<p>AI juga tidak dapat sepenuhnya memahami konsekuensi suatu keputusan terhadap beban kerja orang-orang yang benar-benar mengerjakan proyek.</p>
+<p>Risiko utama penggunaan AI dalam situasi ini adalah AI dapat memberikan prioritas berdasarkan gambaran umum, tetapi tidak memahami kondisi dan kapasitas tim secara langsung.</p>
+<p>Karena itu:</p>
+<ul>
+<li>AI digunakan untuk membantu menyusun alternatif, bukan menentukan keputusan akhir.</li>
+<li>Saran AI dibandingkan dengan masukan anggota kelompok.</li>
+<li>Rekomendasi yang tidak realistis dapat ditolak meskipun terdengar masuk akal.</li>
+<li>Pembagian kerja tetap ditentukan berdasarkan tanggung jawab dan kapasitas anggota.</li>
+<li>Keputusan akhir tetap menjadi kesepakatan kelompok.</li>
+</ul>
+</section>
+<section id="privacy-dan-authority-review" class="level3">
+<h3 class="anchored" data-anchor-id="privacy-dan-authority-review">4. Privacy dan authority review</h3>
+<p>Informasi yang diberikan kepada AI berfokus pada konteks proyek, daftar fitur, dan keberatan anggota kelompok.</p>
+<p>AI tidak diberi kewenangan untuk menentukan pembagian pekerjaan atau memutuskan fitur yang harus dipertahankan.</p>
+<p>Tanggung jawab atas keputusan tetap berada pada anggota kelompok yang mengerjakan proyek.</p>
+</section>
+</section>
+<section id="feedback-dan-tindak-lanjut" class="level2">
+<h2 class="anchored" data-anchor-id="feedback-dan-tindak-lanjut">Feedback dan tindak lanjut</h2>
+<p><strong>Feedback yang diterima:</strong></p>
+<ol type="1">
+<li><strong>A:</strong> Pembahasan menjadi lebih terarah setelah kelompok mulai menentukan prioritas.</li>
+<li><strong>B:</strong> Lebih mudah memperkirakan implementasi karena scope sudah dibatasi.</li>
+<li><strong>C:</strong> Pembagian pekerjaan menjadi lebih jelas dan desain tidak perlu terus-menerus menyesuaikan perubahan fitur.</li>
+<li><strong>A sebagai observer informal:</strong> Memberikan feedback lisan bahwa pembahasan menjadi lebih terarah setelah prioritas ditentukan.</li>
+</ol>
+<p><strong>Adaptation/replay:</strong></p>
+<p>Pada 17 November, ketika muncul usulan penambahan fitur kalender kegiatan, aku tidak langsung menerima atau menolak usulan tersebut.</p>
+<p>Aku mengajak kelompok mengevaluasi manfaat, waktu implementasi, dan dampaknya terhadap pekerjaan yang sudah berjalan.</p>
+<p>Pendekatan tersebut berbeda dari kebiasaan awal ketika aku cenderung langsung mengembangkan ide menjadi daftar fitur tanpa terlebih dahulu mengevaluasi kapasitas pengerjaan.</p>
+<p><strong>Hasil tindak lanjut:</strong></p>
+<ul>
+<li>Prototipe berhasil didemonstrasikan kepada dosen pada akhir November.</li>
+<li>Ketiga fitur utama berhasil dibuat.</li>
+<li>Peta lokasi menggunakan tautan eksternal.</li>
+<li>Fitur rekomendasi dan notifikasi otomatis tetap ditunda.</li>
+<li>Waktu pengerjaan dapat digunakan untuk pengujian dan perbaikan.</li>
+</ul>
+</section>
+<section id="refleksi-satu-semester" class="level2">
+<h2 class="anchored" data-anchor-id="refleksi-satu-semester">Refleksi satu semester</h2>
+<p><strong>1. Default lama saya:</strong></p>
+<p>Pengalaman sebelumnya yang relevan adalah ketika aku terlalu cepat menawarkan solusi sebelum memahami alasan anggota kelompok mengalami kesulitan.</p>
+<p>Dalam proyek ini, pola tersebut terlihat ketika aku mengusulkan banyak fitur sebelum mempertimbangkan kapasitas pengerjaan dan konsekuensinya terhadap pekerjaan anggota lain.</p>
+<p><strong>2. Evidence perubahan saya:</strong></p>
+<p>Dalam diskusi 10 November, aku mulai mengakui bahwa usulan awal terlalu berfokus pada kemungkinan fitur daripada waktu dan kapasitas tim.</p>
+<p>Aku bersedia menarik kembali beberapa usulan setelah memahami keberatan B dan C.</p>
+<p>Pada 17 November, aku mencoba menerapkan pendekatan baru ketika muncul usulan fitur kalender. Aku tidak langsung menerima atau menolak, tetapi mengajak kelompok mempertimbangkan manfaat, kompleksitas, dan dampaknya terhadap pekerjaan yang sudah berjalan.</p>
+<p><strong>3. Character communicator yang ingin saya bangun:</strong></p>
+<p>Aku ingin menjadi komunikator yang tetap terbuka terhadap ide baru, tetapi juga kritis terhadap kelayakan implementasinya.</p>
+<p>Karakter yang ingin dikembangkan:</p>
+<ul>
+<li><strong>Openness:</strong> Bersedia mendengarkan ide dan perspektif anggota kelompok.</li>
+<li><strong>Humility:</strong> Mengakui bahwa ide sendiri belum tentu paling realistis.</li>
+<li><strong>Accountability:</strong> Mempertimbangkan dampak keputusan terhadap pekerjaan anggota lain.</li>
+<li><strong>Critical thinking:</strong> Mengevaluasi usulan berdasarkan manfaat, kompleksitas, dan kapasitas tim.</li>
+<li><strong>Adaptability:</strong> Bersedia mengubah rencana ketika muncul informasi atau perspektif baru.</li>
+</ul>
+<p><strong>4. Satu relationship habit saya:</strong></p>
+<p>Sebelum mempertahankan sebuah usulan, aku akan mencoba memahami alasan anggota kelompok menyampaikan keberatan.</p>
+<p>Aku juga ingin membiasakan diri menanyakan manfaat dan konsekuensi suatu fitur sebelum memasukkannya ke dalam target pengerjaan.</p>
+<p><strong>5. Aturan pribadi saya untuk AI:</strong></p>
+<p>AI boleh membantu mengevaluasi alternatif, mengelompokkan prioritas, dan mengidentifikasi pertimbangan yang mungkin terlewat.</p>
+<p>Namun, AI tidak boleh menggantikan diskusi kelompok, menentukan kapasitas anggota, atau mengambil keputusan yang berdampak pada pembagian pekerjaan orang lain.</p>
+<p>Keputusan akhir harus tetap mempertimbangkan kondisi proyek dan kesepakatan manusia yang menjalankannya.</p>
+<p><strong>Next practice:</strong></p>
+<p>Pada proyek berikutnya, aku akan mengajak kelompok menentukan kebutuhan utama pengguna, kapasitas tim, dan batas scope sejak awal.</p>
+<p>Fitur tambahan akan dicatat sebagai kemungkinan pengembangan, bukan langsung dianggap sebagai bagian dari target awal.</p>
+<p>Jika muncul usulan baru di tengah pengerjaan, aku akan mengajak kelompok mengevaluasi manfaat, kompleksitas, waktu implementasi, dan dampaknya terhadap pekerjaan yang sudah berjalan.</p>
+</section>
+<section id="self-assessment" class="level2">
+<h2 class="anchored" data-anchor-id="self-assessment">Self-assessment</h2>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 30%">
+<col style="width: 40%">
+<col style="width: 30%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Dimensi</th>
+<th style="text-align: right;">Skor 1–4</th>
+<th>Evidence singkat</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Person &amp; Character</td>
+<td style="text-align: right;">4</td>
+<td>Memahami perbedaan tanggung jawab A, B, dan C serta mengubah pendekatan dari pengusul banyak fitur menjadi anggota yang mempertimbangkan kapasitas kelompok.</td>
+</tr>
+<tr class="even">
+<td>Objective &amp; State</td>
+<td style="text-align: right;">4</td>
+<td>Mengubah tujuan dari mengejar kelengkapan fitur menjadi menyelesaikan kebutuhan utama pengguna berdasarkan kapasitas tim.</td>
+</tr>
+<tr class="odd">
+<td>Repertoire, Language &amp; AI</td>
+<td style="text-align: right;">4</td>
+<td>Menggunakan diskusi dan pengelompokan prioritas serta mengevaluasi saran AI dengan menerima, merevisi, dan menolak rekomendasi berdasarkan kondisi proyek.</td>
+</tr>
+<tr class="even">
+<td>Response &amp; Adaptation</td>
+<td style="text-align: right;">4</td>
+<td>Menarik kembali usulan fitur yang tidak realistis dan menerapkan pendekatan baru pada diskusi 17 November.</td>
+</tr>
+<tr class="odd">
+<td>Agreement, Action &amp; Relationship</td>
+<td style="text-align: right;">4</td>
+<td>Menyepakati tiga fitur utama, menjalankan pembagian pekerjaan, menjaga hubungan kerja, dan berhasil mendemonstrasikan prototipe kepada dosen.</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Total: 20 / 20 — Lanjut.</strong></p>
+<section id="assessment-dosen" class="level3 assessor-only">
+<h3 class="anchored" data-anchor-id="assessment-dosen">Assessment dosen</h3>
+<p><strong>Skor:</strong> — / 20</p>
+<p><strong>Evidence yang mendukung:</strong> —</p>
+<p><strong>Prioritas perbaikan:</strong> —</p>
+<p><strong>Keputusan:</strong> Belum dinilai / Perlu revisi / Tercapai</p>
+</section>
+
+
+</section>
+
+<a onclick="window.scrollTo(0, 0); return false;" role="button" id="quarto-back-to-top"><i class="bi bi-arrow-up"></i> Kembali ke atas</a></main> <!-- /main -->
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Disalin!");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Disalin!");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp('/' + window.location.host + '/');
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+        }
+      }
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          let top = null;
+          let height = null;
+          let parent = null;
+          if (lineIds.length > 0) {
+              //compute the position of the single el (top and bottom and make a div)
+              const el = window.document.getElementById(lineIds[0]);
+              top = el.offsetTop;
+              height = el.offsetHeight;
+              parent = el.parentElement.parentElement;
+            if (lineIds.length > 1) {
+              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
+              height = bottom - top;
+            }
+            if (top !== null && height !== null && parent !== null) {
+              // cook up a div (if necessary) and position it 
+              let div = window.document.getElementById("code-annotation-line-highlight");
+              if (div === null) {
+                div = window.document.createElement("div");
+                div.setAttribute("id", "code-annotation-line-highlight");
+                div.style.position = 'absolute';
+                parent.appendChild(div);
+              }
+              div.style.top = top - 2 + "px";
+              div.style.height = height + 4 + "px";
+              div.style.left = 0;
+              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+              if (gutterDiv === null) {
+                gutterDiv = window.document.createElement("div");
+                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+                gutterDiv.style.position = 'absolute';
+                const codeCell = window.document.getElementById(targetCell);
+                const gutter = codeCell.querySelector('.code-annotation-gutter');
+                gutter.appendChild(gutterDiv);
+              }
+              gutterDiv.style.top = top - 2 + "px";
+              gutterDiv.style.height = height + 4 + "px";
+            }
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+<nav class="page-navigation">
+  <div class="nav-page nav-page-previous">
+      <a href="../portfolio/week-14.html" class="pagination-link" aria-label="AI-Mediated Communication Design">
+        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text">AI-Mediated Communication Design</span>
+      </a>          
+  </div>
+  <div class="nav-page nav-page-next">
+      <a href="../portfolio/UAS/index.html" class="pagination-link" aria-label="Portfolio UAS — KIPP Triune Academic Commons">
+        <span class="nav-page-text">Portfolio UAS — KIPP Triune Academic Commons</span> <i class="bi bi-arrow-right-short"></i>
+      </a>
+  </div>
+</nav>
+</div> <!-- /content -->
+<footer class="footer">
+  <div class="nav-footer">
+    <div class="nav-footer-left">
+<p>Portfolio KIPP-2 · Erin Cherryl Angela</p>
+</div>   
+    <div class="nav-footer-center">
+      &nbsp;
+    </div>
+    <div class="nav-footer-right">
+<p>Dibangun dengan Quarto</p>
+</div>
+  </div>
+</footer>
+
+
+
+
+<script src="../site_libs/quarto-html/zenscroll-min.js"></script>
+</body></html>

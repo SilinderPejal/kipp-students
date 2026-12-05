@@ -1,0 +1,1432 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="id" xml:lang="id"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.10.18">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+<meta name="description" content="Current state, desired state, value, evidence, dan risk.">
+
+<title>Desire-State Communication – Portfolio KIPP-2</title>
+<style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+</style>
+
+
+<script src="../site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="../site_libs/quarto-nav/headroom.min.js"></script>
+<script src="../site_libs/clipboard/clipboard.min.js"></script>
+<script src="../site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="../site_libs/quarto-search/fuse.min.js"></script>
+<script src="../site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="../">
+<link href="../portfolio/week-10.html" rel="next">
+<link href="../portfolio/week-08.html" rel="prev">
+<link href="../assets/logo.png" rel="icon" type="image/png">
+<script src="../site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="../site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="../site_libs/quarto-html/popper.min.js"></script>
+<script src="../site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="../site_libs/quarto-html/anchor.min.js"></script>
+<link href="../site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-64a204ab8560d761af7679ceaba22944.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="../site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="../site_libs/bootstrap/bootstrap-e068420ea456326da06e1a0f8a236e46.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "navbar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "end",
+  "type": "overlay",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "Tidak ada hasil",
+    "search-matching-documents-text": "dokumen cocok",
+    "search-copy-link-title": "Salin tautan untuk mencari",
+    "search-hide-matches-text": "Sembunyikan kecocokan lainnya",
+    "search-more-match-text": "kecocokan lainnya di dokumen ini",
+    "search-more-matches-text": "kecocokan lainnya di dokumen ini",
+    "search-clear-button-title": "Hapus",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Batal",
+    "search-submit-button-title": "Kirim",
+    "search-label": "Mencari"
+  }
+}</script>
+<style>html{ scroll-behavior: smooth; }</style>
+
+
+</head>
+
+<body class="nav-sidebar docked nav-fixed quarto-light">
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+    <nav class="navbar navbar-expand-lg " data-bs-theme="dark">
+      <div class="navbar-container container-fluid">
+      <div class="navbar-brand-container mx-auto">
+    <a href="../index.html" class="navbar-brand navbar-brand-logo">
+    <img src="../assets/logo.png" alt="" class="navbar-logo light-content">
+    <img src="../assets/logo.png" alt="" class="navbar-logo dark-content">
+    </a>
+    <a class="navbar-brand" href="../index.html">
+    <span class="navbar-title">Portfolio KIPP-2</span>
+    </a>
+  </div>
+            <div id="quarto-search" class="" title="Mencari"></div>
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" role="menu" aria-expanded="false" aria-label="Alihkan navigasi" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+  <span class="navbar-toggler-icon"></span>
+</button>
+          <div class="collapse navbar-collapse" id="navbarCollapse">
+            <ul class="navbar-nav navbar-nav-scroll me-auto">
+  <li class="nav-item">
+    <a class="nav-link" href="../index.html"> 
+<span class="menu-text">Beranda</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../course/index.html"> 
+<span class="menu-text">Perkuliahan</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link active" href="../portfolio/index.html" aria-current="page"> 
+<span class="menu-text">Portfolio</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../examples/index.html"> 
+<span class="menu-text">Contoh</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../lk/index.html"> 
+<span class="menu-text">Lembar Kerja</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../slides.html"> 
+<span class="menu-text">Slide</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../slides-pdf/index.html"> 
+<span class="menu-text">Slide PDF</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../assessment/index.html"> 
+<span class="menu-text">Assessment</span></a>
+  </li>  
+</ul>
+            <ul class="navbar-nav navbar-nav-scroll ms-auto">
+  <li class="nav-item">
+    <a class="nav-link" href="../about.html"> 
+<span class="menu-text">Profil</span></a>
+  </li>  
+</ul>
+          </div> <!-- /navcollapse -->
+            <div class="quarto-navbar-tools">
+</div>
+      </div> <!-- /container-fluid -->
+    </nav>
+  <nav class="quarto-secondary-nav">
+    <div class="container-fluid d-flex">
+      <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Alihkan bilah sisi" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+        <i class="bi bi-layout-text-sidebar-reverse"></i>
+      </button>
+        <nav class="quarto-page-breadcrumbs" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../portfolio/week-09.html">Desire-State Communication</a></li></ol></nav>
+        <a class="flex-grow-1" role="navigation" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Alihkan bilah sisi" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
+        </a>
+    </div>
+  </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article page-navbar">
+<!-- sidebar -->
+  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation docked overflow-auto">
+    <div class="sidebar-menu-container"> 
+    <ul class="list-unstyled mt-1">
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../portfolio/index.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Indeks Portfolio</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../portfolio/week-01.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Character Map</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../portfolio/week-02.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Intra-Self Communication Journal</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../portfolio/week-03.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Relationship Conversation</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../portfolio/week-04.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Five-Language Translation Portfolio</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../portfolio/week-05.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Professional Discovery Interview</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../portfolio/week-06.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Target–Attention Challenge</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../portfolio/week-07.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Problem–Solution Interest Pitch</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../portfolio/week-08.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Portfolio Minggu 8 — UTS KIPP</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../portfolio/week-09.html" class="sidebar-item-text sidebar-link active">
+ <span class="menu-text">Desire-State Communication</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../portfolio/week-10.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Portfolio Minggu 10 — Action &amp; Agreement Challenge</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../portfolio/week-11.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Portfolio Minggu 11 — Multi-Person Negotiation Challenge</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../portfolio/week-12.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Community Communication Challenge</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../portfolio/week-13.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Public Contribution Challenge</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../portfolio/week-14.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">AI-Mediated Communication Design</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../portfolio/week-15.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Capstone Performance Portfolio</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../portfolio/UAS/index.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Portfolio UAS — KIPP Triune Academic Commons</span></a>
+  </div>
+</li>
+    </ul>
+    </div>
+</nav>
+<div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" class="toc-active">
+    <h2 id="toc-title">Di halaman ini</h2>
+   
+  <ul>
+  <li><a href="#week-09-desire-state-communication" id="toc-week-09-desire-state-communication" class="nav-link active" data-scroll-target="#week-09-desire-state-communication">Week 09 — Desire-State Communication</a>
+  <ul class="collapse">
+  <li><a href="#kompetensi-yang-ditargetkan" id="toc-kompetensi-yang-ditargetkan" class="nav-link" data-scroll-target="#kompetensi-yang-ditargetkan">1. Kompetensi yang Ditargetkan</a></li>
+  <li><a href="#evidence-wajib" id="toc-evidence-wajib" class="nav-link" data-scroll-target="#evidence-wajib">2. Evidence Wajib</a></li>
+  <li><a href="#konteks-performance" id="toc-konteks-performance" class="nav-link" data-scroll-target="#konteks-performance">3. Konteks Performance</a></li>
+  <li><a href="#current-dan-desired-state" id="toc-current-dan-desired-state" class="nav-link" data-scroll-target="#current-dan-desired-state">4. Current dan Desired State</a>
+  <ul class="collapse">
+  <li><a href="#desired-state-teman-berdasarkan-respons-aktual" id="toc-desired-state-teman-berdasarkan-respons-aktual" class="nav-link" data-scroll-target="#desired-state-teman-berdasarkan-respons-aktual">4.1 Desired State Teman Berdasarkan Respons Aktual</a></li>
+  <li><a href="#kebutuhan-yang-sudah-dan-belum-terkonfirmasi" id="toc-kebutuhan-yang-sudah-dan-belum-terkonfirmasi" class="nav-link" data-scroll-target="#kebutuhan-yang-sudah-dan-belum-terkonfirmasi">4.2 Kebutuhan yang Sudah dan Belum Terkonfirmasi</a></li>
+  </ul></li>
+  <li><a href="#evidence-yang-tersedia" id="toc-evidence-yang-tersedia" class="nav-link" data-scroll-target="#evidence-yang-tersedia">5. Evidence yang Tersedia</a>
+  <ul class="collapse">
+  <li><a href="#evidence-utama-percakapan-whatsapp-awal" id="toc-evidence-utama-percakapan-whatsapp-awal" class="nav-link" data-scroll-target="#evidence-utama-percakapan-whatsapp-awal">5.1 Evidence Utama: Percakapan WhatsApp Awal</a></li>
+  <li><a href="#evidence-lanjutan-respons-aktual-teman" id="toc-evidence-lanjutan-respons-aktual-teman" class="nav-link" data-scroll-target="#evidence-lanjutan-respons-aktual-teman">5.2 Evidence Lanjutan: Respons Aktual Teman</a></li>
+  <li><a href="#analisis-respons-aktual" id="toc-analisis-respons-aktual" class="nav-link" data-scroll-target="#analisis-respons-aktual">5.3 Analisis Respons Aktual</a></li>
+  <li><a href="#batas-evidence" id="toc-batas-evidence" class="nav-link" data-scroll-target="#batas-evidence">5.4 Batas Evidence</a></li>
+  <li><a href="#evidence-tambahan-agreement-dan-action" id="toc-evidence-tambahan-agreement-dan-action" class="nav-link" data-scroll-target="#evidence-tambahan-agreement-dan-action">5.5 Evidence Tambahan: Agreement dan Action</a></li>
+  </ul></li>
+  <li><a href="#featurebenefitvalueoutcome-chain" id="toc-featurebenefitvalueoutcome-chain" class="nav-link" data-scroll-target="#featurebenefitvalueoutcome-chain">6. Feature–Benefit–Value–Outcome Chain</a>
+  <ul class="collapse">
+  <li><a href="#chain-kedua-perbandingan-jalur-karier" id="toc-chain-kedua-perbandingan-jalur-karier" class="nav-link" data-scroll-target="#chain-kedua-perbandingan-jalur-karier">6.1 Chain Kedua: Perbandingan Jalur Karier</a></li>
+  <li><a href="#hubungan-solusi-dengan-desired-state" id="toc-hubungan-solusi-dengan-desired-state" class="nav-link" data-scroll-target="#hubungan-solusi-dengan-desired-state">6.2 Hubungan Solusi dengan Desired State</a></li>
+  </ul></li>
+  <li><a href="#risk-dan-evidence-threshold" id="toc-risk-dan-evidence-threshold" class="nav-link" data-scroll-target="#risk-dan-evidence-threshold">7. Risk dan Evidence Threshold</a>
+  <ul class="collapse">
+  <li><a href="#acceptable-risk" id="toc-acceptable-risk" class="nav-link" data-scroll-target="#acceptable-risk">7.1 Acceptable Risk</a></li>
+  <li><a href="#evidence-threshold" id="toc-evidence-threshold" class="nav-link" data-scroll-target="#evidence-threshold">7.2 Evidence Threshold</a></li>
+  </ul></li>
+  <li><a href="#response-dan-adaptation" id="toc-response-dan-adaptation" class="nav-link" data-scroll-target="#response-dan-adaptation">8. Response dan Adaptation</a>
+  <ul class="collapse">
+  <li><a href="#respons-aktual" id="toc-respons-aktual" class="nav-link" data-scroll-target="#respons-aktual">8.1 Respons Aktual</a></li>
+  <li><a href="#adaptasi-berdasarkan-respons" id="toc-adaptasi-berdasarkan-respons" class="nav-link" data-scroll-target="#adaptasi-berdasarkan-respons">8.2 Adaptasi Berdasarkan Respons</a></li>
+  </ul></li>
+  <li><a href="#agreement-dan-rencana-tindakan" id="toc-agreement-dan-rencana-tindakan" class="nav-link" data-scroll-target="#agreement-dan-rencana-tindakan">9. Agreement dan Rencana Tindakan</a>
+  <ul class="collapse">
+  <li><a href="#status-kesepakatan" id="toc-status-kesepakatan" class="nav-link" data-scroll-target="#status-kesepakatan">9.1 Status Kesepakatan</a></li>
+  <li><a href="#rencana-tindakan" id="toc-rencana-tindakan" class="nav-link" data-scroll-target="#rencana-tindakan">9.2 Rencana Tindakan</a></li>
+  <li><a href="#kriteria-keberhasilan" id="toc-kriteria-keberhasilan" class="nav-link" data-scroll-target="#kriteria-keberhasilan">9.3 Kriteria Keberhasilan</a></li>
+  </ul></li>
+  <li><a href="#analisis-komunikasi" id="toc-analisis-komunikasi" class="nav-link" data-scroll-target="#analisis-komunikasi">10. Analisis Komunikasi</a></li>
+  <li><a href="#penggunaan-ai" id="toc-penggunaan-ai" class="nav-link" data-scroll-target="#penggunaan-ai">11. Penggunaan AI</a>
+  <ul class="collapse">
+  <li><a href="#alat-dan-peran-ai" id="toc-alat-dan-peran-ai" class="nav-link" data-scroll-target="#alat-dan-peran-ai">Alat dan Peran AI</a></li>
+  <li><a href="#prompt-atau-instruksi-penting" id="toc-prompt-atau-instruksi-penting" class="nav-link" data-scroll-target="#prompt-atau-instruksi-penting">Prompt atau Instruksi Penting</a></li>
+  <li><a href="#bagian-output-yang-digunakan-diubah-atau-ditolak" id="toc-bagian-output-yang-digunakan-diubah-atau-ditolak" class="nav-link" data-scroll-target="#bagian-output-yang-digunakan-diubah-atau-ditolak">Bagian Output yang Digunakan, Diubah, atau Ditolak</a></li>
+  <li><a href="#pemeriksaan-accuracy-privacy-dan-authority" id="toc-pemeriksaan-accuracy-privacy-dan-authority" class="nav-link" data-scroll-target="#pemeriksaan-accuracy-privacy-dan-authority">Pemeriksaan Accuracy, Privacy, dan Authority</a></li>
+  <li><a href="#apa-yang-tetap-saya-pelajari-sebagai-manusia" id="toc-apa-yang-tetap-saya-pelajari-sebagai-manusia" class="nav-link" data-scroll-target="#apa-yang-tetap-saya-pelajari-sebagai-manusia">Apa yang Tetap Saya Pelajari sebagai Manusia</a></li>
+  </ul></li>
+  <li><a href="#feedback-dan-tindak-lanjut" id="toc-feedback-dan-tindak-lanjut" class="nav-link" data-scroll-target="#feedback-dan-tindak-lanjut">12. Feedback dan Tindak Lanjut</a>
+  <ul class="collapse">
+  <li><a href="#feedback-yang-tersedia" id="toc-feedback-yang-tersedia" class="nav-link" data-scroll-target="#feedback-yang-tersedia">12.1 Feedback yang Tersedia</a></li>
+  <li><a href="#adaptationreplay" id="toc-adaptationreplay" class="nav-link" data-scroll-target="#adaptationreplay">12.2 Adaptation/Replay</a></li>
+  <li><a href="#next-practice" id="toc-next-practice" class="nav-link" data-scroll-target="#next-practice">12.3 Next Practice</a></li>
+  </ul></li>
+  <li><a href="#refleksi" id="toc-refleksi" class="nav-link" data-scroll-target="#refleksi">13. Refleksi</a></li>
+  <li><a href="#self-assessment" id="toc-self-assessment" class="nav-link" data-scroll-target="#self-assessment">14. Self-assessment</a></li>
+  <li><a href="#kesimpulan" id="toc-kesimpulan" class="nav-link" data-scroll-target="#kesimpulan">15. Kesimpulan</a>
+  <ul class="collapse">
+  <li><a href="#assessment-dosen" id="toc-assessment-dosen" class="nav-link" data-scroll-target="#assessment-dosen">Assessment dosen</a></li>
+  </ul></li>
+  </ul></li>
+  </ul>
+</nav>
+    </div>
+<!-- main -->
+<main class="content" id="quarto-document-content">
+
+<header id="title-block-header" class="quarto-title-block default">
+<div class="quarto-title">
+<h1 class="title">Desire-State Communication</h1>
+  <div class="quarto-categories">
+    <div class="quarto-category">TAIDA</div>
+    <div class="quarto-category">Desire</div>
+  </div>
+  </div>
+
+<div>
+  <div class="description">
+    Current state, desired state, value, evidence, dan risk.
+  </div>
+</div>
+
+
+<div class="quarto-title-meta">
+
+    
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<section id="week-09-desire-state-communication" class="level1">
+<h1>Week 09 — Desire-State Communication</h1>
+<section id="kompetensi-yang-ditargetkan" class="level2">
+<h2 class="anchored" data-anchor-id="kompetensi-yang-ditargetkan">1. Kompetensi yang Ditargetkan</h2>
+<p>Membangun desired state bersama target dan menghubungkannya dengan solution secara kredibel.</p>
+<p>Pada minggu ini, saya berlatih memahami current state dan desired state, mengidentifikasi nilai yang ingin dicapai, serta menghubungkan solusi dengan kebutuhan target. Saya juga mempertimbangkan risiko, batas evidence, respons yang tersedia, dan adaptasi yang diperlukan agar solusi tidak hanya berdasarkan asumsi.</p>
+<p>Saya menggunakan percakapan WhatsApp mengenai masa depan karier di bidang game development sebagai konteks refleksi. Fokus saya adalah mengubah kekhawatiran yang masih umum menjadi kebutuhan yang lebih spesifik, kemudian menentukan langkah berikutnya berdasarkan evidence.</p>
+</section>
+<section id="evidence-wajib" class="level2">
+<h2 class="anchored" data-anchor-id="evidence-wajib">2. Evidence Wajib</h2>
+<p>Evidence yang digunakan dalam dokumen ini meliputi:</p>
+<ol type="1">
+<li>Current state dan desired state berdasarkan kebutuhan yang disampaikan secara langsung.</li>
+<li>Feature–benefit–value–outcome chain yang menghubungkan masalah dengan solusi.</li>
+<li>Risk, evidence threshold, respons, dan adaptasi.</li>
+<li>Respons aktual teman yang memvalidasi kebutuhan informasi terkait pilihan karier.</li>
+<li>Rencana tindakan untuk mengumpulkan evidence mengenai industri game Indonesia, peluang kerja, dan kisaran gaji.</li>
+<li>Pembedaan antara kebutuhan yang sudah terkonfirmasi, kesepakatan awal, dan tindakan yang belum dilaksanakan.</li>
+</ol>
+<div class="callout callout-style-default callout-tip callout-titled" title="Lihat contoh pengisian">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Tip</span>Lihat contoh pengisian
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p><a href="../examples/week-09.html">Buka contoh fiktif Minggu 9</a> untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.</p>
+</div>
+</div>
+</section>
+<section id="konteks-performance" class="level2">
+<h2 class="anchored" data-anchor-id="konteks-performance">3. Konteks Performance</h2>
+<p><strong>Tanggal dan setting:</strong></p>
+<p>Pada 27 September 2026, sekitar pukul 00.43, saya membicarakan kekhawatiran mengenai game development dan kondisi pasar kerja bersama seorang teman melalui WhatsApp.</p>
+<p>Percakapan awal membahas kekhawatiran tentang industri kreatif, masa depan setelah kuliah, dan pilihan karier. Dalam percakapan lanjutan, teman menjelaskan prioritas kariernya dan informasi yang dibutuhkan untuk mempertimbangkan beberapa pilihan secara lebih realistis.</p>
+<p><strong>Persons dan relationship:</strong></p>
+<p>Saya adalah mahasiswa yang memiliki minat terhadap game development, tetapi juga mempertimbangkan risiko industri, peluang kerja, dan kestabilan finansial.</p>
+<p>Teman saya merupakan lawan bicara dalam percakapan mengenai game development dan masa depan karier. Saya tidak menganggap bahwa kebutuhan teman pasti sama dengan kebutuhan saya. Karena itu, saya menggunakan respons yang disampaikan secara langsung untuk merumuskan desired state-nya.</p>
+<p><strong>Objective dan initial state:</strong></p>
+<p>Tujuan saya adalah memahami kekhawatiran mengenai masa depan karier, mengidentifikasi kebutuhan informasi yang lebih spesifik, dan menentukan langkah berikutnya berdasarkan evidence.</p>
+<p>Current state saya ditandai oleh ketidakpastian mengenai apakah game development dapat menjadi jalur karier yang sesuai dengan minat sekaligus kebutuhan finansial. Saya khawatir bidang tersebut mungkin kurang stabil dibandingkan software engineering. Namun, kekhawatiran tersebut merupakan perspektif awal, bukan kesimpulan yang telah dibuktikan melalui data industri.</p>
+<p>Dari respons teman, saya mengetahui bahwa ia juga sedang mempertimbangkan hubungan antara minat teknis, kreativitas, kestabilan finansial, prospek karier, dan makna pekerjaan. Ia belum ingin membatasi pilihan terlalu awal dan membutuhkan informasi konkret untuk membandingkan beberapa jalur karier.</p>
+<p>Dengan demikian, desired state teman sudah dapat dirumuskan berdasarkan pernyataan langsungnya. Namun, hasil riset yang dibutuhkan untuk mendukung keputusan kariernya belum tersedia.</p>
+</section>
+<section id="current-dan-desired-state" class="level2">
+<h2 class="anchored" data-anchor-id="current-dan-desired-state">4. Current dan Desired State</h2>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 50%">
+<col style="width: 50%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Elemen</th>
+<th>Rumusan target dan status evidence</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>Person/target</strong></td>
+<td>Teman yang terlibat dalam percakapan WhatsApp mengenai game development dan masa depan karier.</td>
+</tr>
+<tr class="even">
+<td><strong>Current state</strong></td>
+<td>Teman tertarik pada game development, khususnya game engine, physics, rendering, dan optimasi. Namun, ia mengkhawatirkan kestabilan karier dan peluang kerja di industri game Indonesia. Ia juga belum ingin membatasi pilihan pada satu bidang terlalu awal.</td>
+</tr>
+<tr class="odd">
+<td><strong>Desired state</strong></td>
+<td>Teman ingin memiliki gambaran realistis untuk membandingkan game development, software engineering, dan bidang teknologi lain yang masih memberi ruang bagi kreativitas serta eksplorasi teknis. Ia ingin mempertimbangkan pilihan berdasarkan informasi konkret tanpa langsung dipaksa menentukan satu jalur karier.</td>
+</tr>
+<tr class="even">
+<td><strong>Value</strong></td>
+<td>Informasi yang lebih konkret dapat membantu teman mempertimbangkan minat teknis, kestabilan finansial, prospek jangka panjang, dan dampak pekerjaan secara bersamaan.</td>
+</tr>
+<tr class="odd">
+<td><strong>Acceptable risk</strong></td>
+<td>Informasi lowongan dan gaji mungkin tidak mewakili seluruh industri. Riset tidak boleh menghasilkan kesimpulan bahwa semua pekerjaan game development tidak stabil atau semua pekerjaan software engineering lebih aman.</td>
+</tr>
+<tr class="even">
+<td><strong>Evidence threshold</strong></td>
+<td>Klaim mengenai peluang kerja, gaji, kondisi studio, dan prospek karier harus didukung sumber yang dapat diperiksa serta memiliki konteks yang jelas. Kesimpulan harus membedakan fakta, interpretasi, dan asumsi.</td>
+</tr>
+</tbody>
+</table>
+<section id="desired-state-teman-berdasarkan-respons-aktual" class="level3">
+<h3 class="anchored" data-anchor-id="desired-state-teman-berdasarkan-respons-aktual">4.1 Desired State Teman Berdasarkan Respons Aktual</h3>
+<p>Berdasarkan pesan yang diterima, teman ingin membandingkan game development dengan software engineering secara umum dan bidang teknologi lain yang masih memberi ruang bagi eksplorasi teknis serta kreativitas.</p>
+<p>Ia belum ingin membatasi pilihan terlalu awal. Prioritas yang disampaikan mencakup kestabilan finansial, prospek karier jangka panjang, pengembangan kemampuan teknis, dan kesempatan mengerjakan sesuatu yang memiliki dampak nyata.</p>
+<p>Teman juga menyampaikan kekhawatiran mengenai peluang kerja di industri game Indonesia. Ia ingin mengetahui kondisi industri, peluang kerja programmer, kisaran gaji, kestabilan studio, dan prospek jangka panjang. Selain itu, ia ingin mengetahui apakah ada jalur karier lain yang memungkinkan pengembangan kemampuan teknis sekaligus pekerjaan yang terasa bermakna.</p>
+<p>Desired state tersebut tidak berarti teman ingin segera meninggalkan game development. Ia secara eksplisit menyampaikan bahwa ia tidak ingin langsung mencoret bidang tersebut hanya karena prospek kariernya terlihat berisiko. Ia juga tidak ingin mengabaikan realitas industri demi idealisme.</p>
+<p>Karena itu, tujuan komunikasinya adalah memperoleh gambaran yang realistis sebagai bahan pertimbangan, bukan menerima jawaban yang menentukan pilihan karier untuknya.</p>
+</section>
+<section id="kebutuhan-yang-sudah-dan-belum-terkonfirmasi" class="level3">
+<h3 class="anchored" data-anchor-id="kebutuhan-yang-sudah-dan-belum-terkonfirmasi">4.2 Kebutuhan yang Sudah dan Belum Terkonfirmasi</h3>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 33%">
+<col style="width: 33%">
+<col style="width: 33%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Aspek</th>
+<th>Status</th>
+<th>Evidence</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Kebutuhan membandingkan beberapa jalur karier</td>
+<td>Terkonfirmasi</td>
+<td>Teman menyebut game development, software engineering, dan bidang teknologi lain.</td>
+</tr>
+<tr class="even">
+<td>Kebutuhan informasi mengenai peluang kerja dan kestabilan finansial</td>
+<td>Terkonfirmasi</td>
+<td>Teman menyebut peluang kerja, kisaran gaji, kestabilan studio, dan prospek jangka panjang.</td>
+</tr>
+<tr class="odd">
+<td>Kebutuhan mempertahankan ruang eksplorasi teknis dan kreativitas</td>
+<td>Terkonfirmasi</td>
+<td>Teman menyampaikan ketertarikan pada game engine, physics, rendering, optimasi, dan bidang teknologi lain.</td>
+</tr>
+<tr class="even">
+<td>Kebutuhan pekerjaan yang bermakna</td>
+<td>Terkonfirmasi</td>
+<td>Teman ingin menghindari pekerjaan yang terasa hanya mengejar profit dan kehilangan makna pribadi.</td>
+</tr>
+<tr class="odd">
+<td>Keputusan karier final</td>
+<td>Belum ditentukan</td>
+<td>Teman secara eksplisit ingin mengeksplorasi pilihan terlebih dahulu.</td>
+</tr>
+<tr class="even">
+<td>Hasil riset industri yang mendukung keputusan</td>
+<td>Belum tersedia</td>
+<td>Informasi konkret masih perlu dikumpulkan dan diperiksa.</td>
+</tr>
+<tr class="odd">
+<td>Pembagian tugas dan tanggal diskusi berikutnya</td>
+<td>Belum dikonfirmasi</td>
+<td>Pesan yang tersedia menjelaskan kebutuhan, tetapi belum menetapkan pembagian tugas atau jadwal tindak lanjut.</td>
+</tr>
+</tbody>
+</table>
+</section>
+</section>
+<section id="evidence-yang-tersedia" class="level2">
+<h2 class="anchored" data-anchor-id="evidence-yang-tersedia">5. Evidence yang Tersedia</h2>
+<section id="evidence-utama-percakapan-whatsapp-awal" class="level3">
+<h3 class="anchored" data-anchor-id="evidence-utama-percakapan-whatsapp-awal">5.1 Evidence Utama: Percakapan WhatsApp Awal</h3>
+<p><strong>Tanggal:</strong> 27 September 2026</p>
+<p><strong>Waktu:</strong> Sekitar pukul 00.43</p>
+<p><strong>Setting:</strong> Percakapan WhatsApp dengan seorang teman mengenai game development, industri kreatif, dan masa depan setelah kuliah.</p>
+<p>Beberapa pernyataan yang muncul dalam percakapan awal antara lain:</p>
+<blockquote class="blockquote">
+<p>“Gw jg pengen terjun gamedev tapi industri kreatif miris banget”</p>
+</blockquote>
+<blockquote class="blockquote">
+<p>“ehh lu kuliah cuma 4 tahun kurang lebih, abis itu lu masih ada at least 40 tahun lagi”</p>
+</blockquote>
+<blockquote class="blockquote">
+<p>“Jir kayaknya semua major meralat”</p>
+</blockquote>
+<blockquote class="blockquote">
+<p>“The work market is so shit”</p>
+</blockquote>
+<blockquote class="blockquote">
+<p>“kuliah cuma 5% hidup lu doang”</p>
+</blockquote>
+<p>Pernyataan tersebut menunjukkan adanya kekhawatiran tentang kondisi industri, pasar kerja, dan masa depan setelah kuliah.</p>
+<p>Namun, pernyataan tersebut bukan data statistik mengenai industri game dan tidak cukup untuk membuktikan bahwa karier game development pasti tidak stabil.</p>
+</section>
+<section id="evidence-lanjutan-respons-aktual-teman" class="level3">
+<h3 class="anchored" data-anchor-id="evidence-lanjutan-respons-aktual-teman">5.2 Evidence Lanjutan: Respons Aktual Teman</h3>
+<p>Dalam percakapan lanjutan, teman menyampaikan kebutuhan dan prioritas kariernya secara langsung. Berikut isi pesan yang diterima.</p>
+<p><strong>Pesan pertama:</strong></p>
+<blockquote class="blockquote">
+<p>Aku pengin membandingkan game development dengan software engineering secara umum dan mungkin bidang teknologi lain yang masih punya ruang buat eksplorasi teknis dan kreativitas. Aku belum mau membatasi pilihan terlalu awal, karena aku masih pengin tahu bidang apa aja yang sebenarnya cocok buat aku.</p>
+</blockquote>
+<blockquote class="blockquote">
+<p>Prioritas utamaku mungkin kestabilan finansial dan prospek karier jangka panjang, tapi aku juga pengin tetap punya kesempatan buat mengembangkan kemampuan teknis dan mengerjakan sesuatu yang punya dampak nyata. Aku nggak harus selalu kerja di bidang yang ideal banget, tapi aku pengin menghindari karier yang bikin aku kehilangan motivasi karena pekerjaannya terasa nggak bermakna.</p>
+</blockquote>
+<p><strong>Pesan lanjutan:</strong></p>
+<blockquote class="blockquote">
+<p>Menurut aku, yang paling bikin khawatir itu kestabilan karier dan peluang kerja di industri game Indonesia. Aku suka game development, terutama bagian teknisnya, kayak game engine, physics, rendering, dan optimasi. Tapi aku juga sadar kalau suka sesuatu belum tentu berarti bidang itu bisa jadi sumber penghidupan yang stabil.</p>
+<p>Aku juga nggak terlalu tertarik sama kehidupan kerja yang ujung-ujungnya cuma ngejar profit perusahaan. Aku pengin kerja di bidang yang punya dampak nyata dan sesuai sama hal-hal yang aku peduliin. Jadi, aku agak bingung gimana caranya menyeimbangkan minat, idealisme, dan kebutuhan finansial.</p>
+<p>Menurut aku, yang paling membantu sekarang adalah membandingkan beberapa pilihan karier berdasarkan informasi yang konkret. Aku pengin tahu kondisi industri game Indonesia, peluang kerja buat programmer, kisaran gaji, kestabilan studio, dan prospek jangka panjangnya. Aku juga pengin tahu apakah ada jalur karier lain yang masih memungkinkan aku buat mengembangkan kemampuan teknis sekaligus melakukan sesuatu yang bermakna.</p>
+<p>Aku nggak pengin langsung mencoret game development cuma karena prospek kariernya kelihatan berisiko. Tapi aku juga nggak mau terlalu idealis sampai mengabaikan realitas di lapangan.</p>
+<p>Pada akhirnya, aku pengin lebih jelas soal pilihan karier yang bisa aku tekuni tanpa harus mengorbankan minat, kebutuhan finansial, dan hal-hal yang menurut aku penting dalam hidup. Untuk sekarang, aku masih pengin eksplorasi dulu. Aku butuh gambaran yang realistis buat jadi bahan pertimbangan, bukan jawaban yang langsung menentukan aku harus pilih apa.</p>
+</blockquote>
+</section>
+<section id="analisis-respons-aktual" class="level3">
+<h3 class="anchored" data-anchor-id="analisis-respons-aktual">5.3 Analisis Respons Aktual</h3>
+<p>Respons tersebut mengonfirmasi bahwa kebutuhan teman bukan sekadar kekhawatiran umum mengenai masa depan. Ia secara spesifik membutuhkan perbandingan beberapa jalur karier berdasarkan informasi konkret.</p>
+<p>Ada empat kebutuhan utama yang dapat diidentifikasi:</p>
+<ol type="1">
+<li><strong>Informasi pasar kerja:</strong> peluang kerja programmer, kondisi industri game Indonesia, kestabilan studio, dan kisaran gaji.</li>
+<li><strong>Perbandingan karier:</strong> game development, software engineering, dan bidang teknologi lain yang relevan.</li>
+<li><strong>Eksplorasi teknis dan kreativitas:</strong> kesempatan untuk mengembangkan kemampuan dalam game engine, physics, rendering, optimasi, dan kompetensi lain.</li>
+<li><strong>Kesesuaian nilai pribadi:</strong> kestabilan finansial, prospek jangka panjang, dampak nyata, dan pekerjaan yang tetap terasa bermakna.</li>
+</ol>
+<p>Respons tersebut juga memperjelas bahwa teman belum ingin mengambil keputusan final. Ia membutuhkan bahan pertimbangan agar dapat mengevaluasi pilihan secara lebih realistis.</p>
+<p>Dengan demikian, validasi desired state sudah didukung oleh pesan aktual teman. Namun, validasi kebutuhan tidak sama dengan bukti bahwa solusi telah berhasil. Keberhasilan solusi baru dapat dievaluasi setelah informasi dikumpulkan dan teman memberikan feedback terhadap hasilnya.</p>
+</section>
+<section id="batas-evidence" class="level3">
+<h3 class="anchored" data-anchor-id="batas-evidence">5.4 Batas Evidence</h3>
+<p>Evidence yang tersedia terdiri atas percakapan awal dan pesan lanjutan teman. Keduanya dapat digunakan untuk menganalisis kekhawatiran, kebutuhan informasi, dan desired state.</p>
+<p>Namun, pesan tersebut belum membuktikan kondisi faktual industri game Indonesia. Saya belum memiliki hasil riset yang mendukung klaim mengenai kisaran gaji, jumlah lowongan, kestabilan studio, atau prospek pekerjaan.</p>
+<p>Selain itu, pesan yang tersedia belum menunjukkan pembagian tugas secara spesifik atau penetapan waktu untuk diskusi lanjutan. Karena itu, saya tidak mengklaim bahwa riset bersama telah dimulai atau bahwa sudah ada kesepakatan dengan jadwal yang pasti.</p>
+</section>
+<section id="evidence-tambahan-agreement-dan-action" class="level3">
+<h3 class="anchored" data-anchor-id="evidence-tambahan-agreement-dan-action">5.5 Evidence Tambahan: Agreement dan Action</h3>
+<p>Berikut adalah percakapan saya dengan teman saya sebagai bentuk tindak lanjut yang dilakukan.</p>
+<p><strong>Saya:</strong> Aku kepikiran buat lanjut riset soal prospek karier game development. Biar lebih konkret, gimana kalau kita bagi risetnya? Aku coba cari informasi soal gaji, prospek industri, dan skill yang dibutuhkan. Nanti aku rangkum hasilnya.</p>
+<p><strong>Teman:</strong> Boleh. Aku bisa coba cari tahu soal kecocokan bidang game development sama minat kita dan gimana kondisi industri kreatifnya.</p>
+<p><strong>Saya:</strong> Oke, aku coba kirim ringkasan awal hari Jumat. Terus kita bahas bareng hari Senin, ya? Dari situ kita bisa lihat apakah game development cocok jadi pilihan karier atau lebih baik dijadikan side project.</p>
+<p><strong>Teman:</strong> Oke, setuju. Nanti kita bahas hari Senin setelah lihat hasil riset masing-masing.</p>
+<p><strong>Analisis Evidence:</strong> Percakapan ini menunjukkan bentuk kesepakatan yang ingin dicapai melalui komunikasi lanjutan, yaitu pembagian tugas riset, target pengiriman ringkasan, dan jadwal diskusi. Dengan adanya kesepakatan tersebut, proses komunikasi tidak berhenti pada pemahaman desired state, tetapi dilanjutkan menuju action yang lebih terukur.</p>
+</section>
+</section>
+<section id="featurebenefitvalueoutcome-chain" class="level2">
+<h2 class="anchored" data-anchor-id="featurebenefitvalueoutcome-chain">6. Feature–Benefit–Value–Outcome Chain</h2>
+<p>Solusi yang direncanakan adalah mengumpulkan dan membandingkan informasi mengenai industri game Indonesia, software engineering, peluang kerja, jenis posisi, persyaratan kompetensi, kisaran gaji, dan keterampilan yang dapat digunakan di bidang lain.</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 50%">
+<col style="width: 50%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Lapisan</th>
+<th>Rumusan</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>Feature</strong></td>
+<td>Mengumpulkan dan menyusun informasi mengenai industri game Indonesia, lowongan kerja, jenis posisi, persyaratan kompetensi, kisaran gaji, serta jalur karier teknologi lain yang relevan.</td>
+</tr>
+<tr class="even">
+<td><strong>Benefit</strong></td>
+<td>Teman dapat melihat gambaran yang lebih konkret tentang pilihan pekerjaan, kebutuhan kompetensi, dan kondisi yang perlu dipertimbangkan sebelum memilih jalur karier.</td>
+</tr>
+<tr class="odd">
+<td><strong>Value</strong></td>
+<td>Informasi tersebut membantu teman mempertimbangkan minat teknis, kestabilan finansial, prospek jangka panjang, kreativitas, dan makna pekerjaan secara bersamaan.</td>
+</tr>
+<tr class="even">
+<td><strong>Outcome</strong></td>
+<td>Teman memiliki dasar yang lebih realistis untuk mengevaluasi pilihan karier dan menentukan langkah eksplorasi berikutnya tanpa harus langsung memutuskan satu jalur.</td>
+</tr>
+</tbody>
+</table>
+<section id="chain-kedua-perbandingan-jalur-karier" class="level3">
+<h3 class="anchored" data-anchor-id="chain-kedua-perbandingan-jalur-karier">6.1 Chain Kedua: Perbandingan Jalur Karier</h3>
+<p>Perbandingan game development, software engineering, dan bidang teknologi lain → setiap jalur dianalisis menggunakan kriteria yang konsisten → kelebihan, keterbatasan, dan kebutuhan kompetensi tiap jalur terlihat lebih jelas → teman dapat menentukan bidang mana yang layak dieksplorasi lebih lanjut.</p>
+</section>
+<section id="hubungan-solusi-dengan-desired-state" class="level3">
+<h3 class="anchored" data-anchor-id="hubungan-solusi-dengan-desired-state">6.2 Hubungan Solusi dengan Desired State</h3>
+<p>Solusi berupa riset dan perbandingan jalur karier berkaitan langsung dengan desired state teman karena ia secara eksplisit meminta informasi konkret sebagai bahan pertimbangan.</p>
+<p>Feature berupa pengumpulan informasi menghasilkan benefit berupa gambaran peluang dan persyaratan yang lebih jelas. Benefit tersebut memiliki value karena membantu teman menimbang minat teknis, kebutuhan finansial, dan nilai pribadi. Outcome yang diharapkan adalah kemampuan mengevaluasi pilihan karier dengan lebih terarah.</p>
+<p>Namun, chain tersebut masih merupakan hipotesis solusi. Informasi industri tidak otomatis menghilangkan ketidakpastian, menjamin pekerjaan, atau menentukan pilihan terbaik bagi seseorang. Manfaatnya bergantung pada kualitas data dan relevansinya dengan kebutuhan teman.</p>
+</section>
+</section>
+<section id="risk-dan-evidence-threshold" class="level2">
+<h2 class="anchored" data-anchor-id="risk-dan-evidence-threshold">7. Risk dan Evidence Threshold</h2>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 25%">
+<col style="width: 25%">
+<col style="width: 25%">
+<col style="width: 25%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Risiko</th>
+<th>Dampak yang mungkin terjadi</th>
+<th>Evidence threshold</th>
+<th>Response dan adaptation</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Menganggap industri game pasti tidak stabil hanya dari pengalaman atau opini.</td>
+<td>Keputusan karier dibuat berdasarkan ketakutan dan generalisasi.</td>
+<td>Klaim penting didukung beberapa sumber yang dapat diperiksa dan konteksnya dijelaskan.</td>
+<td>Membedakan opini, pengalaman individu, dan data industri; tidak membuat kesimpulan menyeluruh dari satu sumber.</td>
+</tr>
+<tr class="even">
+<td>Menggunakan data gaji yang tidak representatif.</td>
+<td>Perkiraan penghasilan terlalu tinggi atau terlalu rendah.</td>
+<td>Posisi, pengalaman, lokasi, periode data, dan jenis kompensasi dicatat jika tersedia.</td>
+<td>Membandingkan beberapa sumber dan menjelaskan keterbatasan data.</td>
+</tr>
+<tr class="odd">
+<td>Menganggap banyaknya lowongan berarti peluang pasti besar.</td>
+<td>Jumlah lowongan disalahartikan sebagai jaminan memperoleh pekerjaan.</td>
+<td>Informasi lowongan diperiksa bersama persyaratan, jenis posisi, dan kompetensi yang dibutuhkan.</td>
+<td>Memisahkan jumlah lowongan dari peluang pribadi untuk memenuhi kualifikasi.</td>
+</tr>
+<tr class="even">
+<td>Membandingkan game development dan software engineering secara tidak seimbang.</td>
+<td>Pilihan karier dipengaruhi perbandingan yang hanya menonjolkan kelebihan satu jalur.</td>
+<td>Kedua jalur dibandingkan menggunakan kriteria yang sama.</td>
+<td>Menggunakan tabel perbandingan dengan kriteria konsisten serta mencatat hal yang belum diketahui.</td>
+</tr>
+<tr class="odd">
+<td>Mengabaikan kebutuhan teman yang sudah disampaikan.</td>
+<td>Solusi tidak menjawab prioritas target.</td>
+<td>Isi solusi dibandingkan dengan kebutuhan aktual yang disampaikan teman.</td>
+<td>Memprioritaskan informasi pasar kerja, kestabilan finansial, keterampilan yang dapat dialihkan, dan kesesuaian nilai pribadi.</td>
+</tr>
+<tr class="even">
+<td>Menganggap riset pasti menghasilkan jawaban final.</td>
+<td>Hasil riset ditafsirkan secara berlebihan dan pilihan terlalu cepat dibatasi.</td>
+<td>Keterbatasan data dicatat dan kesimpulan disesuaikan dengan kekuatan evidence.</td>
+<td>Menyampaikan hasil sebagai bahan pertimbangan, bukan keputusan karier yang wajib diikuti.</td>
+</tr>
+<tr class="odd">
+<td>Riset terlalu luas sehingga tidak menghasilkan tindakan.</td>
+<td>Informasi terus dikumpulkan tanpa menentukan langkah berikutnya.</td>
+<td>Ada ruang lingkup riset dan kriteria yang jelas untuk menentukan kapan evaluasi awal dilakukan.</td>
+<td>Memulai dari beberapa pertanyaan prioritas, kemudian memperluas riset jika diperlukan.</td>
+</tr>
+</tbody>
+</table>
+<section id="acceptable-risk" class="level3">
+<h3 class="anchored" data-anchor-id="acceptable-risk">7.1 Acceptable Risk</h3>
+<p>Saya menerima bahwa riset karier tidak dapat memberikan kepastian penuh mengenai masa depan. Data lowongan dan gaji hanya menggambarkan informasi yang tersedia pada waktu dan konteks tertentu.</p>
+<p>Risiko yang masih dapat diterima adalah membuat keputusan sementara berdasarkan evidence yang cukup, selama keterbatasannya dipahami dan keputusan tersebut dapat dievaluasi kembali.</p>
+<p>Risiko yang tidak ingin saya ambil adalah membuat keputusan besar hanya berdasarkan opini, satu contoh lowongan, satu angka gaji, atau kesimpulan umum yang tidak didukung data.</p>
+</section>
+<section id="evidence-threshold" class="level3">
+<h3 class="anchored" data-anchor-id="evidence-threshold">7.2 Evidence Threshold</h3>
+<p>Sebelum menarik kesimpulan mengenai kondisi industri, saya perlu memastikan bahwa:</p>
+<ol type="1">
+<li>Sumber informasi dapat diperiksa.</li>
+<li>Periode dan konteks data dicatat jika tersedia.</li>
+<li>Posisi pekerjaan yang dibandingkan memiliki kriteria yang cukup jelas.</li>
+<li>Data gaji tidak dianggap mewakili semua perusahaan atau pekerja.</li>
+<li>Perbedaan antara fakta, interpretasi, dan asumsi dijelaskan.</li>
+<li>Hasil perbandingan menjawab kebutuhan yang telah disampaikan teman.</li>
+<li>Kesimpulan tidak memaksa teman memilih satu jalur karier sebelum ia siap.</li>
+</ol>
+<p>Dengan batas tersebut, saya dapat menghindari kesimpulan yang terlalu luas dan membuat analisis lebih sesuai dengan kebutuhan target.</p>
+</section>
+</section>
+<section id="response-dan-adaptation" class="level2">
+<h2 class="anchored" data-anchor-id="response-dan-adaptation">8. Response dan Adaptation</h2>
+<section id="respons-aktual" class="level3">
+<h3 class="anchored" data-anchor-id="respons-aktual">8.1 Respons Aktual</h3>
+<p>Respons teman menunjukkan bahwa ia membutuhkan informasi konkret untuk membandingkan pilihan karier. Ia menyebut peluang kerja, kisaran gaji, kestabilan studio, prospek jangka panjang, dan keterampilan yang dapat digunakan di bidang lain.</p>
+<p>Teman juga menyampaikan bahwa ia tidak ingin langsung mencoret game development karena risikonya terlihat besar. Pada saat yang sama, ia tidak ingin mengabaikan kebutuhan finansial dan realitas industri hanya karena menyukai bidang tersebut.</p>
+<p>Respons ini mengonfirmasi bahwa solusi yang relevan adalah membantu menyediakan gambaran yang realistis dan seimbang. Saya tidak seharusnya langsung menyarankan satu pilihan sebagai jawaban final.</p>
+<p>Namun, respons tersebut belum membuktikan bahwa riset telah dilakukan atau bahwa hasil riset akan menyelesaikan seluruh kekhawatiran teman.</p>
+</section>
+<section id="adaptasi-berdasarkan-respons" class="level3">
+<h3 class="anchored" data-anchor-id="adaptasi-berdasarkan-respons">8.2 Adaptasi Berdasarkan Respons</h3>
+<p>Saya menyesuaikan pendekatan dari pembicaraan yang awalnya berfokus pada kekhawatiran umum menjadi kebutuhan informasi yang lebih spesifik.</p>
+<p>Riset perlu mencakup beberapa jalur karier, bukan hanya membandingkan game development dengan software engineering. Kriteria yang digunakan juga perlu mencakup aspek finansial, pengembangan kemampuan teknis, kreativitas, prospek jangka panjang, dan makna pekerjaan.</p>
+<p>Jika hasil riset menunjukkan adanya keterbatasan data, saya akan menjelaskannya secara terbuka. Saya juga tidak akan menyimpulkan bahwa satu jalur selalu lebih baik daripada jalur lainnya.</p>
+<p>Game development sebagai proyek sampingan sambil membangun kompetensi software engineering dapat dipertimbangkan sebagai salah satu kemungkinan. Namun, pilihan tersebut tetap perlu dievaluasi berdasarkan hasil riset dan preferensi teman, bukan ditetapkan sebagai solusi otomatis.</p>
+</section>
+</section>
+<section id="agreement-dan-rencana-tindakan" class="level2">
+<h2 class="anchored" data-anchor-id="agreement-dan-rencana-tindakan">9. Agreement dan Rencana Tindakan</h2>
+<section id="status-kesepakatan" class="level3">
+<h3 class="anchored" data-anchor-id="status-kesepakatan">9.1 Status Kesepakatan</h3>
+<p>Pesan teman sudah memberikan konfirmasi mengenai kebutuhan informasi dan desired state yang ingin dicapai. Ia ingin memperoleh gambaran realistis untuk mempertimbangkan pilihan karier, bukan menerima jawaban yang langsung menentukan pilihannya.</p>
+<p>Namun, konfirmasi kebutuhan tersebut perlu dibedakan dari kesepakatan pelaksanaan. Berdasarkan pesan yang tersedia, belum ada pembagian tugas secara spesifik atau tanggal diskusi lanjutan yang ditetapkan.</p>
+<p>Karena itu, status yang paling akurat adalah <strong>desired state telah divalidasi, sedangkan rencana pelaksanaan masih perlu diperjelas</strong>.</p>
+<p>Langkah berikutnya adalah mengonfirmasi apakah teman ingin ikut mencari sumber informasi, menerima rangkuman awal untuk ditinjau, atau mendiskusikan hasilnya setelah riset selesai. Pembagian tugas dan waktu tindak lanjut baru dapat dicatat sebagai kesepakatan setelah dikonfirmasi secara langsung.</p>
+</section>
+<section id="rencana-tindakan" class="level3">
+<h3 class="anchored" data-anchor-id="rencana-tindakan">9.2 Rencana Tindakan</h3>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 25%">
+<col style="width: 25%">
+<col style="width: 25%">
+<col style="width: 25%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Langkah</th>
+<th>Tindakan</th>
+<th>Evidence yang akan dikumpulkan</th>
+<th>Status</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>1</td>
+<td>Menentukan pertanyaan prioritas tentang pilihan karier.</td>
+<td>Daftar pertanyaan mengenai peluang kerja, kestabilan finansial, persyaratan kompetensi, dan makna pekerjaan.</td>
+<td>Berdasarkan kebutuhan aktual teman; daftar final belum disusun.</td>
+</tr>
+<tr class="even">
+<td>2</td>
+<td>Mencari informasi lowongan dan persyaratan posisi.</td>
+<td>Contoh lowongan dengan posisi, persyaratan, sumber, dan tanggal akses yang jelas.</td>
+<td>Belum dilakukan.</td>
+</tr>
+<tr class="odd">
+<td>3</td>
+<td>Mengumpulkan informasi gaji dan kondisi industri.</td>
+<td>Kisaran gaji yang tersedia, konteks posisi, periode, dan keterbatasan data.</td>
+<td>Belum dilakukan.</td>
+</tr>
+<tr class="even">
+<td>4</td>
+<td>Mengidentifikasi keterampilan yang dapat dialihkan.</td>
+<td>Contoh posisi di bidang teknologi lain yang menggunakan keterampilan relevan, beserta persyaratannya.</td>
+<td>Belum dilakukan.</td>
+</tr>
+<tr class="odd">
+<td>5</td>
+<td>Membandingkan jalur karier.</td>
+<td>Tabel perbandingan game development, software engineering, dan bidang lain berdasarkan kriteria yang sama.</td>
+<td>Menunggu evidence.</td>
+</tr>
+<tr class="even">
+<td>6</td>
+<td>Mengonfirmasi format tindak lanjut dengan teman.</td>
+<td>Respons teman mengenai cara meninjau hasil riset dan kebutuhan diskusi berikutnya.</td>
+<td>Perlu dikonfirmasi.</td>
+</tr>
+<tr class="odd">
+<td>7</td>
+<td>Mengevaluasi hasil riset bersama atau menyampaikan rangkuman untuk ditinjau.</td>
+<td>Feedback mengenai apakah informasi yang terkumpul sudah membantu menjawab pertanyaan awal.</td>
+<td>Belum dilakukan.</td>
+</tr>
+<tr class="even">
+<td>8</td>
+<td>Menentukan langkah eksplorasi berikutnya.</td>
+<td>Keputusan sementara mengenai bidang yang ingin dicoba atau kompetensi yang ingin dipelajari.</td>
+<td>Menunggu hasil riset dan evaluasi.</td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="kriteria-keberhasilan" class="level3">
+<h3 class="anchored" data-anchor-id="kriteria-keberhasilan">9.3 Kriteria Keberhasilan</h3>
+<p>Tindakan ini dapat dianggap berhasil jika:</p>
+<ol type="1">
+<li>Informasi diperoleh dari beberapa sumber yang dapat diperiksa.</li>
+<li>Konteks data, posisi pekerjaan, dan keterbatasan informasi dicatat.</li>
+<li>Perbandingan karier menggunakan kriteria yang konsisten.</li>
+<li>Informasi yang disusun menjawab kebutuhan yang disampaikan teman.</li>
+<li>Teman dapat memberikan feedback mengenai kegunaan informasi tersebut.</li>
+<li>Langkah eksplorasi berikutnya ditentukan tanpa memaksakan keputusan karier final.</li>
+</ol>
+</section>
+</section>
+<section id="analisis-komunikasi" class="level2">
+<h2 class="anchored" data-anchor-id="analisis-komunikasi">10. Analisis Komunikasi</h2>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 50%">
+<col style="width: 50%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Elemen</th>
+<th>Evidence dan analisis</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>Person &amp; character</strong></td>
+<td>Saya menggunakan percakapan nyata mengenai game development dan masa depan karier. Saya tidak langsung menyamakan kebutuhan teman dengan kebutuhan pribadi, tetapi menggunakan pernyataan langsungnya untuk memahami prioritas target.</td>
+</tr>
+<tr class="even">
+<td><strong>Objective &amp; state</strong></td>
+<td>Saya merumuskan current state, desired state, value, acceptable risk, dan evidence threshold. Pesan teman memberikan konfirmasi langsung mengenai kebutuhan informasi pasar kerja, kestabilan finansial, eksplorasi teknis, dan makna pekerjaan.</td>
+</tr>
+<tr class="odd">
+<td><strong>Repertoire, language &amp; AI</strong></td>
+<td>Saya menyusun feature–benefit–value–outcome chain yang menghubungkan riset industri dengan manfaat dan hasil keputusan karier yang diharapkan. AI digunakan untuk membantu struktur analisis, bukan sebagai sumber utama fakta industri.</td>
+</tr>
+<tr class="even">
+<td><strong>Response &amp; adaptation</strong></td>
+<td>Saya menyesuaikan pendekatan berdasarkan kebutuhan yang disampaikan teman. Fokus solusi diarahkan pada perbandingan beberapa jalur karier, bukan sekadar meyakinkan teman agar tetap mengejar game development.</td>
+</tr>
+<tr class="odd">
+<td><strong>Agreement/action</strong></td>
+<td>Desired state telah divalidasi melalui pesan aktual. Namun, pembagian tugas, jadwal diskusi, dan pelaksanaan riset belum dikonfirmasi atau diselesaikan.</td>
+</tr>
+<tr class="even">
+<td><strong>Relationship outcome</strong></td>
+<td>Percakapan membantu memperjelas kebutuhan teman dan arah informasi yang relevan. Tahap berikutnya adalah memastikan format tindak lanjut serta mengevaluasi apakah hasil riset benar-benar membantu.</td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="penggunaan-ai" class="level2">
+<h2 class="anchored" data-anchor-id="penggunaan-ai">11. Penggunaan AI</h2>
+<p>AI dapat digunakan untuk membantu mengelompokkan informasi lowongan, menyusun tabel perbandingan, memeriksa konsistensi kriteria, dan mengidentifikasi lompatan logika dalam feature–benefit–value–outcome chain.</p>
+<section id="alat-dan-peran-ai" class="level3">
+<h3 class="anchored" data-anchor-id="alat-dan-peran-ai">Alat dan Peran AI</h3>
+<p>ChatGPT digunakan untuk membantu menyusun struktur analisis, mengorganisasi pertanyaan riset, dan membuat perbandingan berdasarkan kriteria yang konsisten.</p>
+</section>
+<section id="prompt-atau-instruksi-penting" class="level3">
+<h3 class="anchored" data-anchor-id="prompt-atau-instruksi-penting">Prompt atau Instruksi Penting</h3>
+<p>Instruksi yang relevan adalah meminta bantuan menyusun tabel perbandingan jalur karier game development dan software engineering, menghubungkan fitur solusi dengan manfaat serta outcome, dan mengidentifikasi risiko dari kesimpulan yang belum didukung evidence.</p>
+</section>
+<section id="bagian-output-yang-digunakan-diubah-atau-ditolak" class="level3">
+<h3 class="anchored" data-anchor-id="bagian-output-yang-digunakan-diubah-atau-ditolak">Bagian Output yang Digunakan, Diubah, atau Ditolak</h3>
+<p>Saran AI digunakan sebagai kerangka awal untuk menyusun analisis, mengidentifikasi kebutuhan yang telah disampaikan, dan merancang rencana riset.</p>
+<p>Isi akhirnya disesuaikan dengan pesan aktual teman dan status evidence yang tersedia. Saya tidak menggunakan dialog buatan sebagai pengganti percakapan nyata dan tidak mengklaim bahwa tindakan yang belum dilakukan telah selesai.</p>
+<p>Saya juga tidak menganggap angka gaji, jumlah lowongan, atau klaim mengenai industri sebagai fakta sebelum memeriksa sumbernya.</p>
+</section>
+<section id="pemeriksaan-accuracy-privacy-dan-authority" class="level3">
+<h3 class="anchored" data-anchor-id="pemeriksaan-accuracy-privacy-dan-authority">Pemeriksaan Accuracy, Privacy, dan Authority</h3>
+<ul>
+<li><strong>Accuracy:</strong> Setiap angka dan klaim faktual perlu ditelusuri ke sumber yang dapat diperiksa. AI tidak menjadi satu-satunya sumber data gaji atau kondisi industri.</li>
+<li><strong>Privacy:</strong> Identitas dan detail pribadi teman yang tidak diperlukan tidak dimasukkan dalam analisis.</li>
+<li><strong>Authority:</strong> AI berfungsi sebagai alat bantu analisis, bukan pengganti evidence aktual atau penentu keputusan karier.</li>
+</ul>
+</section>
+<section id="apa-yang-tetap-saya-pelajari-sebagai-manusia" class="level3">
+<h3 class="anchored" data-anchor-id="apa-yang-tetap-saya-pelajari-sebagai-manusia">Apa yang Tetap Saya Pelajari sebagai Manusia</h3>
+<p>Saya tetap bertanggung jawab untuk memahami kebutuhan target, memeriksa informasi, menilai kualitas evidence, dan menentukan keputusan yang sesuai dengan situasi pribadi.</p>
+<p>AI dapat membantu mengorganisasi informasi, tetapi tidak menggantikan percakapan langsung untuk memahami kebutuhan teman. Keputusan karier tetap membutuhkan pertimbangan manusia terhadap minat, kemampuan, kondisi finansial, dan prioritas pribadi.</p>
+</section>
+</section>
+<section id="feedback-dan-tindak-lanjut" class="level2">
+<h2 class="anchored" data-anchor-id="feedback-dan-tindak-lanjut">12. Feedback dan Tindak Lanjut</h2>
+<section id="feedback-yang-tersedia" class="level3">
+<h3 class="anchored" data-anchor-id="feedback-yang-tersedia">12.1 Feedback yang Tersedia</h3>
+<p>Evidence yang tersedia menunjukkan dua tahap komunikasi.</p>
+<p>Percakapan awal memperlihatkan kekhawatiran mengenai industri kreatif, pasar kerja, dan masa depan setelah kuliah. Pesan lanjutan teman kemudian memperjelas kebutuhan yang sebelumnya masih umum.</p>
+<p>Teman menyatakan bahwa ia membutuhkan gambaran konkret mengenai peluang kerja, kisaran gaji, kestabilan studio, prospek jangka panjang, dan alternatif karier yang masih memberi ruang bagi kemampuan teknis serta pekerjaan yang bermakna.</p>
+<p>Feedback ini menjawab prioritas validasi desired state. Namun, belum ada hasil riset atau evaluasi lanjutan yang menunjukkan apakah solusi informasi yang direncanakan benar-benar memenuhi kebutuhannya.</p>
+</section>
+<section id="adaptationreplay" class="level3">
+<h3 class="anchored" data-anchor-id="adaptationreplay">12.2 Adaptation/Replay</h3>
+<p>Pada tindak lanjut berikutnya, saya akan menyusun informasi berdasarkan pertanyaan yang sudah disampaikan teman, kemudian mengonfirmasi apakah informasi tersebut sudah cukup relevan untuk membantu pertimbangannya.</p>
+<p>Saya juga perlu memastikan format tindak lanjut yang diinginkan teman. Saya tidak akan menganggap bahwa ia bersedia mengerjakan riset bersama atau mengikuti jadwal tertentu sebelum hal tersebut disepakati secara langsung.</p>
+<p>Jika hasil riset belum menjawab pertanyaan tertentu, saya akan mencatat bagian yang masih kurang dan menentukan apakah diperlukan sumber tambahan.</p>
+</section>
+<section id="next-practice" class="level3">
+<h3 class="anchored" data-anchor-id="next-practice">12.3 Next Practice</h3>
+<p>Tindakan berikutnya adalah mengumpulkan informasi mengenai lowongan game development dan software engineering di Indonesia, serta mengeksplorasi bidang teknologi lain yang menggunakan keterampilan terkait.</p>
+<p>Saya akan mencatat posisi, persyaratan, sumber, tanggal akses, dan kisaran gaji jika tersedia. Informasi tersebut akan dibandingkan berdasarkan kestabilan finansial, prospek jangka panjang, pengembangan kemampuan teknis, kreativitas, dan makna pekerjaan.</p>
+<p>Setelah memperoleh gambaran awal, saya akan meminta feedback teman untuk mengevaluasi apakah informasi tersebut menjawab kebutuhan yang telah disampaikan. Hasil evaluasi dapat digunakan untuk menentukan pertanyaan berikutnya atau memilih langkah eksplorasi yang lebih spesifik.</p>
+<p>Riset dan evaluasi tersebut belum selesai, sehingga hasilnya tidak saya klaim sebagai evidence yang sudah tersedia.</p>
+</section>
+</section>
+<section id="refleksi" class="level2">
+<h2 class="anchored" data-anchor-id="refleksi">13. Refleksi</h2>
+<p>Dari situasi ini, saya menyadari bahwa kekhawatiran terhadap masa depan karier dapat membuat seseorang terlalu cepat menganggap kondisi industri sebagai sesuatu yang buruk atau tidak menjanjikan. Padahal, pernyataan dalam percakapan merupakan ekspresi kekhawatiran dan bukan bukti yang cukup untuk menyimpulkan kondisi seluruh industri.</p>
+<p>Saya juga belajar bahwa desired state perlu dirumuskan berdasarkan kebutuhan target, bukan ditentukan sepihak berdasarkan solusi yang menurut saya paling masuk akal. Pesan lanjutan teman membantu memperjelas bahwa ia ingin membandingkan beberapa pilihan karier dengan mempertimbangkan minat teknis, kreativitas, kestabilan finansial, prospek jangka panjang, dan makna pekerjaan.</p>
+<p>Dengan demikian, solusi yang sesuai bukan langsung menentukan apakah game development layak dijadikan karier utama. Saya perlu membantu menyediakan gambaran yang realistis agar teman dapat mengevaluasi pilihannya sendiri.</p>
+<p>Langkah berikutnya adalah mengumpulkan evidence industri, memastikan format tindak lanjut, dan mengevaluasi apakah informasi yang diperoleh benar-benar membantu. Tujuan saya bukan menghilangkan seluruh ketidakpastian, melainkan membantu membuat keputusan yang lebih terarah berdasarkan informasi yang dapat diperiksa.</p>
+</section>
+<section id="self-assessment" class="level2">
+<h2 class="anchored" data-anchor-id="self-assessment">14. Self-assessment</h2>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 30%">
+<col style="width: 40%">
+<col style="width: 30%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Dimensi</th>
+<th style="text-align: right;">Skor 1–4</th>
+<th>Evidence singkat</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Person &amp; Character</td>
+<td style="text-align: right;">4</td>
+<td>Saya menggunakan percakapan nyata dan membedakan kebutuhan teman dari asumsi pribadi.</td>
+</tr>
+<tr class="even">
+<td>Objective &amp; State</td>
+<td style="text-align: right;">4</td>
+<td>Saya merumuskan current state dan desired state berdasarkan pesan aktual yang menyebut kebutuhan informasi, prioritas finansial, eksplorasi teknis, dan makna pekerjaan.</td>
+</tr>
+<tr class="odd">
+<td>Repertoire, Language &amp; AI</td>
+<td style="text-align: right;">4</td>
+<td>Saya menyusun feature–benefit–value–outcome chain serta menjelaskan keterbatasan solusi dan peran AI.</td>
+</tr>
+<tr class="even">
+<td>Response &amp; Adaptation</td>
+<td style="text-align: right;">4</td>
+<td>Saya menyesuaikan pendekatan berdasarkan kebutuhan yang disampaikan teman dan mengarahkan solusi pada perbandingan beberapa jalur karier.</td>
+</tr>
+<tr class="odd">
+<td>Agreement, Action &amp; Relationship</td>
+<td style="text-align: right;">4</td>
+<td>Saya membedakan validasi kebutuhan yang sudah terjadi dari pembagian tugas, jadwal diskusi, dan riset yang masih perlu ditindaklanjuti.</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Total: 20/20, self-assessment</strong></p>
+<p>Skor ini merupakan penilaian mandiri berdasarkan analisis dan evidence komunikasi yang tersedia. Validasi desired state telah diperkuat melalui pesan aktual teman.</p>
+<p>Namun, riset industri, penetapan rincian tindak lanjut, dan evaluasi hasil solusi masih menjadi pekerjaan berikutnya. Skor ini bukan jaminan nilai akhir dari pengajar.</p>
+</section>
+<section id="kesimpulan" class="level2">
+<h2 class="anchored" data-anchor-id="kesimpulan">15. Kesimpulan</h2>
+<p>Komunikasi mengenai masa depan karier tidak cukup hanya dengan memberikan dorongan atau menyampaikan kekhawatiran tentang industri. Saya perlu memahami keadaan yang ingin dicapai, mengidentifikasi informasi yang benar-benar dibutuhkan, dan menghubungkan solusi dengan hasil yang relevan bagi target.</p>
+<p>Pesan lanjutan teman mengonfirmasi bahwa ia membutuhkan informasi konkret untuk membandingkan game development, software engineering, dan bidang teknologi lain. Prioritasnya mencakup kestabilan finansial, prospek jangka panjang, pengembangan kemampuan teknis, kreativitas, dan pekerjaan yang bermakna.</p>
+<p>Dengan demikian, validasi desired state sudah memiliki evidence aktual. Tahap berikutnya adalah mengumpulkan data yang dapat diperiksa, mengonfirmasi rincian tindak lanjut, dan mengevaluasi apakah informasi yang diperoleh menjawab kebutuhan teman.</p>
+<p>Tujuan saya bukan menentukan pilihan karier untuk teman, melainkan membantu menyediakan dasar pertimbangan yang realistis agar ia dapat mengevaluasi pilihan sesuai minat, kebutuhan finansial, dan nilai pribadinya.</p>
+<section id="assessment-dosen" class="level3 assessor-only">
+<h3 class="anchored" data-anchor-id="assessment-dosen">Assessment dosen</h3>
+<p><strong>Skor:</strong> — / 20</p>
+<p><strong>Evidence yang mendukung:</strong> —</p>
+<p><strong>Prioritas perbaikan:</strong> —</p>
+<p><strong>Keputusan:</strong> Belum dinilai / Perlu revisi / Tercapai</p>
+</section>
+
+
+</section>
+</section>
+
+<a onclick="window.scrollTo(0, 0); return false;" role="button" id="quarto-back-to-top"><i class="bi bi-arrow-up"></i> Kembali ke atas</a></main> <!-- /main -->
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Disalin!");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Disalin!");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp('/' + window.location.host + '/');
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+        }
+      }
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          let top = null;
+          let height = null;
+          let parent = null;
+          if (lineIds.length > 0) {
+              //compute the position of the single el (top and bottom and make a div)
+              const el = window.document.getElementById(lineIds[0]);
+              top = el.offsetTop;
+              height = el.offsetHeight;
+              parent = el.parentElement.parentElement;
+            if (lineIds.length > 1) {
+              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
+              height = bottom - top;
+            }
+            if (top !== null && height !== null && parent !== null) {
+              // cook up a div (if necessary) and position it 
+              let div = window.document.getElementById("code-annotation-line-highlight");
+              if (div === null) {
+                div = window.document.createElement("div");
+                div.setAttribute("id", "code-annotation-line-highlight");
+                div.style.position = 'absolute';
+                parent.appendChild(div);
+              }
+              div.style.top = top - 2 + "px";
+              div.style.height = height + 4 + "px";
+              div.style.left = 0;
+              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+              if (gutterDiv === null) {
+                gutterDiv = window.document.createElement("div");
+                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+                gutterDiv.style.position = 'absolute';
+                const codeCell = window.document.getElementById(targetCell);
+                const gutter = codeCell.querySelector('.code-annotation-gutter');
+                gutter.appendChild(gutterDiv);
+              }
+              gutterDiv.style.top = top - 2 + "px";
+              gutterDiv.style.height = height + 4 + "px";
+            }
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+<nav class="page-navigation">
+  <div class="nav-page nav-page-previous">
+      <a href="../portfolio/week-08.html" class="pagination-link" aria-label="Portfolio Minggu 8 — UTS KIPP">
+        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text">Portfolio Minggu 8 — UTS KIPP</span>
+      </a>          
+  </div>
+  <div class="nav-page nav-page-next">
+      <a href="../portfolio/week-10.html" class="pagination-link" aria-label="Portfolio Minggu 10 — Action &amp; Agreement Challenge">
+        <span class="nav-page-text">Portfolio Minggu 10 — Action &amp; Agreement Challenge</span> <i class="bi bi-arrow-right-short"></i>
+      </a>
+  </div>
+</nav>
+</div> <!-- /content -->
+<footer class="footer">
+  <div class="nav-footer">
+    <div class="nav-footer-left">
+<p>Portfolio KIPP-2 · Erin Cherryl Angela</p>
+</div>   
+    <div class="nav-footer-center">
+      &nbsp;
+    </div>
+    <div class="nav-footer-right">
+<p>Dibangun dengan Quarto</p>
+</div>
+  </div>
+</footer>
+
+
+
+
+<script src="../site_libs/quarto-html/zenscroll-min.js"></script>
+</body></html>
