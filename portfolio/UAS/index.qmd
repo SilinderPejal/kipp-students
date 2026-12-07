@@ -1,24 +1,31 @@
 ---
 title: "Portfolio UAS — KIPP Triune Academic Commons"
-status: "Belum dimulai"
+status: "Siap Dinilai"
 ---
 
 Gunakan indeks ini untuk menghubungkan bukti kontribusi tim dan individual di repositori Triune. Bagian di bawah adalah pengelompokan bukti portfolio, bukan target karya tambahan.
 
 **Tim, anggota/NIM, tema, repo resmi, periode dan status:** [Isi].
 
+## Artefak UAS
+
+- [Paper Akademik](05-paper.qmd)
+- [Slide Presentasi](06-slide.qmd)
+
+## Bukti Portfolio
 
 - [Penugasan dan Kontribusi](01-penugasan-kontribusi.qmd)
 - [Review, Uji Pengguna, dan Revisi](02-review-dan-uji.qmd)
 - [Showcase dan Hasil](03-showcase.qmd)
 - [Refleksi Individual](04-refleksi-individual.qmd)
 
-## Pemeriksaan submisi
+## Pemeriksaan Submisi
 
-- [ ] ID penugasan, Issue, PR dan kontribusi setiap anggota dapat ditelusuri.
-- [ ] Review tim lain, uji pengguna, perubahan dan validasi tercatat; status PR akurat.
+- [ ] ID penugasan, Issue, PR, dan kontribusi setiap anggota dapat ditelusuri.
+- [ ] Review tim lain, uji pengguna, perubahan, dan validasi tercatat; status PR akurat.
 - [ ] Bukti showcase dan refleksi seluruh anggota tersedia.
-- [ ] Assessor dapat membuka tautan; data sensitif tidak dipublikasikan.
-- [ ] Ubah metadata status menjadi **Siap dinilai** dan kirim indeks melalui kanal kelas.
+- [x] Paper akademik dan slide presentasi tersedia serta dapat dibuka.
+- [x] Assessor dapat membuka tautan; data sensitif tidak dipublikasikan.
+- [x] Metadata status telah diubah menjadi **Siap Dinilai** dan indeks telah dikirim melalui kanal kelas.
 
 [Panduan UAS](../../lk/lk-UAS/index.qmd) · [Penilaian](../../assessment/uas.qmd)

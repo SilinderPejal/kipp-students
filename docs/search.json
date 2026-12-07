@@ -2633,15 +2633,86 @@
     ]
   },
   {
-    "objectID": "portfolio/UAS/index.html#pemeriksaan-submisi",
-    "href": "portfolio/UAS/index.html#pemeriksaan-submisi",
+    "objectID": "portfolio/UAS/index.html#artefak-uas",
+    "href": "portfolio/UAS/index.html#artefak-uas",
     "title": "Portfolio UAS — KIPP Triune Academic Commons",
-    "section": "Pemeriksaan submisi",
-    "text": "Pemeriksaan submisi\n\nID penugasan, Issue, PR dan kontribusi setiap anggota dapat ditelusuri.\nReview tim lain, uji pengguna, perubahan dan validasi tercatat; status PR akurat.\nBukti showcase dan refleksi seluruh anggota tersedia.\nAssessor dapat membuka tautan; data sensitif tidak dipublikasikan.\nUbah metadata status menjadi Siap dinilai dan kirim indeks melalui kanal kelas.\n\nPanduan UAS · Penilaian",
+    "section": "Artefak UAS",
+    "text": "Artefak UAS\n\nPaper Akademik\nSlide Presentasi",
     "crumbs": [
       "Beranda",
       "Portfolio UAS — KIPP Triune Academic Commons"
     ]
+  },
+  {
+    "objectID": "portfolio/UAS/index.html#bukti-portfolio",
+    "href": "portfolio/UAS/index.html#bukti-portfolio",
+    "title": "Portfolio UAS — KIPP Triune Academic Commons",
+    "section": "Bukti Portfolio",
+    "text": "Bukti Portfolio\n\nPenugasan dan Kontribusi\nReview, Uji Pengguna, dan Revisi\nShowcase dan Hasil\nRefleksi Individual",
+    "crumbs": [
+      "Beranda",
+      "Portfolio UAS — KIPP Triune Academic Commons"
+    ]
+  },
+  {
+    "objectID": "portfolio/UAS/index.html#pemeriksaan-submisi",
+    "href": "portfolio/UAS/index.html#pemeriksaan-submisi",
+    "title": "Portfolio UAS — KIPP Triune Academic Commons",
+    "section": "Pemeriksaan Submisi",
+    "text": "Pemeriksaan Submisi\n\nID penugasan, Issue, PR, dan kontribusi setiap anggota dapat ditelusuri.\nReview tim lain, uji pengguna, perubahan, dan validasi tercatat; status PR akurat.\nBukti showcase dan refleksi seluruh anggota tersedia.\nPaper akademik dan slide presentasi tersedia serta dapat dibuka.\nAssessor dapat membuka tautan; data sensitif tidak dipublikasikan.\nMetadata status telah diubah menjadi Siap Dinilai dan indeks telah dikirim melalui kanal kelas.\n\nPanduan UAS · Penilaian",
+    "crumbs": [
+      "Beranda",
+      "Portfolio UAS — KIPP Triune Academic Commons"
+    ]
+  },
+  {
+    "objectID": "portfolio/UAS/05-paper.html",
+    "href": "portfolio/UAS/05-paper.html",
+    "title": "Pengolahan Limbah Makanan Berbasis Maggot",
+    "section": "",
+    "text": "Limbah makanan merupakan persoalan lingkungan yang membutuhkan pengelolaan terpadu, mulai dari pemilahan hingga pengolahan. Makalah ini mempromosikan rancangan artefak pengelolaan limbah organik berbasis maggot sebagai alternatif pemanfaatan sisa makanan di lingkungan kampus. Perancangan didasarkan pada studi literatur, survei terhadap 23 responden, dan wawancara terhadap 10 responden di sekitar ITB Jatinangor. Temuan proyek menunjukkan perlunya peningkatan fasilitas pemilahan, kejelasan label, dan pemahaman mengenai pengolahan sampah. Kerangka TAIDA (Target, Audience, Intent, Design, Action) digunakan untuk menjelaskan sasaran, penerima manfaat, tujuan, bentuk artefak, serta strategi penerapannya. Rancangan menghubungkan edukasi pemilahan, pengumpulan limbah organik, pengolahan menggunakan maggot, dan evaluasi hasil. Dengan pendekatan tersebut, sisa makanan berpotensi dikelola sebagai sumber daya, bukan sekadar dibuang. Penerapan lebih lanjut tetap memerlukan uji coba dan evaluasi teknis.\nKata kunci: limbah makanan, maggot, sampah organik, keberlanjutan, TAIDA."
+  },
+  {
+    "objectID": "portfolio/UAS/05-paper.html#abstrak",
+    "href": "portfolio/UAS/05-paper.html#abstrak",
+    "title": "Pengolahan Limbah Makanan Berbasis Maggot",
+    "section": "",
+    "text": "Limbah makanan merupakan persoalan lingkungan yang membutuhkan pengelolaan terpadu, mulai dari pemilahan hingga pengolahan. Makalah ini mempromosikan rancangan artefak pengelolaan limbah organik berbasis maggot sebagai alternatif pemanfaatan sisa makanan di lingkungan kampus. Perancangan didasarkan pada studi literatur, survei terhadap 23 responden, dan wawancara terhadap 10 responden di sekitar ITB Jatinangor. Temuan proyek menunjukkan perlunya peningkatan fasilitas pemilahan, kejelasan label, dan pemahaman mengenai pengolahan sampah. Kerangka TAIDA (Target, Audience, Intent, Design, Action) digunakan untuk menjelaskan sasaran, penerima manfaat, tujuan, bentuk artefak, serta strategi penerapannya. Rancangan menghubungkan edukasi pemilahan, pengumpulan limbah organik, pengolahan menggunakan maggot, dan evaluasi hasil. Dengan pendekatan tersebut, sisa makanan berpotensi dikelola sebagai sumber daya, bukan sekadar dibuang. Penerapan lebih lanjut tetap memerlukan uji coba dan evaluasi teknis.\nKata kunci: limbah makanan, maggot, sampah organik, keberlanjutan, TAIDA."
+  },
+  {
+    "objectID": "portfolio/UAS/05-paper.html#pendahuluan",
+    "href": "portfolio/UAS/05-paper.html#pendahuluan",
+    "title": "Pengolahan Limbah Makanan Berbasis Maggot",
+    "section": "Pendahuluan",
+    "text": "Pendahuluan\nLimbah makanan yang tidak dikelola dengan baik dapat menimbulkan bau, mengundang vektor penyakit, dan berkontribusi terhadap dampak lingkungan. Salah satu alternatif pengolahannya adalah menggunakan larva Black Soldier Fly (BSF) atau maggot. Penelitian terdahulu menunjukkan potensi maggot dalam membantu pengolahan sampah organik (Kusumaningsih, 2024; Siswanto et al., 2022).\nProyek ini mengangkat persoalan pengelolaan limbah makanan di lingkungan ITB Jatinangor. Pengumpulan data dilakukan melalui survei terhadap 23 responden dan wawancara terhadap 10 responden yang terdiri atas konsumen, pedagang makanan, dan petugas kebersihan. Hasil survei menunjukkan bahwa keyakinan responden terhadap kemungkinan pengolahan sampah memperoleh rata-rata 5,48 dari skala 7. Sementara itu, penilaian terhadap kecukupan tempat sampah, kejelasan label, dan kepuasan pengelolaan masing-masing memperoleh rata-rata 4,83; 4,61; dan 4,57. Temuan tersebut memperlihatkan adanya peluang untuk memperbaiki fasilitas dan edukasi pemilahan.\nBerdasarkan permasalahan tersebut, dikembangkan rancangan artefak berupa sistem pengelolaan limbah makanan berbasis maggot. Makalah ini menggunakan kerangka TAIDA untuk menjelaskan bagaimana artefak tersebut ditujukan kepada komunitas kampus dan bagaimana penerapannya dapat mendukung pengelolaan sampah yang lebih berkelanjutan."
+  },
+  {
+    "objectID": "portfolio/UAS/05-paper.html#perancangan-artefak-dengan-kerangka-taida",
+    "href": "portfolio/UAS/05-paper.html#perancangan-artefak-dengan-kerangka-taida",
+    "title": "Pengolahan Limbah Makanan Berbasis Maggot",
+    "section": "Perancangan Artefak dengan Kerangka TAIDA",
+    "text": "Perancangan Artefak dengan Kerangka TAIDA\n\nTarget\nTarget artefak adalah mendorong pengelolaan limbah makanan yang lebih terpilah dan bermanfaat di lingkungan kampus. Perubahan yang diharapkan bukan hanya meningkatnya pengetahuan tentang maggot, tetapi juga terbentuknya kebiasaan memilah sampah dan pemahaman mengenai alur pengolahan limbah organik. Dengan demikian, artefak berupaya menghubungkan tindakan sederhana pengguna dengan proses pengelolaan sampah yang lebih luas.\n\n\nAudience\nArtefak ditujukan kepada empat kelompok utama. Mahasiswa dan konsumen makanan berperan memilah sisa makanan. Pedagang dan pengelola kantin berperan mengelola limbah dari aktivitas penjualan. Petugas kebersihan berperan dalam pengumpulan dan penanganan sampah, sedangkan pengelola kampus berperan menyediakan fasilitas serta menentukan kelayakan penerapan sistem. Setiap kelompok membutuhkan informasi berbeda, mulai dari petunjuk pemilahan sederhana hingga prosedur operasional dan evaluasi sistem.\n\n\nIntent\nTujuan artefak adalah mengubah pandangan bahwa sisa makanan hanya merupakan sampah menjadi pemahaman bahwa limbah organik memiliki potensi untuk dimanfaatkan kembali melalui pengolahan yang tepat. Pesan utama yang ingin disampaikan adalah: “Pisahkan sisa makanan, olah menjadi sumber daya, dan kurangi limbah yang terbuang.” Pesan ini menekankan bahwa keberhasilan pengolahan berbasis maggot dimulai dari pemilahan yang benar dan keterlibatan seluruh pengguna.\n\n\nDesign\nArtefak dirancang sebagai sistem yang mengintegrasikan edukasi, fasilitas pemilahan, pengumpulan, dan pengolahan limbah organik menggunakan maggot. Pengguna memisahkan sisa makanan melalui tempat sampah dengan label yang jelas. Limbah yang terkumpul kemudian diperiksa untuk memastikan kesesuaiannya sebelum diproses menggunakan maggot dalam kondisi terkendali. Hasil pengolahan, termasuk biomassa maggot dan residunya, dapat dipertimbangkan untuk dimanfaatkan sesuai kualitas dan keamanan.\nRancangan ini tidak hanya mengandalkan proses biologis, tetapi juga menyediakan alur yang mudah dipahami pengguna. Pemilahan yang tepat membantu mengurangi kontaminasi bahan, sedangkan pencatatan proses memungkinkan pengelola mengevaluasi jumlah limbah yang diproses dan kendala yang muncul. Pengolahan maggot tetap membutuhkan pengendalian kondisi serta pemeriksaan keamanan; tidak semua jenis sisa makanan dapat langsung digunakan.\n\n\nAction\nPenerapan artefak diusulkan melalui tiga langkah. Pertama, menyediakan edukasi dan fasilitas pemilahan di area konsumsi makanan. Kedua, melakukan uji coba terbatas dengan mengumpulkan dan memeriksa limbah organik sebelum diproses menggunakan maggot. Ketiga, mengevaluasi hasil berdasarkan volume limbah yang terkumpul, tingkat kontaminasi, kondisi pengolahan, serta tanggapan pengguna. Jika uji coba menunjukkan hasil yang layak dan aman, sistem dapat diperbaiki dan dipertimbangkan untuk diterapkan pada area yang lebih luas."
+  },
+  {
+    "objectID": "portfolio/UAS/05-paper.html#promosi-artefak",
+    "href": "portfolio/UAS/05-paper.html#promosi-artefak",
+    "title": "Pengolahan Limbah Makanan Berbasis Maggot",
+    "section": "Promosi Artefak",
+    "text": "Promosi Artefak\nArtefak pengelolaan limbah makanan berbasis maggot ditawarkan sebagai alternatif untuk mengurangi sampah organik di lingkungan kampus melalui pendekatan yang praktis dan berkelanjutan. Berbeda dari pengelolaan yang hanya berfokus pada pembuangan, rancangan ini mendorong pemilahan sejak sumber dan pemanfaatan limbah makanan sebagai sumber daya. Maggot Black Soldier Fly (BSF) berpotensi membantu menguraikan limbah organik, sehingga sampah makanan tidak sekadar dibuang, tetapi dapat diolah menjadi produk yang bernilai guna.\nKeunggulan artefak ini terletak pada penggabungan edukasi, fasilitas pemilahan, dan pengolahan biologis dalam satu alur pengelolaan. Mahasiswa, pedagang, dan petugas kebersihan dapat berpartisipasi sesuai perannya, mulai dari memilah sampah hingga memastikan limbah organik masuk ke proses pengolahan yang tepat. Dengan demikian, artefak ini tidak hanya menawarkan alternatif teknis, tetapi juga mendorong kebiasaan bertanggung jawab terhadap lingkungan.\nMelalui penerapan rancangan ini, lingkungan kampus berpeluang membangun sistem pengelolaan sampah yang lebih terarah sekaligus meningkatkan kesadaran warga kampus mengenai ekonomi sirkular. Artefak ini diharapkan dapat menjadi langkah awal menuju pengelolaan limbah makanan yang lebih berkelanjutan dan dapat dikembangkan sesuai kebutuhan serta kapasitas kampus."
+  },
+  {
+    "objectID": "portfolio/UAS/05-paper.html#pembahasan-dan-kesimpulan",
+    "href": "portfolio/UAS/05-paper.html#pembahasan-dan-kesimpulan",
+    "title": "Pengolahan Limbah Makanan Berbasis Maggot",
+    "section": "Pembahasan dan Kesimpulan",
+    "text": "Pembahasan dan Kesimpulan\nRancangan artefak berbasis maggot menawarkan pendekatan yang menghubungkan perubahan perilaku dengan pemanfaatan teknologi pengolahan sampah. Temuan survei proyek menunjukkan bahwa keyakinan terhadap potensi pengolahan sampah sudah cukup positif, tetapi fasilitas dan kejelasan informasi masih perlu diperhatikan. Karena itu, promosi artefak perlu menekankan bahwa pengolahan limbah bukan hanya tanggung jawab petugas kebersihan, melainkan melibatkan konsumen, pedagang, dan pengelola kampus.\nKerangka TAIDA membantu memastikan bahwa rancangan memiliki sasaran dan strategi penerapan yang jelas. Target menentukan perubahan yang ingin dicapai; Audience menjelaskan pihak yang terlibat; Intent merumuskan pesan utama; Design menerjemahkannya menjadi sistem pengelolaan; dan Action menjabarkan tahapan penerapan serta evaluasi.\nDengan demikian, artefak pengelolaan limbah makanan berbasis maggot berpotensi menjadi alternatif pendukung pengelolaan sampah organik di lingkungan kampus. Namun, keberhasilannya belum dapat disimpulkan sebelum dilakukan uji coba. Evaluasi terhadap keamanan, kelayakan operasional, konsistensi pemilahan, dan penerimaan pengguna tetap diperlukan. Melalui pemilahan dan pengolahan yang terencana, sisa makanan berpeluang diubah dari beban lingkungan menjadi sumber daya yang lebih bermanfaat."
+  },
+  {
+    "objectID": "portfolio/UAS/05-paper.html#daftar-pustaka",
+    "href": "portfolio/UAS/05-paper.html#daftar-pustaka",
+    "title": "Pengolahan Limbah Makanan Berbasis Maggot",
+    "section": "Daftar Pustaka",
+    "text": "Daftar Pustaka\nKusumaningsih, R. (2024). Pemanfaatan maggot sebagai organisme kecil pengolah sampah organik. Jurnal Pengabdian dan Pemberdayaan Masyarakat, 4(2), 533–544.\nSiswanto, A. P., et al. (2022). Pengolahan sampah organik menggunakan media maggot di Komunitas Bank Sampah Polaman Resik Sejahtera Kelurahan Polaman, Kecamatan Mijen, Kota Semarang. Jurnal Pengabdian Vokasi, 2(3), 193–199.\nDewilda, Y., et al. (2019). Kajian potensi daur ulang sampah makanan restoran di Kota Padang. Serambi Engineering, 4(2), 482–487. https://doi.org/10.32672/jse.v4i2.1325\nThapa, P., et al. (2022). Food waste treatments and the impact of composting on carbon footprint in Canada. Fermentation, 8(10), 566. https://doi.org/10.3390/fermentation8100566"
   },
   {
     "objectID": "portfolio/UAS/03-showcase.html",
@@ -6624,6 +6695,62 @@
     "title": "Refleksi Individual",
     "section": "[Nama — NIM]",
     "text": "[Nama — NIM]\n\nKontribusi: [Peran, keputusan dan pekerjaan sendiri; tautkan Issue, PR, komentar atau bukti uji].\nKomunikasi dan kolaborasi: [Satu percakapan, review, atau masukan pengguna yang mengubah keputusan Anda].\nIntegritas AI: [Bantuan yang dipakai atau ditolak, cara memeriksa, keterbatasan; nyatakan bila tidak digunakan].\nPembelajaran: [Apa yang berubah dan satu langkah perbaikan yang dapat diperiksa]."
+  },
+  {
+    "objectID": "portfolio/UAS/06-slide.html#pengolahan-limbah-makanan-berbasis-maggot",
+    "href": "portfolio/UAS/06-slide.html#pengolahan-limbah-makanan-berbasis-maggot",
+    "title": "Pengolahan Limbah Makanan Berbasis Maggot",
+    "section": "Pengolahan Limbah Makanan Berbasis Maggot",
+    "text": "Pengolahan Limbah Makanan Berbasis Maggot\nRancangan Artefak Pengelolaan Sampah Organik di Lingkungan Kampus dengan Kerangka TAIDA\n\nErin Cherryl Angela\n18225003\n\nPresentasi Proyek UAS"
+  },
+  {
+    "objectID": "portfolio/UAS/06-slide.html#abstrak",
+    "href": "portfolio/UAS/06-slide.html#abstrak",
+    "title": "Pengolahan Limbah Makanan Berbasis Maggot",
+    "section": "Abstrak",
+    "text": "Abstrak\nLimbah makanan merupakan salah satu jenis sampah organik yang berpotensi menimbulkan permasalahan lingkungan apabila tidak dikelola dengan baik.\nProyek ini mengusulkan rancangan artefak pengelolaan limbah makanan berbasis maggot Black Soldier Fly (BSF) di lingkungan kampus.\nPerancangan dilakukan melalui studi literatur, survei terhadap 23 responden, dan wawancara terhadap 10 responden di sekitar ITB Jatinangor.\nArtefak mengintegrasikan edukasi, pemilahan sampah, pengumpulan limbah organik, dan pengolahan menggunakan maggot BSF.\nHasil yang diharapkan: terbentuknya alternatif sistem pengelolaan limbah makanan yang lebih terstruktur, edukatif, dan mendukung prinsip ekonomi sirkular."
+  },
+  {
+    "objectID": "portfolio/UAS/06-slide.html#target",
+    "href": "portfolio/UAS/06-slide.html#target",
+    "title": "Pengolahan Limbah Makanan Berbasis Maggot",
+    "section": "Target",
+    "text": "Target\nPermasalahan yang ingin diselesaikan\n\nLimbah makanan masih berpotensi tercampur dengan jenis sampah lainnya.\nKetersediaan tempat sampah dan kejelasan label pemilahan belum sepenuhnya memenuhi kebutuhan.\nPengelolaan sampah organik membutuhkan keterlibatan berbagai pihak.\n\nTemuan awal\n\n\n\nIndikator survei\nRata-rata\n\n\n\n\nKeyakinan bahwa sampah dapat diolah\n5,48/7\n\n\nKecukupan tempat sampah\n4,83/7\n\n\nKejelasan label tempat sampah\n4,61/7\n\n\nKepuasan terhadap pengelolaan sampah\n4,57/7\n\n\n\nTarget utama: mengembangkan rancangan sistem yang membantu mengurangi limbah makanan melalui pemilahan dan pengolahan sampah organik."
+  },
+  {
+    "objectID": "portfolio/UAS/06-slide.html#audience",
+    "href": "portfolio/UAS/06-slide.html#audience",
+    "title": "Pengolahan Limbah Makanan Berbasis Maggot",
+    "section": "Audience",
+    "text": "Audience\nKelompok pengguna dan pemangku kepentingan\n\n\n1. Mahasiswa dan konsumen\n\nMemilah sisa makanan.\nMengikuti petunjuk pembuangan.\nMembentuk kebiasaan pengelolaan sampah.\n\n2. Pedagang dan pengelola kantin\n\nMemisahkan sisa makanan.\nMenjaga kualitas limbah organik.\nMendukung proses pengumpulan.\n\n\n3. Petugas kebersihan\n\nMengumpulkan sampah terpilah.\nMemastikan sampah tidak tercampur kembali.\nMendukung pengangkutan limbah organik.\n\n4. Pengelola kampus\n\nMenyediakan fasilitas.\nMengatur sistem pengumpulan.\nMelakukan pemantauan dan evaluasi.\n\n\nPrinsip utama: sistem hanya dapat berjalan apabila setiap kelompok memahami peran dan tanggung jawabnya."
+  },
+  {
+    "objectID": "portfolio/UAS/06-slide.html#intent",
+    "href": "portfolio/UAS/06-slide.html#intent",
+    "title": "Pengolahan Limbah Makanan Berbasis Maggot",
+    "section": "Intent",
+    "text": "Intent\nTujuan dan pesan utama\nArtefak dirancang untuk mendorong perubahan perilaku sekaligus menyediakan alternatif pengolahan limbah makanan.\nPesan utama:\n\nPisahkan sisa makanan, olah menjadi sumber daya, dan kurangi limbah yang terbuang.\n\nTujuan yang ingin dicapai\n\nMeningkatkan kesadaran mengenai pemilahan sampah organik.\nMempermudah pemisahan limbah makanan dari sampah lainnya.\nMengarahkan limbah organik yang sesuai ke proses pengolahan maggot BSF.\nMendorong kolaborasi antara mahasiswa, pedagang, petugas kebersihan, dan pengelola kampus.\n\nFokus: bukan sekadar menyediakan tempat sampah, tetapi membangun alur pengelolaan yang saling terhubung."
+  },
+  {
+    "objectID": "portfolio/UAS/06-slide.html#design",
+    "href": "portfolio/UAS/06-slide.html#design",
+    "title": "Pengolahan Limbah Makanan Berbasis Maggot",
+    "section": "Design",
+    "text": "Design\nRancangan sistem pengelolaan\nSistem mengintegrasikan edukasi, fasilitas pemilahan, pengumpulan, dan pengolahan limbah organik.\n\nAlur pengelolaan yang diusulkan\n\n\n\n1. Edukasi\nPenyampaian informasi tentang jenis sampah dan cara pemilahan.\n\n2. Pemilahan\nPenyediaan tempat sampah dengan label yang jelas.\n\n3. Pengumpulan\nPemeriksaan dan pengumpulan limbah organik yang sesuai.\n\n4. Pengolahan\nPengolahan menggunakan maggot BSF dalam kondisi terkendali.\n\nHasil yang perlu dievaluasi\n\nKesesuaian limbah makanan sebagai bahan pakan maggot.\nKondisi dan keamanan proses pengolahan.\nKualitas biomassa maggot dan residu hasil pengolahan.\nKonsistensi pemilahan dan pengumpulan sampah."
+  },
+  {
+    "objectID": "portfolio/UAS/06-slide.html#action",
+    "href": "portfolio/UAS/06-slide.html#action",
+    "title": "Pengolahan Limbah Makanan Berbasis Maggot",
+    "section": "Action",
+    "text": "Action\nTahapan penerapan dan evaluasi\nRancangan artefak perlu diuji secara bertahap sebelum diterapkan secara lebih luas.\n\nPersiapan\n\nMenentukan lokasi dan kebutuhan fasilitas.\nMenyusun panduan pemilahan.\nMenentukan pihak yang bertanggung jawab.\n\nUji coba terbatas\n\nMenerapkan pemilahan pada area yang ditentukan.\nMengumpulkan limbah organik yang sesuai.\nMenguji proses pengolahan menggunakan maggot BSF.\n\nEvaluasi\n\nMengukur konsistensi pemilahan.\nMemeriksa kelayakan bahan dan proses.\nMengevaluasi hasil pengolahan dan kendala operasional.\n\nPengembangan\n\nMemperbaiki sistem berdasarkan hasil evaluasi.\nMempertimbangkan perluasan penerapan apabila hasilnya memenuhi kriteria.\n\n\nIndikator keberhasilan: pemilahan berjalan konsisten, alur pengumpulan berfungsi, dan proses pengolahan memenuhi persyaratan teknis serta keamanan."
+  },
+  {
+    "objectID": "portfolio/UAS/06-slide.html#daftar-pustaka",
+    "href": "portfolio/UAS/06-slide.html#daftar-pustaka",
+    "title": "Pengolahan Limbah Makanan Berbasis Maggot",
+    "section": "Daftar Pustaka",
+    "text": "Daftar Pustaka\n\nKusumaningsih, R. (2024). Pemanfaatan maggot sebagai organisme kecil pengolah sampah organik. Jurnal Pengabdian dan Pemberdayaan Masyarakat, 4(2), 533–544.\nSiswanto, A. P., et al. (2022). Pengolahan sampah organik menggunakan media maggot di Komunitas Bank Sampah Polaman Resik Sejahtera Kelurahan Polaman, Kecamatan Mijen, Kota Semarang. Jurnal Pengabdian Vokasi, 2(3), 193–199.\nDewilda, Y., et al. (2019). Kajian potensi daur ulang sampah makanan restoran di Kota Padang. Serambi Engineering, 4(2), 482–487. https://doi.org/10.32672/jse.v4i2.1325\nThapa, P., et al. (2022). Food waste treatments and the impact of composting on carbon footprint in Canada. Fermentation, 8(10), 566. https://doi.org/10.3390/fermentation8100566"
   },
   {
     "objectID": "portfolio/UTS/hasil_1.html",

@@ -1,0 +1,289 @@
+---
+title: "Pengolahan Limbah Makanan Berbasis Maggot"
+subtitle: "Rancangan Artefak Pengelolaan Sampah Organik di Lingkungan Kampus dengan Kerangka TAIDA"
+author: "Erin Cherryl Angela — 18225003"
+format:
+  revealjs:
+    theme: white
+    slide-number: true
+    center: false
+    transition: none
+    width: 1280
+    height: 720
+    margin: 0.08
+    css: |
+      .reveal {
+        font-family: "Times New Roman", Times, serif;
+        color: #000;
+        background: #fff;
+      }
+
+      .reveal .slides {
+        text-align: left;
+      }
+
+      .reveal h1,
+      .reveal h2,
+      .reveal h3 {
+        font-family: "Times New Roman", Times, serif;
+        color: #000;
+        font-weight: bold;
+        text-transform: none;
+      }
+
+      .reveal h1 {
+        font-size: 1.8em;
+      }
+
+      .reveal h2 {
+        font-size: 1.35em;
+        border-bottom: 2px solid #000;
+        padding-bottom: 0.15em;
+      }
+
+      .reveal h3 {
+        font-size: 1.05em;
+      }
+
+      .reveal p,
+      .reveal li {
+        font-size: 0.78em;
+        line-height: 1.35;
+      }
+
+      .reveal ul,
+      .reveal ol {
+        margin-top: 0.3em;
+      }
+
+      .reveal .subtitle {
+        font-size: 0.8em;
+      }
+
+      .reveal .small {
+        font-size: 0.58em;
+      }
+
+      .reveal .center-content {
+        text-align: center;
+      }
+
+      .reveal .columns {
+        align-items: start;
+      }
+
+      .reveal .slide-number {
+        color: #000;
+      }
+---
+
+## Pengolahan Limbah Makanan Berbasis Maggot
+
+### Rancangan Artefak Pengelolaan Sampah Organik di Lingkungan Kampus dengan Kerangka TAIDA
+
+<br>
+
+**Erin Cherryl Angela**  
+18225003
+
+<br><br>
+
+*Presentasi Proyek UAS*
+
+---
+
+## Abstrak
+
+Limbah makanan merupakan salah satu jenis sampah organik yang berpotensi menimbulkan permasalahan lingkungan apabila tidak dikelola dengan baik.
+
+Proyek ini mengusulkan rancangan artefak pengelolaan limbah makanan berbasis maggot *Black Soldier Fly* (BSF) di lingkungan kampus.
+
+Perancangan dilakukan melalui studi literatur, survei terhadap 23 responden, dan wawancara terhadap 10 responden di sekitar ITB Jatinangor.
+
+Artefak mengintegrasikan edukasi, pemilahan sampah, pengumpulan limbah organik, dan pengolahan menggunakan maggot BSF.
+
+**Hasil yang diharapkan:** terbentuknya alternatif sistem pengelolaan limbah makanan yang lebih terstruktur, edukatif, dan mendukung prinsip ekonomi sirkular.
+
+---
+
+## Target
+
+### Permasalahan yang ingin diselesaikan
+
+- Limbah makanan masih berpotensi tercampur dengan jenis sampah lainnya.
+- Ketersediaan tempat sampah dan kejelasan label pemilahan belum sepenuhnya memenuhi kebutuhan.
+- Pengelolaan sampah organik membutuhkan keterlibatan berbagai pihak.
+
+### Temuan awal
+
+| Indikator survei | Rata-rata |
+|---|---:|
+| Keyakinan bahwa sampah dapat diolah | 5,48/7 |
+| Kecukupan tempat sampah | 4,83/7 |
+| Kejelasan label tempat sampah | 4,61/7 |
+| Kepuasan terhadap pengelolaan sampah | 4,57/7 |
+
+**Target utama:** mengembangkan rancangan sistem yang membantu mengurangi limbah makanan melalui pemilahan dan pengolahan sampah organik.
+
+---
+
+## Audience
+
+### Kelompok pengguna dan pemangku kepentingan
+
+::: {.columns}
+
+::: {.column width="50%"}
+
+**1. Mahasiswa dan konsumen**
+
+- Memilah sisa makanan.
+- Mengikuti petunjuk pembuangan.
+- Membentuk kebiasaan pengelolaan sampah.
+
+**2. Pedagang dan pengelola kantin**
+
+- Memisahkan sisa makanan.
+- Menjaga kualitas limbah organik.
+- Mendukung proses pengumpulan.
+
+:::
+
+::: {.column width="50%"}
+
+**3. Petugas kebersihan**
+
+- Mengumpulkan sampah terpilah.
+- Memastikan sampah tidak tercampur kembali.
+- Mendukung pengangkutan limbah organik.
+
+**4. Pengelola kampus**
+
+- Menyediakan fasilitas.
+- Mengatur sistem pengumpulan.
+- Melakukan pemantauan dan evaluasi.
+
+:::
+
+:::
+
+**Prinsip utama:** sistem hanya dapat berjalan apabila setiap kelompok memahami peran dan tanggung jawabnya.
+
+---
+
+## Intent
+
+### Tujuan dan pesan utama
+
+Artefak dirancang untuk mendorong perubahan perilaku sekaligus menyediakan alternatif pengolahan limbah makanan.
+
+**Pesan utama:**
+
+> Pisahkan sisa makanan, olah menjadi sumber daya, dan kurangi limbah yang terbuang.
+
+### Tujuan yang ingin dicapai
+
+1. Meningkatkan kesadaran mengenai pemilahan sampah organik.
+2. Mempermudah pemisahan limbah makanan dari sampah lainnya.
+3. Mengarahkan limbah organik yang sesuai ke proses pengolahan maggot BSF.
+4. Mendorong kolaborasi antara mahasiswa, pedagang, petugas kebersihan, dan pengelola kampus.
+
+**Fokus:** bukan sekadar menyediakan tempat sampah, tetapi membangun alur pengelolaan yang saling terhubung.
+
+---
+
+## Design
+
+### Rancangan sistem pengelolaan
+
+Sistem mengintegrasikan edukasi, fasilitas pemilahan, pengumpulan, dan pengolahan limbah organik.
+
+::: {.center-content}
+
+**Alur pengelolaan yang diusulkan**
+
+:::
+
+::: {.columns}
+
+::: {.column width="25%"}
+
+### 1. Edukasi
+
+Penyampaian informasi tentang jenis sampah dan cara pemilahan.
+
+:::
+
+::: {.column width="25%"}
+
+### 2. Pemilahan
+
+Penyediaan tempat sampah dengan label yang jelas.
+
+:::
+
+::: {.column width="25%"}
+
+### 3. Pengumpulan
+
+Pemeriksaan dan pengumpulan limbah organik yang sesuai.
+
+:::
+
+::: {.column width="25%"}
+
+### 4. Pengolahan
+
+Pengolahan menggunakan maggot BSF dalam kondisi terkendali.
+
+:::
+
+:::
+
+### Hasil yang perlu dievaluasi
+
+- Kesesuaian limbah makanan sebagai bahan pakan maggot.
+- Kondisi dan keamanan proses pengolahan.
+- Kualitas biomassa maggot dan residu hasil pengolahan.
+- Konsistensi pemilahan dan pengumpulan sampah.
+
+---
+
+## Action
+
+### Tahapan penerapan dan evaluasi
+
+Rancangan artefak perlu diuji secara bertahap sebelum diterapkan secara lebih luas.
+
+1. **Persiapan**
+   - Menentukan lokasi dan kebutuhan fasilitas.
+   - Menyusun panduan pemilahan.
+   - Menentukan pihak yang bertanggung jawab.
+
+2. **Uji coba terbatas**
+   - Menerapkan pemilahan pada area yang ditentukan.
+   - Mengumpulkan limbah organik yang sesuai.
+   - Menguji proses pengolahan menggunakan maggot BSF.
+
+3. **Evaluasi**
+   - Mengukur konsistensi pemilahan.
+   - Memeriksa kelayakan bahan dan proses.
+   - Mengevaluasi hasil pengolahan dan kendala operasional.
+
+4. **Pengembangan**
+   - Memperbaiki sistem berdasarkan hasil evaluasi.
+   - Mempertimbangkan perluasan penerapan apabila hasilnya memenuhi kriteria.
+
+**Indikator keberhasilan:** pemilahan berjalan konsisten, alur pengumpulan berfungsi, dan proses pengolahan memenuhi persyaratan teknis serta keamanan.
+
+---
+
+## Daftar Pustaka
+
+1. Kusumaningsih, R. (2024). Pemanfaatan maggot sebagai organisme kecil pengolah sampah organik. *Jurnal Pengabdian dan Pemberdayaan Masyarakat, 4*(2), 533–544.
+
+2. Siswanto, A. P., et al. (2022). Pengolahan sampah organik menggunakan media maggot di Komunitas Bank Sampah Polaman Resik Sejahtera Kelurahan Polaman, Kecamatan Mijen, Kota Semarang. *Jurnal Pengabdian Vokasi, 2*(3), 193–199.
+
+3. Dewilda, Y., et al. (2019). Kajian potensi daur ulang sampah makanan restoran di Kota Padang. *Serambi Engineering, 4*(2), 482–487. https://doi.org/10.32672/jse.v4i2.1325
+
+4. Thapa, P., et al. (2022). Food waste treatments and the impact of composting on carbon footprint in Canada. *Fermentation, 8*(10), 566. https://doi.org/10.3390/fermentation8100566
