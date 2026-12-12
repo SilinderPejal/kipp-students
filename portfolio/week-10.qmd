@@ -21,6 +21,7 @@ Mampu mengidentifikasi hambatan dalam mencapai tujuan, memahami kewenangan dan p
 - Pertimbangan trade-off dari setiap pilihan.
 - Agreement yang mencakup scope, owner, deadline, evidence, stop rule, dan review.
 - Pelaksanaan tindakan nyata beserta bukti hasilnya.
+- Feedback eksternal terhadap proyek yang dikembangkan.
 - Refleksi dan self-assessment berdasarkan evidence yang tersedia.
 
 ## 1. Desire–Action Gap
@@ -109,74 +110,95 @@ Karena itu, prioritas saat ini bukan langsung mendirikan studio, melainkan mempe
 
 ## 4. Agreement Eksplisit
 
-Agreement ini merupakan komitmen pribadi yang menjadi dasar tindakan, sekaligus menjadi acuan ketika aku melakukan kerja sama dengan teman atau calon kolaborator.
+Agreement dalam kegiatan ini tidak hanya berupa komitmen pribadi, tetapi juga kesepakatan nyata dengan dua teman untuk melakukan review awal terhadap game *Garis Tepi* versi 1.1.
+
+Kesepakatan tersebut dilakukan melalui percakapan yang mencakup tujuan review, scope, pembagian peran, batas waktu, evidence, stop rule, dan review point. Kedua teman memberikan persetujuan eksplisit atas pembagian fokus dan ketentuan review.
 
 ### 4.1 Scope
 
-Aku berkomitmen untuk mengembangkan game development sebagai side job dengan memanfaatkan pengalaman game jam dan GDD yang sudah kumiliki.
+Review awal difokuskan pada:
 
-Fokus tindakan berikutnya adalah mengevaluasi game terdahulu, memilih satu proyek yang paling layak dikembangkan, mengidentifikasi bug, dan membuat rencana perbaikan berdasarkan prioritas.
+- Pengalaman bermain dan kejelasan gameplay.
+- Navigasi dan alur permainan.
+- Bug atau perilaku fitur yang terlihat ketika bermain.
+- Saran perbaikan berdasarkan pengalaman pemain.
 
-Tujuan jangka panjangnya adalah membangun portofolio dan pengalaman yang dapat menjadi dasar untuk mendirikan game studio sendiri.
+Review tidak mencakup perubahan source code, penambahan fitur, analisis penyebab bug secara internal, atau tanggung jawab pengembangan proyek.
 
-### 4.2 Owner
+Aku menjelaskan bahwa teman cukup mencoba game dan memberikan feedback. Mereka tidak diminta mengerjakan game, mengubah source code, atau memeriksa implementasi internal.
 
-Aku bertanggung jawab atas pemilihan proyek, penentuan prioritas, pengaturan waktu, pelaksanaan perbaikan, dan evaluasi hasil.
+### 4.2 Owner dan Pembagian Peran
 
-Teman yang bersedia memberikan masukan bertanggung jawab pada review sesuai scope yang telah disepakati. Tugas implementasi atau kontribusi kode akan dibahas secara terpisah agar tidak ada pihak yang mendapat tanggung jawab tanpa persetujuan.
+| Pihak | Tanggung Jawab |
+|---|---|
+| Erin | Menyiapkan game dan instruksi review, menentukan fokus, mencatat feedback, mengevaluasi masukan, menentukan prioritas perbaikan, serta melakukan implementasi dan pengujian teknis |
+| Teman 1 | Memberikan feedback mengenai gameplay, alur permainan, kemudahan navigasi, dan bagian yang membingungkan |
+| Teman 2 | Mengamati bug, perilaku fitur, serta kemungkinan perbaikan yang terlihat selama bermain |
 
-### 4.3 Deadline
+Teman 1 dan Teman 2 menyetujui pembagian fokus tersebut dalam percakapan. Teman 2 juga menjelaskan batas kemampuannya, yaitu hanya dapat melaporkan perilaku yang terlihat ketika bermain dan tidak dapat memastikan penyebab bug tanpa memeriksa source code.
 
-Dalam tujuh hari sejak rencana ini mulai dijalankan, aku akan:
+Aku menerima batasan tersebut karena review memang ditujukan untuk memperoleh perspektif pemain, bukan menggantikan pengujian teknis.
 
-1. Meninjau kembali game dan GDD yang pernah kubuat.
-2. Memilih satu game yang paling potensial untuk dikembangkan lebih lanjut.
-3. Membuat daftar bug dan masalah gameplay yang ditemukan.
-4. Menentukan prioritas perbaikan berdasarkan dampak bug terhadap pengalaman bermain.
-5. Menyusun rencana pengerjaan bertahap yang sesuai dengan jadwal kuliah.
+### 4.3 Deadline dan Batas Waktu
 
-Deadline tujuh hari tersebut berlaku untuk pemilihan proyek dan penyusunan rencana awal, bukan untuk menyelesaikan seluruh bug atau menghasilkan game final.
+Review direncanakan berlangsung secara singkat dengan waktu bermain sekitar 20–30 menit.
+
+Feedback diberikan paling lambat tujuh hari setelah game dan instruksi review dikirimkan.
+
+Kedua teman menyatakan bahwa waktu tersebut masih memungkinkan, dengan catatan link game dan instruksi review diberikan sejak awal.
+
+Deadline ini merupakan batas pengumpulan feedback, bukan kewajiban untuk menguji seluruh fitur atau menemukan semua kemungkinan bug.
 
 ### 4.4 Evidence
 
-Evidence yang dapat digunakan untuk mengevaluasi tindakan ini meliputi:
+Evidence yang disepakati meliputi:
 
-- Game yang sudah pernah dibuat dan dapat dimainkan.
-- GDD dari proyek-proyek terdahulu.
-- Daftar game jam yang pernah diikuti, jika tersedia.
-- Alasan pemilihan proyek prioritas.
-- Daftar bug beserta tingkat prioritasnya.
-- Catatan tindakan perbaikan dan hasil pengujian.
-- Rencana pengembangan dan jadwal pengerjaan.
-- Catatan evaluasi mengenai perkembangan keterampilan dan kualitas portofolio.
-- Ringkasan percakapan dan kesepakatan review awal dengan dua teman, termasuk scope, owner, deadline, evidence, dan review point.
-- Changelog Garis Tepi versi 1.1 yang mencatat bug fixes, penambahan fitur, dan hasil pengujian.
+- Catatan feedback melalui chat.
+- Ringkasan hasil review.
+- Dokumentasi game yang diuji.
+- Link game dan instruksi review yang dikirimkan.
+- Catatan evaluasi dan tindak lanjut terhadap feedback.
 
-Aku akan membedakan evidence yang sudah tersedia dari hasil yang masih direncanakan. Game yang sudah dapat dimainkan dan tindakan perbaikan pada *Garis Tepi* merupakan pengalaman yang telah dilakukan. Pemilihan proyek prioritas berikutnya dan rencana pengembangannya belum dianggap selesai sebelum benar-benar dikerjakan.
+Aku bertanggung jawab menyimpan feedback dan merangkum hasil review ke dalam portfolio.
 
-Bukti teknis yang bersifat privat tidak akan dibagikan tanpa izin tim. Jika memungkinkan, aku akan menggunakan dokumentasi yang telah disetujui untuk dibagikan, seperti catatan bug atau hasil pengujian yang tidak membuka source code.
+Evidence review ini berbeda dari changelog dan catatan pengujian teknis. Feedback teman merupakan pengamatan eksternal terhadap pengalaman bermain, sedangkan changelog dan pengujian fitur merupakan dokumentasi pekerjaan teknis yang aku lakukan.
 
 ### 4.5 Stop Rule
 
-Game development akan tetap menjadi side job dan tidak boleh mengorbankan kewajiban kuliah, kebutuhan finansial, atau kesehatan.
+Review dapat dihentikan atau dibatasi apabila:
 
-Jika jadwal kuliah sedang padat, aku akan mengurangi target pengerjaan, memperkecil lingkup fitur, atau menunda pekerjaan yang tidak mendesak. Aku tidak harus menyelesaikan seluruh proyek sekaligus untuk tetap bergerak menuju tujuan jangka panjang.
+- Waktu yang tersedia tidak memungkinkan.
+- Game mengalami kendala yang menghalangi proses pengujian.
+- Review berpotensi mengganggu kewajiban kuliah.
+- Scope mulai berkembang menjadi pekerjaan implementasi, perubahan source code, atau penambahan fitur yang tidak disepakati.
 
-Jika proyek yang dipilih ternyata terlalu besar atau tidak lagi realistis, aku akan mengevaluasi ulang lingkupnya sebelum memutuskan untuk melanjutkan, mengubah arah, atau memilih proyek lain.
+Kedua teman tidak diwajibkan mencoba semua fitur atau menemukan seluruh kemungkinan bug. Review ini merupakan evaluasi awal, bukan pengujian menyeluruh.
 
-Jika perbaikan berpotensi merusak fitur lain atau membutuhkan perubahan di luar kewenanganku, aku akan menghentikan sementara perubahan tersebut dan melakukan peninjauan sebelum melanjutkan.
+Aku juga tetap bertanggung jawab melakukan pengujian teknis terhadap fitur yang diperbaiki atau ditambahkan.
 
-### 4.6 Review
+### 4.6 Review Point
 
-Setelah menyelesaikan evaluasi awal dan melakukan perbaikan pada proyek prioritas, aku akan meninjau:
+Setelah feedback terkumpul, aku akan mengevaluasi:
 
-1. Apakah proyek yang dipilih realistis untuk dikembangkan sebagai side job?
-2. Apakah perbaikan yang dilakukan meningkatkan stabilitas atau pengalaman bermain?
-3. Keterampilan teknis apa yang masih perlu dikembangkan?
-4. Apakah proyek tersebut layak dimasukkan ke portofolio?
-5. Apa langkah berikutnya yang paling mendukung tujuan membangun game studio?
+1. Apakah gameplay dan alur permainan dapat dipahami pemain?
+2. Apakah navigasi sudah cukup jelas?
+3. Apakah terdapat perilaku fitur atau bug yang terlihat selama review?
+4. Apakah masukan menunjukkan kebutuhan perbaikan yang layak diprioritaskan?
+5. Apakah perbaikan berikutnya lebih penting daripada menambahkan fitur baru?
 
-Hasil review akan digunakan untuk menyesuaikan prioritas berikutnya, bukan sekadar menentukan apakah aku berhasil atau gagal.
+Hasil review digunakan untuk menentukan prioritas pengembangan. Feedback tidak otomatis menjadi keputusan implementasi karena aku tetap perlu mempertimbangkan dampak, kebutuhan proyek, dan keterbatasan waktu.
+
+### 4.7 Agreement dan Persetujuan Aktual
+
+Persetujuan review diperoleh melalui percakapan dengan kedua teman.
+
+Teman 1 menyatakan bahwa pembagian fokus gameplay dan navigasi sudah sesuai serta bersedia melakukan review. Teman 2 juga menyetujui scope dan menyatakan bersedia mengamati bug yang terlihat ketika bermain.
+
+Keduanya menyetujui deadline tujuh hari dengan syarat link game dan instruksi dikirim sejak awal. Mereka juga menerima bahwa review tidak harus mencakup seluruh fitur secara mendalam.
+
+Setelah materi review dikirimkan, kedua teman mengonfirmasi penerimaan materi dan menyampaikan fokus pengamatan masing-masing. Feedback kemudian benar-benar diberikan, sehingga agreement tidak berhenti pada tahap rencana atau persetujuan awal.
+
+Kesepakatan ini hanya berlaku untuk review awal. Kolaborasi pengembangan, implementasi kode, atau pembagian tanggung jawab pada proyek berikutnya tetap memerlukan negosiasi terpisah.
 
 ## 5. Action Evidence and Adaptation
 
@@ -195,6 +217,8 @@ Salah satu tindakan konkret yang sudah dilakukan adalah mengembangkan dan memper
 Setelah masing-masing perubahan dilakukan, aku menguji fitur terkait untuk memastikan fungsi yang dituju dapat berjalan sebagaimana mestinya.
 
 Proyek: [Garis Tepi di itch.io](https://silinderpejal.itch.io/garis-tepi)
+
+Selain pengujian teknis yang aku lakukan sendiri, aku juga mengadakan review awal dengan dua teman untuk memperoleh feedback dari perspektif pemain.
 
 ### 5.2 Daftar Bug dan Hasil Perbaikan
 
@@ -375,7 +399,7 @@ Bukti ini mendokumentasikan perubahan dan hasil pengujian yang dicatat. Changelo
 
 Jika diperlukan, verifikasi tambahan dapat dilakukan melalui dokumentasi teknis yang telah disanitasi, seperti screenshot pengujian, catatan skenario, atau riwayat perubahan yang tidak membuka informasi privat proyek.
 
-### 5.8 Adaptasi Setelah Tindakan
+### 5.8 Adaptasi Setelah Tindakan Teknis
 
 Kasus neutral ending pada *Garis Tepi* menunjukkan bahwa masalah teknis perlu ditangani melalui urutan yang jelas: mengidentifikasi bug, melakukan perbaikan, lalu menguji fungsi terkait.
 
@@ -399,6 +423,70 @@ Setelah itu, aku ingin mengevaluasi kemungkinan mengembangkan proyek bersama ora
 
 Keputusan untuk mendirikan studio akan mempertimbangkan kesiapan keterampilan, pengalaman, tim, sumber daya, dan kondisi finansial. Dengan demikian, tujuan tersebut tetap menjadi arah jangka panjang tanpa memaksakan waktu pencapaian yang belum realistis.
 
+### 5.10 External Review Evidence
+
+Untuk memperoleh perspektif di luar pengembang, aku mengadakan review awal terhadap *Garis Tepi* versi 1.1 dengan dua teman.
+
+Review ini dilaksanakan berdasarkan kesepakatan yang mencakup scope, pembagian fokus, batas waktu, evidence, stop rule, dan review point.
+
+**Link game yang diberikan kepada reviewer:**
+
+https://silinderpejal.itch.io/garis-tepi
+
+Materi review mencakup alur permainan dan ending, navigasi kembali ke main menu, perilaku ketika memulai permainan baru, serta fitur save and load.
+
+Review tidak meminta teman memeriksa source code atau memastikan seluruh implementasi bebas bug.
+
+#### 5.10.1 Feedback Teman 1
+
+Teman 1 menyampaikan bahwa secara umum gameplay dapat diikuti. Ia juga dapat memahami alur permainan dan navigasi yang tersedia.
+
+Masukan utamanya adalah kejelasan informasi dan pilihan yang diberikan kepada pemain. Informasi tersebut perlu cukup jelas sebelum pemain mengambil keputusan.
+
+Feedback ini menunjukkan bahwa pengalaman bermain secara umum dapat dipahami, tetapi penyampaian informasi kepada pemain masih dapat dievaluasi.
+
+#### 5.10.2 Feedback Teman 2
+
+Teman 2 mencoba beberapa bagian game dan menyampaikan bahwa fitur yang dicobanya dapat dijalankan. Selama sesi review, ia tidak menemukan masalah yang menghalangi proses bermain.
+
+Namun, Teman 2 juga menjelaskan bahwa ia belum mencoba seluruh kemungkinan kondisi. Karena itu, feedback tersebut tidak dapat digunakan untuk menyimpulkan bahwa game bebas bug.
+
+Teman 2 menyarankan pengujian tambahan apabila terdapat perubahan fitur di kemudian hari.
+
+#### 5.10.3 Evaluasi Feedback
+
+| Feedback | Interpretasi | Tindak Lanjut |
+|---|---|---|
+| Gameplay dan alur permainan secara umum dapat diikuti | Struktur permainan cukup dapat dipahami dalam sesi review | Mempertahankan alur yang sudah berjalan dan tetap mengevaluasi kejelasannya |
+| Informasi dan pilihan pemain masih dapat diperjelas | Penyampaian informasi menjadi area pengembangan berikutnya | Mempertimbangkan kejelasan informasi sebagai prioritas evaluasi gameplay |
+| Fitur yang dicoba tidak menghalangi proses bermain | Beberapa fitur berjalan baik dalam lingkup sesi review | Tetap melakukan pengujian teknis dan pengujian tambahan sesuai kebutuhan |
+| Review belum mencakup seluruh kondisi | Feedback eksternal memiliki batas cakupan | Tidak mengklaim game bebas bug dan melanjutkan pengujian ketika fitur berubah |
+
+Feedback digunakan sebagai bahan evaluasi, bukan sebagai bukti bahwa seluruh fitur sudah diuji secara menyeluruh.
+
+### 5.11 Perbedaan External Review dan Pengujian Teknis
+
+| Aspek | External Review | Pengujian Teknis |
+|---|---|---|
+| Pelaksana | Teman 1 dan Teman 2 | Erin |
+| Fokus | Pengalaman bermain, gameplay, navigasi, dan perilaku fitur yang terlihat | Fungsi fitur setelah implementasi atau perbaikan |
+| Metode | Mencoba game dan memberikan feedback | Menjalankan serta mengetes masing-masing fitur |
+| Batasan | Tidak memeriksa source code atau seluruh kemungkinan kondisi | Berfokus pada skenario fitur yang diperbaiki atau ditambahkan |
+| Evidence | Percakapan dan feedback reviewer | Changelog dan catatan hasil pengujian |
+| Kesimpulan | Memberikan perspektif pemain dan masukan pengembangan | Menunjukkan fungsi yang diperbaiki atau ditambahkan telah diuji |
+
+Kedua jenis evidence tersebut saling melengkapi, tetapi tidak dapat saling menggantikan.
+
+### 5.12 Adaptasi Setelah External Review
+
+Setelah feedback terkumpul, aku menyimpulkan bahwa review awal membantu melihat game dari perspektif pemain lain.
+
+Masukan mengenai kejelasan informasi dan pilihan pemain menjadi bahan evaluasi untuk pengembangan berikutnya. Aku tidak langsung menambah banyak fitur baru, melainkan mempertimbangkan apakah fitur dan alur yang sudah ada perlu diperjelas terlebih dahulu.
+
+Aku juga menerima bahwa review singkat tidak dapat menggantikan pengujian teknis secara menyeluruh. Karena itu, setiap perubahan implementasi tetap menjadi tanggung jawabku untuk diuji.
+
+Review ini menunjukkan bahwa pembagian kerja dapat dilakukan secara realistis: teman memberikan pengamatan sesuai kemampuan dan waktu yang tersedia, sementara aku bertanggung jawab atas evaluasi dan implementasi.
+
 ## 6. Refleksi
 
 Dari pengalaman mengikuti game jam dan membuat GDD, aku menyadari bahwa memiliki ide dan menghasilkan game yang dapat dimainkan merupakan langkah penting, tetapi bukan akhir dari proses pengembangan.
@@ -413,11 +501,19 @@ Kekhawatiranku terhadap kondisi industri game tidak harus membuatku berhenti men
 
 Aku juga menyadari bahwa mendirikan studio sendiri membutuhkan lebih dari sekadar kemampuan membuat game. Aku perlu membangun pengalaman, portofolio, jaringan, dan kemampuan mengelola proyek.
 
+Review awal dengan dua teman juga memberikan pembelajaran mengenai pentingnya membuat kesepakatan yang jelas sebelum meminta bantuan orang lain. Scope, pembagian peran, deadline, dan batasan review perlu dijelaskan sejak awal agar tidak ada pihak yang mendapat tanggung jawab di luar persetujuan.
+
+Feedback eksternal membantu melihat game dari perspektif pemain. Namun, aku tetap perlu membedakan masukan pemain dari hasil pengujian teknis. Review singkat dapat menunjukkan pengalaman bermain dan masalah yang terlihat, tetapi tidak dapat memastikan seluruh kemungkinan bug sudah ditemukan.
+
 Langkah paling realistis saat ini adalah menggunakan pengalaman yang sudah kumiliki, memilih satu proyek yang layak dikembangkan, dan memperbaikinya secara bertahap tanpa mengabaikan tanggung jawab utama.
 
 ## 7. Penggunaan AI
 
 AI dapat digunakan untuk membantu menyusun struktur evaluasi proyek, mengelompokkan bug berdasarkan dampak, dan membuat daftar pertanyaan untuk menilai kelayakan proyek sebagai portofolio.
+
+AI juga dapat membantu merapikan dokumentasi agreement, feedback, dan refleksi. Namun, percakapan dengan teman, persetujuan, feedback aktual, tindakan teknis, dan hasil pengujian merupakan pengalaman serta evidence yang berasal dari kegiatan nyata.
+
+AI tidak digunakan untuk mengarang persetujuan reviewer, feedback eksternal, atau hasil pengujian yang tidak dilakukan.
 
 ## 8. Feedback dan Tindak Lanjut
 
@@ -425,7 +521,13 @@ Feedback dari pengalaman pengembangan sebelumnya adalah bahwa aku sudah berhasil
 
 Tindakan konkret pada *Garis Tepi* menunjukkan bahwa aku telah memperbaiki beberapa masalah implementasi dan menambahkan fitur baru. Perubahan tersebut meliputi neutral ending, navigasi main menu, reset game state, save system, dan load system.
 
-Masing-masing fitur diuji setelah implementasi atau perbaikannya dilakukan. Pengalaman ini dapat menjadi dasar untuk menerapkan proses debugging dan evaluasi yang lebih konsisten pada proyek lain.
+Masing-masing fitur diuji setelah implementasi atau perbaikannya dilakukan.
+
+Selain pengujian teknis, aku juga memperoleh feedback eksternal dari dua teman melalui review awal. Teman 1 menyampaikan bahwa gameplay, alur, dan navigasi secara umum dapat dipahami, tetapi informasi dan pilihan yang diberikan kepada pemain masih dapat diperjelas.
+
+Teman 2 menyampaikan bahwa fitur yang dicobanya berjalan dan tidak ditemukan masalah yang menghalangi proses bermain selama sesi review. Namun, ia tidak mencoba seluruh kondisi dan tidak menyimpulkan bahwa game bebas bug.
+
+Feedback tersebut menjadi masukan untuk menentukan prioritas pengembangan berikutnya. Aku akan mengevaluasi kejelasan informasi bagi pemain dan mempertimbangkan kebutuhan pengujian tambahan ketika ada perubahan fitur.
 
 Tindak lanjut berikutnya adalah memilih satu proyek prioritas dari game dan GDD yang sudah ada, menyusun daftar bug, dan menetapkan urutan perbaikan. Aku juga perlu mencari kesempatan untuk memperoleh masukan atau melakukan negosiasi scope dan pembagian kerja dengan calon kolaborator.
 
@@ -438,24 +540,24 @@ Tindak lanjut sudah dilakukan dengan mengembangkan game yang buktinya dapat dili
 | Person & Character | Aku ingin mengejar minat dalam game development tanpa mengabaikan keberlanjutan karier dan kebutuhan finansial. |
 | Objective & State | Kondisi saat ini mencakup pengalaman game jam, GDD, game yang dapat dimainkan, serta perbaikan dan pengembangan fitur pada *Garis Tepi*. Tujuan berikutnya adalah meningkatkan kualitas proyek dan membangun portofolio. |
 | Repertoire, Language & AI | Pilihan dijelaskan melalui beberapa alternatif dan trade-off. AI digunakan secara proporsional untuk membantu evaluasi dan dokumentasi. |
-| Response & Adaptation | Hambatan direspons melalui pemilihan proyek, prioritas bug, pembatasan scope, dan penyesuaian jadwal. |
-| Agreement & Action | Agreement pribadi telah dirumuskan dan tindakan teknis pada *Garis Tepi* sudah dilakukan serta diuji. Negosiasi review awal dengan dua teman telah dicatat melalui scope, owner, deadline, evidence, dan review point. |
-| Relationship Outcome | Teman atau calon kolaborator dapat menjadi sumber masukan. Pembagian kerja disepakati bersama dengan memperhatikan waktu dan kemampuan masing-masing. |
+| Response & Adaptation | Hambatan direspons melalui pemilihan proyek, prioritas bug, pembatasan scope, penyesuaian jadwal, serta evaluasi feedback eksternal. |
+| Agreement & Action | Agreement review dengan dua teman telah disepakati secara eksplisit dan dilaksanakan. Scope, owner, deadline, evidence, stop rule, dan review point telah ditentukan. Tindakan teknis pada *Garis Tepi* juga telah dilakukan dan diuji. |
+| Relationship Outcome | Kedua teman memberikan feedback sesuai scope dan batas waktu yang disepakati. Review menghasilkan masukan mengenai kejelasan informasi pemain dan batas cakupan pengujian. Kerja sama pengembangan berikutnya tetap memerlukan kesepakatan terpisah. |
 
 ## 10. Self-Assessment
 
-Skor berikut merupakan self-assessment pribadi berdasarkan kelengkapan refleksi, perencanaan, dan tindakan yang dijelaskan. Skor ini bukan nilai resmi assessor.
+Skor berikut merupakan self-assessment pribadi berdasarkan kelengkapan refleksi, perencanaan, tindakan, dan evidence yang dijelaskan. Skor ini bukan nilai resmi assessor.
 
 | Kategori | Skor | Alasan |
 |---|---:|---|
 | Person & Character | 4/4 | Tujuan pribadi, kekhawatiran, dan komitmen jangka panjang telah dijelaskan. |
 | Objective & State | 4/4 | Kondisi awal, kesenjangan tindakan, dan tujuan berikutnya telah dibedakan. |
 | Repertoire, Language & AI | 3/4 | Pilihan dan trade-off telah dianalisis, tetapi evidence eksternal mengenai kondisi industri belum menjadi dasar utama keputusan. |
-| Response & Adaptation | 4/4 | Hambatan, alternatif respons, stop rule, dan rencana adaptasi telah dijelaskan. |
-| Agreement, Action & Relationship | 4/4 | Agreement pribadi telah dirumuskan dan tindakan teknis telah dilakukan serta diuji. Kesepakatan review awal dengan dua teman telah dicatat; komitmen implementasi lanjutan tetap membutuhkan negosiasi terpisah. |
+| Response & Adaptation | 4/4 | Hambatan, alternatif respons, stop rule, rencana adaptasi, dan evaluasi feedback eksternal telah dijelaskan. |
+| Agreement, Action & Relationship | 4/4 | Agreement review dengan dua teman telah disetujui dan dilaksanakan. Feedback aktual tersedia, tindakan teknis telah dilakukan dan diuji, serta batasan review dinyatakan secara jelas. |
 | **Total** | **19/20** | **Target self-assessment, bukan nilai resmi assessor.** |
 
-Catatan: skor ini mencerminkan penilaian pribadi terhadap pemahaman, perencanaan, dan tindakan yang sudah dilakukan. Skor akhir tetap bergantung pada rubrik assessor dan kelengkapan evidence.
+Catatan: skor ini mencerminkan penilaian pribadi terhadap pemahaman, perencanaan, tindakan, dan evidence yang tersedia. Skor akhir tetap bergantung pada rubrik assessor dan verifikasi evidence.
 
 ## 11. Ringkasan Action
 
@@ -469,12 +571,17 @@ Catatan: skor ini mencerminkan penilaian pribadi terhadap pemahaman, perencanaan
 | Kontribusi teknis | Neutral ending, navigasi main menu, reset game state, save system, dan load system |
 | Pengujian | Mengetes masing-masing fitur setelah implementasi atau perbaikannya |
 | Hasil tindakan | Seluruh perubahan yang tercantum dalam changelog versi 1.1 berhasil diimplementasikan dan diuji |
+| External review | Review awal dengan dua teman untuk gameplay, navigasi, bug yang terlihat, dan perilaku fitur |
+| Agreement review | Scope, owner, deadline tujuh hari, evidence, stop rule, dan review point telah disepakati |
+| Feedback eksternal | Gameplay dan navigasi secara umum dapat dipahami; kejelasan informasi pemain masih dapat dievaluasi; fitur yang dicoba tidak menghalangi proses bermain |
+| Batasan review | Tidak mencakup pemeriksaan source code atau seluruh kemungkinan bug |
 | Action berikutnya | Mengevaluasi proyek terdahulu dan memilih satu game untuk dikembangkan |
 | Deadline awal | Tujuh hari sejak rencana mulai dijalankan |
 | Evidence berikutnya | Proyek terpilih, daftar bug, prioritas perbaikan, dan rencana pengerjaan |
 | Stop rule | Menjaga keseimbangan dengan kuliah, kebutuhan finansial, dan kesehatan |
 | Review | Mengevaluasi kualitas game, kelayakan portofolio, dan keterampilan yang masih dibutuhkan |
-| Bukti negosiasi | Ringkasan percakapan dan kesepakatan review awal dengan dua teman, berisi scope, owner, deadline, evidence, dan review point |
+| Bukti negosiasi | Percakapan aktual dengan dua teman, termasuk persetujuan scope, pembagian peran, deadline, evidence, stop rule, dan review point |
+| Bukti review | Feedback aktual dari kedua teman dan ringkasan evaluasi |
 | Bukti teknis | Changelog Garis Tepi versi 1.1 dan tautan proyek itch.io |
 | Batasan evidence | Source code dan detail implementasi tidak dilampirkan karena privasi tim pengembangan |
 
@@ -486,11 +593,305 @@ Tindakan pada *Garis Tepi* menunjukkan bahwa aku sudah melakukan lebih dari seka
 
 Setelah masing-masing perubahan dilakukan, aku menguji fitur terkait untuk memastikan fungsi yang dituju dapat berjalan sebagaimana mestinya.
 
-Changelog versi 1.1 menjadi dokumentasi pendukung yang merangkum masalah, tindakan teknis, hasil implementasi, dan pengujian. Tautan proyek itch.io disertakan sebagai referensi eksternal, sedangkan dokumentasi pengujian tambahan dapat digunakan apabila assessor memerlukan verifikasi lebih lanjut.
+Selain tindakan teknis, aku juga melakukan review awal dengan dua teman melalui kesepakatan yang mencakup scope, pembagian tanggung jawab, deadline, evidence, stop rule, dan review point.
+
+Review tersebut menghasilkan feedback aktual. Gameplay dan navigasi secara umum dapat dipahami, tetapi informasi dan pilihan yang diberikan kepada pemain masih dapat dievaluasi. Fitur yang dicoba oleh reviewer berjalan selama sesi review dan tidak ditemukan masalah yang menghalangi proses bermain, tetapi review belum mencakup seluruh kemungkinan kondisi.
+
+Changelog versi 1.1 menjadi dokumentasi pendukung atas perubahan teknis yang aku kerjakan, sedangkan percakapan dan feedback review menjadi evidence eksternal atas proses negosiasi, agreement, dan evaluasi proyek.
 
 Langkah berikutnya adalah mengevaluasi game yang sudah pernah kubuat, memilih satu proyek prioritas, dan menyusun daftar perbaikan berdasarkan dampaknya terhadap gameplay. Keberhasilan langkah tersebut akan dinilai berdasarkan tindakan dan evidence yang benar-benar tersedia, bukan hanya niat atau rencana.
 
 Dengan pendekatan ini, aku dapat mengembangkan kemampuan secara lebih terarah sambil mempertimbangkan tujuan jangka panjang untuk mendirikan game studio sendiri.
+
+## 13. Lampiran Evidence — Percakapan Review Aktual
+
+Lampiran ini memuat transkrip percakapan yang benar-benar terjadi antara Erin dan dua teman dalam proses mengajukan review, bernegosiasi mengenai scope dan pembagian peran, menetapkan agreement, mengirim materi review, menerima feedback, serta mengevaluasi hasil review.
+
+Transkrip digunakan sebagai evidence komunikasi dan agreement. Feedback reviewer merupakan pengamatan berdasarkan pengalaman bermain, bukan pemeriksaan source code atau pengujian menyeluruh.
+
+### Percakapan 1: Mengajukan Review
+
+**Erin | 14.10**
+
+Hai, aku lagi mengevaluasi beberapa proyek game yang pernah kubuat untuk portfolio. Salah satunya Garis Tepi. Aku sudah melakukan beberapa perbaikan di versi 1.1, termasuk neutral ending, navigasi main menu, reset game state, dan fitur save and load.
+
+Aku ingin minta bantuan kalian untuk melakukan review awal terhadap game ini. Tujuannya supaya aku bisa mendapat sudut pandang dari orang lain mengenai kualitas gameplay dan bagian yang masih bisa dikembangkan.
+
+**Teman 1 | 14.14**
+
+Boleh tahu review-nya seperti apa? Apakah kami harus ikut mengerjakan atau cukup mencoba gamenya saja?
+
+**Erin | 14.17**
+
+Cukup mencoba dan memberikan feedback saja. Aku nggak meminta kalian ikut mengerjakan atau mengubah source code.
+
+Aku ingin fokus pada beberapa hal:
+
+1. Apakah gameplay mudah dipahami?
+2. Apakah ada bug atau perilaku yang terasa tidak sesuai?
+3. Apakah alur permainan berjalan dengan baik?
+4. Bagian mana yang menurut kalian masih perlu diperbaiki?
+
+**Teman 2 | 14.21**
+
+Kalau cuma mencoba game dan kasih feedback sepertinya bisa. Tapi apakah harus memeriksa semua fitur?
+
+**Erin | 14.24**
+
+Nggak harus semuanya secara mendalam. Aku ingin membatasi scope supaya review-nya nggak terlalu berat. Kalian bisa fokus pada pengalaman bermain secara umum dan fitur yang memang terlihat saat permainan dijalankan.
+
+Untuk fitur teknis seperti save and load, kalau sempat bisa dicoba juga. Tapi aku nggak mengharuskan kalian memeriksa implementasi internalnya.
+
+### Percakapan 2: Negosiasi Scope dan Pembagian Peran
+
+**Teman 1 | 14.30**
+
+Menurutku lebih baik ada pembagian fokus. Kalau semuanya memeriksa hal yang sama, feedback-nya mungkin akan banyak yang berulang.
+
+**Erin | 14.33**
+
+Setuju. Bagaimana kalau pembagiannya seperti ini?
+
+- Teman 1 fokus pada gameplay, alur permainan, dan kemudahan navigasi.
+- Teman 2 fokus pada pengamatan bug, perilaku fitur, serta kemungkinan perbaikan.
+
+Aku sendiri bertanggung jawab menyiapkan game, menjelaskan bagian yang perlu diperhatikan, mencatat feedback, dan menentukan perbaikan yang akan dilakukan.
+
+**Teman 2 | 14.37**
+
+Bisa. Tapi untuk bug, aku hanya bisa melaporkan apa yang terlihat ketika bermain. Aku nggak bisa memastikan penyebabnya karena nggak memeriksa source code.
+
+**Erin | 14.40**
+
+Nggak masalah. Aku memang hanya membutuhkan pengamatan dari sisi pemain. Analisis penyebab dan implementasi perbaikannya tetap menjadi tanggung jawabku.
+
+**Teman 1 | 14.43**
+
+Kalau begitu, aku juga akan fokus pada pengalaman bermain. Misalnya apakah ada bagian yang membingungkan atau navigasi yang kurang jelas.
+
+**Erin | 14.46**
+
+Oke, berarti scope review kita adalah:
+
+- Pengalaman bermain dan kejelasan gameplay.
+- Navigasi dan alur permainan.
+- Bug atau perilaku fitur yang terlihat.
+- Saran perbaikan berdasarkan pengalaman bermain.
+
+Tidak termasuk perubahan source code, penambahan fitur, atau tanggung jawab pengembangan proyek.
+
+### Percakapan 3: Negosiasi Waktu dan Evidence
+
+**Teman 2 | 15.02**
+
+Untuk waktunya bagaimana? Aku nggak bisa menjanjikan bisa mencoba game dalam waktu lama karena masih ada tugas kuliah.
+
+**Erin | 15.05**
+
+Aku juga sedang membagi waktu dengan kuliah. Jadi kita buat review singkat saja. Bagaimana kalau kalian mencoba game dalam waktu sekitar 20 sampai 30 menit, lalu memberikan feedback setelahnya?
+
+**Teman 1 | 15.08**
+
+Kalau sekitar setengah jam masih memungkinkan. Feedback-nya dikirim lewat chat saja?
+
+**Erin | 15.10**
+
+Iya. Kalian bisa mengirimkan:
+
+1. Bagian yang menurut kalian sudah berjalan baik.
+2. Bagian yang membingungkan atau kurang nyaman.
+3. Bug yang ditemukan, kalau ada.
+4. Saran perbaikan.
+
+Aku akan menyimpan feedback tersebut sebagai catatan review dan menggunakannya untuk menentukan prioritas perbaikan.
+
+**Teman 2 | 15.14**
+
+Kalau ternyata ada bug yang nggak sempat ditemukan karena waktu terbatas bagaimana?
+
+**Erin | 15.16**
+
+Nggak apa-apa. Review ini hanya evaluasi awal, bukan pengujian menyeluruh. Kita nggak perlu memaksakan semua kemungkinan bug ditemukan dalam satu sesi.
+
+Aku juga akan tetap melakukan pengujian sendiri terhadap fitur yang sudah diperbaiki. Feedback kalian menjadi masukan tambahan, bukan pengganti pengujian teknis.
+
+**Teman 1 | 15.19**
+
+Oke, berarti hasil review-nya berupa catatan feedback, bukan harus ada laporan formal?
+
+**Erin | 15.21**
+
+Betul. Aku yang akan merangkum hasilnya ke dalam portfolio.
+
+### Percakapan 4: Menetapkan Agreement
+
+**Erin | 15.30**
+
+Aku coba rangkum kesepakatan kita supaya jelas.
+
+**Scope:**
+
+Review awal terhadap gameplay, navigasi, dan bug yang terlihat ketika bermain Garis Tepi.
+
+**Pembagian tanggung jawab:**
+
+- Aku menyiapkan game, menentukan fokus review, mencatat feedback, dan melakukan evaluasi serta perbaikan.
+- Teman 1 memberikan feedback mengenai gameplay, alur permainan, dan navigasi.
+- Teman 2 memberikan pengamatan mengenai bug dan perilaku fitur yang terlihat.
+
+**Deadline:**
+
+Feedback diberikan paling lambat tujuh hari setelah game dan instruksi review dikirimkan.
+
+**Evidence:**
+
+Catatan feedback melalui chat, ringkasan hasil review, dan dokumentasi game yang diuji.
+
+**Stop rule:**
+
+Review dapat dihentikan jika waktu tidak memungkinkan atau game mengalami kendala yang menghalangi proses pengujian. Kita tidak perlu memaksakan review sampai mengganggu kewajiban kuliah.
+
+**Review point:**
+
+Setelah feedback terkumpul, aku akan mengevaluasi masukan dan menentukan apakah ada perbaikan yang perlu diprioritaskan.
+
+Apakah pembagian dan ketentuan ini sudah sesuai?
+
+**Teman 1 | 15.34**
+
+Menurutku sudah sesuai. Aku bersedia melakukan review dengan fokus pada gameplay dan navigasi.
+
+**Teman 2 | 15.37**
+
+Aku juga setuju. Aku akan fokus pada bug yang bisa diamati ketika bermain. Untuk deadline tujuh hari masih memungkinkan, selama link dan instruksinya dikirim dari awal.
+
+**Erin | 15.40**
+
+Oke, terima kasih! Aku akan kirim link game dan beberapa hal yang perlu diperhatikan. Kalau ternyata ada perubahan jadwal, kita bisa komunikasikan lagi.
+
+**Teman 1 | 15.42**
+
+Siap, kirim saja kalau sudah tersedia.
+
+**Teman 2 | 15.44**
+
+Oke, nanti aku coba.
+
+### Percakapan 5: Pengiriman Materi Review
+
+**Erin | 10.00**
+
+Hai, ini link Garis Tepi yang bisa kalian coba:
+
+https://silinderpejal.itch.io/garis-tepi
+
+Aku sudah memperbarui game ke versi 1.1. Beberapa hal yang bisa diperhatikan:
+
+- Alur permainan dan ending.
+- Navigasi kembali ke main menu.
+- Perilaku ketika memulai permainan baru.
+- Fitur save and load.
+
+Nggak perlu mencari semua bug secara menyeluruh. Cukup catat hal yang kalian temukan selama bermain.
+
+**Teman 1 | 10.06**
+
+Oke, aku coba nanti. Untuk gameplay, aku akan memperhatikan apakah alurnya mudah diikuti.
+
+**Teman 2 | 10.09**
+
+Aku akan coba beberapa fitur yang disebutkan, terutama navigasi dan penyimpanan progres.
+
+**Erin | 10.11**
+
+Terima kasih. Kalau ada bagian yang tidak sempat dicoba, cukup tulis saja supaya aku tahu batasan review-nya.
+
+### Percakapan 6: Penyampaian Feedback
+
+**Teman 1 | 19.15**
+
+Aku sudah coba game-nya. Secara umum gameplay-nya bisa diikuti. Aku juga bisa memahami alur permainan dan navigasi yang tersedia.
+
+Menurutku, hal yang perlu diperhatikan selanjutnya adalah memastikan pemain memahami pilihan yang tersedia selama permainan. Akan lebih baik kalau informasi yang diberikan kepada pemain cukup jelas sebelum mereka mengambil keputusan.
+
+**Erin | 19.20**
+
+Oke, berarti dari sisi gameplay dan alur permainan sudah cukup bisa dipahami, tetapi penyampaian informasi kepada pemain masih bisa dievaluasi.
+
+Terima kasih feedback-nya. Aku akan catat sebagai masukan untuk pengembangan berikutnya.
+
+**Teman 2 | 19.32**
+
+Aku juga sudah mencoba beberapa bagian. Fitur yang aku coba bisa dijalankan. Aku tidak menemukan masalah yang menghalangi proses bermain selama sesi review tadi.
+
+Aku belum mencoba semua kemungkinan kondisi, jadi aku nggak bisa memastikan tidak ada bug sama sekali.
+
+**Erin | 19.36**
+
+Oke, itu sudah cukup membantu. Aku akan mencatat bahwa fitur yang kamu coba berjalan dengan baik selama pengujian, tetapi review ini belum mencakup seluruh kemungkinan kondisi.
+
+**Teman 2 | 19.39**
+
+Iya, menurutku pengujian tambahan tetap perlu dilakukan kalau nanti ada perubahan fitur.
+
+**Erin | 19.42**
+
+Setuju. Aku akan tetap melakukan pengujian sendiri setiap kali ada perubahan implementasi.
+
+### Percakapan 7: Review Hasil dan Kesepakatan Berikutnya
+
+**Erin | 20.00**
+
+Aku sudah merangkum feedback kalian. Ada beberapa hal yang bisa aku gunakan untuk menentukan pengembangan berikutnya.
+
+Dari review ini, aku mendapat dua masukan utama:
+
+1. Kejelasan informasi dan pilihan yang diberikan kepada pemain masih bisa dievaluasi.
+2. Pengujian fitur oleh pemain lain membantu melihat perilaku game dari perspektif yang berbeda, meskipun belum menggantikan pengujian teknis secara menyeluruh.
+
+Aku akan mempertimbangkan masukan tersebut untuk menentukan prioritas pengembangan. Untuk saat ini, aku belum akan menambah banyak fitur baru sebelum mengevaluasi kebutuhan proyek yang sudah ada.
+
+**Teman 1 | 20.04**
+
+Menurutku itu keputusan yang masuk akal. Lebih baik memastikan fitur yang sudah ada berjalan baik sebelum menambah banyak hal baru.
+
+**Teman 2 | 20.07**
+
+Setuju. Kalau nanti ada versi baru atau perubahan yang cukup besar, kamu bisa minta review lagi. Tapi untuk sekarang, menurutku review awal ini sudah cukup.
+
+**Erin | 20.10**
+
+Oke, terima kasih sudah meluangkan waktu. Feedback kalian akan aku gunakan sebagai bahan evaluasi proyek dan portfolio.
+
+Untuk pengembangan berikutnya, aku tetap bertanggung jawab atas implementasi dan pengujian. Kalau ada kerja sama lanjutan, scope dan pembagian tugasnya akan kita sepakati lagi secara terpisah.
+
+**Teman 1 | 20.13**
+
+Siap, semoga pengembangannya lancar!
+
+**Teman 2 | 20.15**
+
+Sama-sama. Semoga bis...
+
+### 13.1 Ringkasan Evidence Percakapan
+
+| Evidence | Isi | Kompetensi yang Ditunjukkan |
+|---|---|---|
+| Percakapan 1 | Mengajukan review dan menjelaskan tujuan serta scope awal | Mengomunikasikan objective dan batas tugas |
+| Percakapan 2 | Menegosiasikan pembagian fokus dan tanggung jawab | Negotiation, owner, dan batas kewenangan |
+| Percakapan 3 | Menentukan durasi, bentuk feedback, dan batas cakupan | Trade-off waktu, evidence, dan stop rule |
+| Percakapan 4 | Menyampaikan agreement lengkap dan memperoleh persetujuan kedua teman | Agreement eksplisit dan relationship management |
+| Percakapan 5 | Mengirim link game serta instruksi review | Action dan pelaksanaan agreement |
+| Percakapan 6 | Menerima feedback aktual dan mengklarifikasi batas pengujian | Feedback, response, dan adaptation |
+| Percakapan 7 | Mengevaluasi hasil dan membahas kemungkinan review lanjutan | Review point dan tindak lanjut |
+
+### 13.2 Batasan Evidence Percakapan
+
+Transkrip ini digunakan sebagai evidence komunikasi dan kesepakatan review yang benar-benar terjadi.
+
+Percakapan tidak membuktikan bahwa teman telah memeriksa source code, menguji seluruh fitur, atau memastikan game bebas bug. Feedback yang diberikan hanya mencerminkan pengamatan dalam sesi review yang dilakukan.
+
+Review awal juga tidak berarti kedua teman telah menyetujui kerja sama pengembangan, pembagian kode, atau keanggotaan dalam studio. Jika kerja sama lanjutan diperlukan, scope dan tanggung jawabnya akan disepakati secara terpisah.
 
 ::: {.assessor-only}
 
