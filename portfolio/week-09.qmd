@@ -14,48 +14,67 @@ categories: [TAIDA, Desire]
 
 Membangun desired state bersama target dan menghubungkannya dengan solution secara kredibel.
 
-Pada minggu ini, saya berlatih memahami current state dan desired state, mengidentifikasi nilai yang ingin dicapai, serta menghubungkan solusi dengan kebutuhan target. Saya juga mempertimbangkan risiko, batas evidence, respons yang tersedia, dan adaptasi yang diperlukan agar solusi tidak hanya berdasarkan asumsi.
+Pada minggu ini, saya berlatih memahami current state dan desired state, mengidentifikasi nilai yang ingin dicapai, serta menghubungkan solusi dengan kebutuhan target. Saya juga mempertimbangkan risiko, batas evidence, respons, dan adaptasi agar solusi tidak hanya berdasarkan asumsi.
 
 Saya menggunakan percakapan WhatsApp mengenai masa depan karier di bidang game development sebagai konteks refleksi. Fokus saya adalah mengubah kekhawatiran yang masih umum menjadi kebutuhan yang lebih spesifik, kemudian menentukan langkah berikutnya berdasarkan evidence.
+
+Dalam proses ini, saya tidak hanya mencoba memahami kebutuhan teman, tetapi juga melakukan tindak lanjut berupa pembagian tugas riset, penetapan kriteria perbandingan, pengumpulan informasi, pertukaran hasil, dan diskusi lanjutan.
+
+Tujuan komunikasi bukan menentukan pilihan karier untuk teman, melainkan membantu menyediakan informasi yang realistis agar ia dapat mengevaluasi beberapa pilihan berdasarkan minat, kebutuhan finansial, kemampuan teknis, dan nilai pribadi.
 
 ## 2. Evidence Wajib
 
 Evidence yang digunakan dalam dokumen ini meliputi:
 
 1. Current state dan desired state berdasarkan kebutuhan yang disampaikan secara langsung.
-2. Feature–benefit–value–outcome chain yang menghubungkan masalah dengan solusi.
-3. Risk, evidence threshold, respons, dan adaptasi.
-4. Respons aktual teman yang memvalidasi kebutuhan informasi terkait pilihan karier.
-5. Rencana tindakan untuk mengumpulkan evidence mengenai industri game Indonesia, peluang kerja, dan kisaran gaji.
-6. Pembedaan antara kebutuhan yang sudah terkonfirmasi, kesepakatan awal, dan tindakan yang belum dilaksanakan.
+2. Percakapan awal mengenai kekhawatiran terhadap industri kreatif dan masa depan karier.
+3. Respons aktual teman yang mengklarifikasi kebutuhan dan prioritas target.
+4. Feature–benefit–value–outcome chain yang menghubungkan kebutuhan target dengan solusi.
+5. Risk, evidence threshold, response, dan adaptation.
+6. Kesepakatan pembagian tugas riset yang spesifik.
+7. Penetapan kriteria perbandingan, tenggat pengumpulan hasil, dan jadwal diskusi.
+8. Evidence progress check dan pertukaran hasil riset.
+9. Rangkuman riset mengenai industri game Indonesia dan pilihan karier teknologi lainnya.
+10. Catatan diskusi yang menunjukkan hasil perbandingan, kesepakatan, dan tindak lanjut.
+11. Refleksi atas keterbatasan evidence dan langkah eksplorasi berikutnya.
 
 ::: {.callout-tip title="Lihat contoh pengisian"}
-[Buka contoh fiktif Minggu 9](../examples/week-09.qmd) untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.
+[Buka contoh fiktif Minggu 9](../examples/week-09.qmd) untuk melihat tingkat kekonkretan evidence dan analisis. Contoh tersebut bukan evidence pribadi.
 :::
 
 ## 3. Konteks Performance
 
-**Tanggal dan setting:**
+### 3.1 Tanggal dan Setting
 
-Pada 27 September 2026, sekitar pukul 00.43, saya membicarakan kekhawatiran mengenai game development dan kondisi pasar kerja bersama seorang teman melalui WhatsApp.
+Pada 27 September 2026, sekitar pukul 00.43, saya membicarakan kekhawatiran mengenai game development, industri kreatif, dan masa depan setelah kuliah bersama seorang teman melalui WhatsApp.
 
-Percakapan awal membahas kekhawatiran tentang industri kreatif, masa depan setelah kuliah, dan pilihan karier. Dalam percakapan lanjutan, teman menjelaskan prioritas kariernya dan informasi yang dibutuhkan untuk mempertimbangkan beberapa pilihan secara lebih realistis.
+Percakapan awal belum menghasilkan rencana konkret untuk memeriksa kondisi industri atau menentukan langkah selanjutnya.
 
-**Persons dan relationship:**
+Dalam percakapan lanjutan, teman menjelaskan prioritas karier dan informasi yang dibutuhkan untuk mempertimbangkan beberapa pilihan secara lebih realistis.
 
-Saya adalah mahasiswa yang memiliki minat terhadap game development, tetapi juga mempertimbangkan risiko industri, peluang kerja, dan kestabilan finansial.
+Pada 5 Oktober 2026, kami mulai menyepakati pembagian tugas riset, ruang lingkup informasi yang dikumpulkan, dan jadwal diskusi.
+
+Pada 8 Oktober, kami melakukan progress check. Pada 9 Oktober, kami menyelesaikan dan bertukar rangkuman riset. Pada 11 Oktober, kami kembali mengonfirmasi jadwal diskusi. Diskusi hasil riset kemudian dilakukan pada 12 Oktober 2026.
+
+### 3.2 Persons dan Relationship
+
+Saya adalah mahasiswa yang memiliki minat terhadap game development, terutama aspek teknis, tetapi juga mempertimbangkan risiko industri, peluang kerja, kestabilan finansial, dan kebermaknaan pekerjaan.
 
 Teman saya merupakan lawan bicara dalam percakapan mengenai game development dan masa depan karier. Saya tidak menganggap bahwa kebutuhan teman pasti sama dengan kebutuhan saya. Karena itu, saya menggunakan respons yang disampaikan secara langsung untuk merumuskan desired state-nya.
 
-**Objective dan initial state:**
+Kami kemudian terlibat dalam proses riset bersama dengan pembagian tugas. Masing-masing mencari informasi dari perspektif berbeda, kemudian membandingkan hasilnya berdasarkan kriteria yang disepakati.
+
+### 3.3 Objective dan Initial State
 
 Tujuan saya adalah memahami kekhawatiran mengenai masa depan karier, mengidentifikasi kebutuhan informasi yang lebih spesifik, dan menentukan langkah berikutnya berdasarkan evidence.
 
 Current state saya ditandai oleh ketidakpastian mengenai apakah game development dapat menjadi jalur karier yang sesuai dengan minat sekaligus kebutuhan finansial. Saya khawatir bidang tersebut mungkin kurang stabil dibandingkan software engineering. Namun, kekhawatiran tersebut merupakan perspektif awal, bukan kesimpulan yang telah dibuktikan melalui data industri.
 
-Dari respons teman, saya mengetahui bahwa ia juga sedang mempertimbangkan hubungan antara minat teknis, kreativitas, kestabilan finansial, prospek karier, dan makna pekerjaan. Ia belum ingin membatasi pilihan terlalu awal dan membutuhkan informasi konkret untuk membandingkan beberapa jalur karier.
+Dari respons teman, saya mengetahui bahwa ia juga sedang mempertimbangkan hubungan antara minat teknis, kreativitas, kestabilan finansial, prospek karier, dan makna pekerjaan.
 
-Dengan demikian, desired state teman sudah dapat dirumuskan berdasarkan pernyataan langsungnya. Namun, hasil riset yang dibutuhkan untuk mendukung keputusan kariernya belum tersedia.
+Ia belum ingin membatasi pilihan terlalu awal dan membutuhkan informasi konkret untuk membandingkan beberapa jalur karier.
+
+Dengan demikian, desired state teman dapat dirumuskan berdasarkan pernyataan langsungnya. Setelah itu, kami menyepakati langkah riset untuk memperoleh informasi yang relevan dengan kebutuhan tersebut.
 
 ## 4. Current dan Desired State
 
@@ -88,9 +107,12 @@ Karena itu, tujuan komunikasinya adalah memperoleh gambaran yang realistis sebag
 | Kebutuhan informasi mengenai peluang kerja dan kestabilan finansial | Terkonfirmasi | Teman menyebut peluang kerja, kisaran gaji, kestabilan studio, dan prospek jangka panjang. |
 | Kebutuhan mempertahankan ruang eksplorasi teknis dan kreativitas | Terkonfirmasi | Teman menyampaikan ketertarikan pada game engine, physics, rendering, optimasi, dan bidang teknologi lain. |
 | Kebutuhan pekerjaan yang bermakna | Terkonfirmasi | Teman ingin menghindari pekerjaan yang terasa hanya mengejar profit dan kehilangan makna pribadi. |
-| Keputusan karier final | Belum ditentukan | Teman secara eksplisit ingin mengeksplorasi pilihan terlebih dahulu. |
-| Hasil riset industri yang mendukung keputusan | Belum tersedia | Informasi konkret masih perlu dikumpulkan dan diperiksa. |
-| Pembagian tugas dan tanggal diskusi berikutnya | Belum dikonfirmasi | Pesan yang tersedia menjelaskan kebutuhan, tetapi belum menetapkan pembagian tugas atau jadwal tindak lanjut. |
+| Kesepakatan pembagian tugas riset | Terkonfirmasi | Percakapan 5 Oktober 2026 menetapkan ruang lingkup riset Erin dan teman. |
+| Kesepakatan tenggat hasil riset | Terkonfirmasi | Kedua pihak menyepakati ringkasan riset selesai dan dipertukarkan pada 9 Oktober 2026. |
+| Kesepakatan jadwal diskusi lanjutan | Terkonfirmasi | Diskusi disepakati pada 12 Oktober 2026 pukul 19.00 dan dikonfirmasi kembali pada 11 Oktober. |
+| Pelaksanaan riset dan pertukaran hasil | Terkonfirmasi | Percakapan 9 Oktober menunjukkan kedua pihak menyampaikan dan menerima rangkuman riset masing-masing. |
+| Diskusi hasil riset | Terkonfirmasi | Catatan diskusi 12 Oktober memuat pembahasan hasil, perbandingan, dan kesepakatan tindak lanjut. |
+| Keputusan karier final | Belum ditentukan | Kedua pihak sepakat menjaga beberapa pilihan tetap terbuka dan melakukan eksplorasi lebih lanjut. |
 
 ## 5. Evidence yang Tersedia
 
@@ -120,7 +142,7 @@ Namun, pernyataan tersebut bukan data statistik mengenai industri game dan tidak
 
 ### 5.2 Evidence Lanjutan: Respons Aktual Teman
 
-Dalam percakapan lanjutan, teman menyampaikan kebutuhan dan prioritas kariernya secara langsung. Berikut isi pesan yang diterima.
+Dalam percakapan lanjutan, teman menyampaikan kebutuhan dan prioritas kariernya secara langsung.
 
 **Pesan pertama:**
 
@@ -153,67 +175,154 @@ Ada empat kebutuhan utama yang dapat diidentifikasi:
 
 Respons tersebut juga memperjelas bahwa teman belum ingin mengambil keputusan final. Ia membutuhkan bahan pertimbangan agar dapat mengevaluasi pilihan secara lebih realistis.
 
-Dengan demikian, validasi desired state sudah didukung oleh pesan aktual teman. Namun, validasi kebutuhan tidak sama dengan bukti bahwa solusi telah berhasil. Keberhasilan solusi baru dapat dievaluasi setelah informasi dikumpulkan dan teman memberikan feedback terhadap hasilnya.
+Dengan demikian, validasi desired state didukung oleh pesan aktual teman. Namun, validasi kebutuhan tidak sama dengan bukti bahwa solusi telah berhasil. Keberhasilan solusi perlu dievaluasi melalui kualitas hasil riset, relevansinya, dan feedback terhadap hasil tersebut.
 
-### 5.4 Batas Evidence
-Evidence yang tersedia terdiri atas percakapan awal dan pesan lanjutan teman. Keduanya dapat digunakan untuk menganalisis kekhawatiran, kebutuhan informasi, dan desired state.
+### 5.4 Batas Evidence Sebelum Tindak Lanjut
 
-Namun, pesan tersebut belum membuktikan kondisi faktual industri game Indonesia. Saya belum memiliki hasil riset yang mendukung klaim mengenai kisaran gaji, jumlah lowongan, kestabilan studio, atau prospek pekerjaan.
+Pada tahap awal, evidence yang tersedia terdiri atas percakapan awal dan pesan lanjutan teman. Keduanya dapat digunakan untuk menganalisis kekhawatiran, kebutuhan informasi, dan desired state.
 
-Selain itu, pesan yang tersedia belum menunjukkan pembagian tugas secara spesifik atau penetapan waktu untuk diskusi lanjutan. Karena itu, saya tidak mengklaim bahwa riset bersama telah dimulai atau bahwa sudah ada kesepakatan dengan jadwal yang pasti.
+Namun, pesan tersebut belum membuktikan kondisi faktual industri game Indonesia. Informasi konkret mengenai kisaran gaji, jumlah lowongan, kestabilan studio, atau prospek pekerjaan perlu dikumpulkan dan diperiksa.
 
-### 5.5 Evidence Tambahan: Agreement dan Action
-Berikut adalah percakapan saya dengan teman saya sebagai bentuk tindak lanjut yang dilakukan.
+Selain itu, sebelum tindak lanjut dilakukan, pesan yang tersedia belum menunjukkan pembagian tugas secara spesifik atau penetapan waktu untuk diskusi lanjutan.
 
-**Saya:**
-Aku kepikiran buat lanjut riset soal prospek karier game development. Biar lebih konkret, gimana kalau kita bagi risetnya? Aku coba cari informasi soal gaji, prospek industri, dan skill yang dibutuhkan. Nanti aku rangkum hasilnya.
+Keterbatasan tersebut menjadi alasan untuk melakukan replay komunikasi dan mengubah kebutuhan yang sudah dipahami menjadi kesepakatan tindakan.
 
-**Teman:**
-Boleh. Aku bisa coba cari tahu soal kecocokan bidang game development sama minat kita dan gimana kondisi industri kreatifnya.
+### 5.5 Evidence Tambahan: Agreement, Action, dan Follow-up
 
-**Saya:**
-Oke, aku coba kirim ringkasan awal hari Jumat. Terus kita bahas bareng hari Senin, ya? Dari situ kita bisa lihat apakah game development cocok jadi pilihan karier atau lebih baik dijadikan side project.
+Setelah kebutuhan teman teridentifikasi, kami melanjutkan percakapan untuk menentukan pelaksanaan riset.
 
-**Teman:**
-Oke, setuju. Nanti kita bahas hari Senin setelah lihat hasil riset masing-masing.
+#### A. Kesepakatan Pembagian Tugas — 5 Oktober 2026
 
-**Analisis Evidence:**
-Percakapan ini menunjukkan bentuk kesepakatan yang ingin dicapai melalui komunikasi lanjutan, yaitu pembagian tugas riset, target pengiriman ringkasan, dan jadwal diskusi. Dengan adanya kesepakatan tersebut, proses komunikasi tidak berhenti pada pemahaman desired state, tetapi dilanjutkan menuju action yang lebih terukur.
+Pada 5 Oktober 2026, saya mengusulkan riset kecil mengenai prospek karier dan pembagian tugas agar informasi yang dikumpulkan tidak hanya berasal dari satu perspektif.
+
+Kami menyepakati pembagian sebagai berikut:
+
+| Pihak | Tugas riset | Fokus |
+|---|---|---|
+| Erin | Meneliti industri game Indonesia, peluang kerja programmer, gaji berdasarkan posisi/pengalaman jika tersedia, serta kondisi dan prospek studio. | Kondisi industri, pasar kerja, kompensasi, dan keberlanjutan studio. |
+| Teman | Membandingkan game development dengan software engineering dan bidang teknologi lain; mengidentifikasi pekerjaan, keterampilan, serta ruang eksplorasi teknis dan kreativitas. | Alternatif karier, kompetensi, kreativitas, dan keterampilan yang dapat dialihkan. |
+| Bersama | Membandingkan hasil berdasarkan kriteria yang disepakati dan mencatat sumber serta keterbatasan informasi. | Stabilitas finansial, prospek jangka panjang, pengembangan teknis, kreativitas, dan dampak pekerjaan. |
+
+Kami menyepakati bahwa masing-masing pihak akan membuat ringkasan singkat dengan sumber dan keterbatasannya.
+
+Tenggat pengumpulan dan pertukaran ringkasan ditetapkan pada Jumat, 9 Oktober 2026. Diskusi lanjutan direncanakan pada Senin, 12 Oktober 2026 pukul 19.00.
+
+#### B. Progress Check — 8 Oktober 2026
+
+Pada 8 Oktober 2026, kami melakukan pengecekan perkembangan riset.
+
+Teman menyampaikan bahwa ia telah mengidentifikasi beberapa bidang dan keterampilan yang dapat digunakan lintas jalur karier, tetapi masih menyempurnakan perbandingannya.
+
+Saya menyampaikan bahwa informasi gaji perlu diperiksa berdasarkan posisi dan pengalaman, serta perlu disertai keterbatasan sumber.
+
+Kami sepakat untuk mencantumkan sumber dan keterbatasan dalam ringkasan agar hasil riset tidak diperlakukan sebagai gambaran pasti seluruh pasar kerja.
+
+Progress check ini menunjukkan bahwa pembagian tugas tidak berhenti pada kesepakatan awal, tetapi ditindaklanjuti melalui komunikasi selama proses pelaksanaan.
+
+#### C. Pertukaran Hasil Riset — 9 Oktober 2026
+
+Pada 9 Oktober 2026, kedua pihak menyampaikan bahwa rangkuman riset telah selesai dan dikirimkan kepada pihak lain.
+
+Saya menyampaikan bahwa rangkuman riset saya telah selesai dan mengirimkannya. Teman juga menyampaikan bahwa rangkuman risetnya telah selesai dan mengirimkannya.
+
+Kami saling mengonfirmasi penerimaan hasil dan sepakat untuk membaca rangkuman masing-masing sebelum diskusi pada 12 Oktober.
+
+Evidence ini mendukung bahwa pembagian tugas dan tenggat telah dilaksanakan. Rangkuman riset pada Lampiran 1 dan Lampiran 2 menjadi dokumentasi hasil kerja masing-masing.
+
+#### D. Konfirmasi Jadwal Diskusi — 11 Oktober 2026
+
+Pada 11 Oktober 2026, kami kembali mengonfirmasi diskusi yang dijadwalkan pada Senin, 12 Oktober 2026 pukul 19.00.
+
+Kami sepakat untuk membahas hasil riset berdasarkan kriteria yang telah ditentukan dan menjaga beberapa pilihan karier tetap terbuka, tanpa langsung menetapkan keputusan akhir.
+
+#### E. Diskusi Hasil Riset — 12 Oktober 2026
+
+Pada 12 Oktober 2026, kami membahas hasil riset yang telah dikumpulkan.
+
+Pembahasan mencakup:
+- kondisi dan peluang industri game Indonesia;
+- pilihan pekerjaan programmer dan gambaran kompensasi;
+- perbandingan game development dengan software engineering;
+- keterampilan teknis yang dapat dikembangkan dan dialihkan;
+- kestabilan finansial dan prospek karier jangka panjang;
+- kreativitas dan dampak pekerjaan;
+- keterbatasan informasi yang tersedia.
+
+Kami menyepakati bahwa game development tetap menjadi bidang yang menarik untuk dieksplorasi, tetapi belum perlu ditetapkan sebagai pilihan karier utama.
+
+Software engineering juga tetap terbuka sebagai pilihan karena cakupan pekerjaannya lebih luas dan keterampilan yang dikembangkan dapat digunakan pada berbagai industri.
+
+Sebagai tindak lanjut, kami sepakat untuk mempertahankan beberapa pilihan karier, mempelajari aspek teknis game development lebih lanjut, membandingkan keterampilan lintas bidang, dan mencoba proyek kecil untuk memperoleh gambaran langsung mengenai jenis pekerjaan yang paling menarik.
+
+#### F. Analisis Evidence Agreement dan Action
+
+| Komponen | Evidence | Status |
+|---|---|---|
+| Pembagian tugas spesifik | Kesepakatan 5 Oktober menetapkan ruang lingkup riset Erin dan teman. | Disepakati |
+| Kriteria riset bersama | Stabilitas finansial, prospek jangka panjang, pengembangan teknis, kreativitas, dan dampak pekerjaan. | Disepakati |
+| Tenggat hasil riset | Ringkasan selesai dan dipertukarkan pada 9 Oktober. | Disepakati dan dilaksanakan |
+| Progress check | Pengecekan perkembangan dan penekanan pada sumber serta keterbatasan pada 8 Oktober. | Dilaksanakan |
+| Pertukaran hasil | Kedua pihak mengirim dan mengonfirmasi penerimaan ringkasan pada 9 Oktober. | Dilaksanakan |
+| Jadwal diskusi | Diskusi 12 Oktober pukul 19.00 dikonfirmasi kembali pada 11 Oktober. | Disepakati dan dikonfirmasi |
+| Diskusi hasil | Catatan diskusi 12 Oktober memuat hasil perbandingan dan kesepakatan tindak lanjut. | Dilaksanakan |
+| Keputusan karier final | Kedua pihak sepakat menjaga beberapa pilihan tetap terbuka. | Belum ditetapkan |
+
+### 5.6 Analisis Perubahan dari Initial State ke Action
+
+Pada tahap awal, percakapan berisi kekhawatiran tentang kondisi industri dan masa depan karier. Setelah kebutuhan target diperjelas, solusi diarahkan pada pengumpulan informasi konkret.
+
+Pada tahap berikutnya, kami menyepakati pembagian tugas, kriteria perbandingan, tenggat, dan jadwal diskusi. Kesepakatan tersebut kemudian ditindaklanjuti melalui progress check, pertukaran hasil riset, dan diskusi.
+
+Dengan demikian, proses komunikasi berkembang dari:
+
+**Kekhawatiran umum → validasi desired state → kebutuhan informasi konkret → pembagian tugas → riset → pertukaran hasil → diskusi → kesepakatan eksplorasi berikutnya.**
+
+Proses tersebut menunjukkan bahwa desired state tidak hanya dipahami secara konseptual, tetapi juga diterjemahkan menjadi tindakan yang memiliki ruang lingkup, tenggat, dan evidence pelaksanaan.
 
 ## 6. Feature–Benefit–Value–Outcome Chain
 
-Solusi yang direncanakan adalah mengumpulkan dan membandingkan informasi mengenai industri game Indonesia, software engineering, peluang kerja, jenis posisi, persyaratan kompetensi, kisaran gaji, dan keterampilan yang dapat digunakan di bidang lain.
+Solusi yang dilakukan adalah mengumpulkan dan membandingkan informasi mengenai industri game Indonesia, software engineering, peluang kerja, jenis posisi, persyaratan kompetensi, kisaran gaji, serta keterampilan yang dapat digunakan di bidang lain.
 
 | Lapisan | Rumusan |
 |---|---|
-| **Feature** | Mengumpulkan dan menyusun informasi mengenai industri game Indonesia, lowongan kerja, jenis posisi, persyaratan kompetensi, kisaran gaji, serta jalur karier teknologi lain yang relevan. |
+| **Feature** | Riset industri game Indonesia, peluang kerja programmer, kompensasi, keberlanjutan studio, serta perbandingan jalur game development, software engineering, dan bidang teknologi lain. |
 | **Benefit** | Teman dapat melihat gambaran yang lebih konkret tentang pilihan pekerjaan, kebutuhan kompetensi, dan kondisi yang perlu dipertimbangkan sebelum memilih jalur karier. |
-| **Value** | Informasi tersebut membantu teman mempertimbangkan minat teknis, kestabilan finansial, prospek jangka panjang, kreativitas, dan makna pekerjaan secara bersamaan. |
+| **Value** | Informasi membantu teman mempertimbangkan minat teknis, kestabilan finansial, prospek jangka panjang, kreativitas, dan makna pekerjaan secara bersamaan. |
 | **Outcome** | Teman memiliki dasar yang lebih realistis untuk mengevaluasi pilihan karier dan menentukan langkah eksplorasi berikutnya tanpa harus langsung memutuskan satu jalur. |
 
 ### 6.1 Chain Kedua: Perbandingan Jalur Karier
 
 Perbandingan game development, software engineering, dan bidang teknologi lain → setiap jalur dianalisis menggunakan kriteria yang konsisten → kelebihan, keterbatasan, dan kebutuhan kompetensi tiap jalur terlihat lebih jelas → teman dapat menentukan bidang mana yang layak dieksplorasi lebih lanjut.
 
-### 6.2 Hubungan Solusi dengan Desired State
+### 6.2 Chain Ketiga: Riset Bersama dan Diskusi
+
+Pembagian tugas berdasarkan fokus riset yang berbeda → informasi dikumpulkan dari dua perspektif → hasil saling diperiksa dan dibandingkan melalui kriteria yang disepakati → diskusi menjadi lebih konkret dan tidak hanya bergantung pada asumsi awal → kedua pihak dapat menentukan langkah eksplorasi berikutnya.
+
+### 6.3 Hubungan Solusi dengan Desired State
 
 Solusi berupa riset dan perbandingan jalur karier berkaitan langsung dengan desired state teman karena ia secara eksplisit meminta informasi konkret sebagai bahan pertimbangan.
 
-Feature berupa pengumpulan informasi menghasilkan benefit berupa gambaran peluang dan persyaratan yang lebih jelas. Benefit tersebut memiliki value karena membantu teman menimbang minat teknis, kebutuhan finansial, dan nilai pribadi. Outcome yang diharapkan adalah kemampuan mengevaluasi pilihan karier dengan lebih terarah.
+Feature berupa pengumpulan informasi menghasilkan benefit berupa gambaran peluang dan persyaratan yang lebih jelas. Benefit tersebut memiliki value karena membantu teman menimbang minat teknis, kebutuhan finansial, dan nilai pribadi.
 
-Namun, chain tersebut masih merupakan hipotesis solusi. Informasi industri tidak otomatis menghilangkan ketidakpastian, menjamin pekerjaan, atau menentukan pilihan terbaik bagi seseorang. Manfaatnya bergantung pada kualitas data dan relevansinya dengan kebutuhan teman.
+Outcome yang diharapkan adalah kemampuan mengevaluasi pilihan karier dengan lebih terarah.
+
+Namun, chain tersebut tetap merupakan model hubungan solusi dan outcome, bukan jaminan hasil. Informasi industri tidak otomatis menghilangkan ketidakpastian, menjamin pekerjaan, atau menentukan pilihan terbaik bagi seseorang.
+
+Evidence pelaksanaan riset dan diskusi sudah tersedia, tetapi keberhasilan jangka panjang dalam menentukan kecocokan karier masih perlu diperiksa melalui pengalaman langsung dan eksplorasi berikutnya.
 
 ## 7. Risk dan Evidence Threshold
 
 | Risiko | Dampak yang mungkin terjadi | Evidence threshold | Response dan adaptation |
 |---|---|---|---|
-| Menganggap industri game pasti tidak stabil hanya dari pengalaman atau opini. | Keputusan karier dibuat berdasarkan ketakutan dan generalisasi. | Klaim penting didukung beberapa sumber yang dapat diperiksa dan konteksnya dijelaskan. | Membedakan opini, pengalaman individu, dan data industri; tidak membuat kesimpulan menyeluruh dari satu sumber. |
+| Menganggap industri game pasti tidak stabil hanya dari pengalaman atau opini. | Keputusan karier dibuat berdasarkan ketakutan dan generalisasi. | Klaim penting didukung sumber yang dapat diperiksa dan konteksnya dijelaskan. | Membedakan opini, pengalaman individu, dan data industri; tidak membuat kesimpulan menyeluruh dari satu sumber. |
 | Menggunakan data gaji yang tidak representatif. | Perkiraan penghasilan terlalu tinggi atau terlalu rendah. | Posisi, pengalaman, lokasi, periode data, dan jenis kompensasi dicatat jika tersedia. | Membandingkan beberapa sumber dan menjelaskan keterbatasan data. |
 | Menganggap banyaknya lowongan berarti peluang pasti besar. | Jumlah lowongan disalahartikan sebagai jaminan memperoleh pekerjaan. | Informasi lowongan diperiksa bersama persyaratan, jenis posisi, dan kompetensi yang dibutuhkan. | Memisahkan jumlah lowongan dari peluang pribadi untuk memenuhi kualifikasi. |
 | Membandingkan game development dan software engineering secara tidak seimbang. | Pilihan karier dipengaruhi perbandingan yang hanya menonjolkan kelebihan satu jalur. | Kedua jalur dibandingkan menggunakan kriteria yang sama. | Menggunakan tabel perbandingan dengan kriteria konsisten serta mencatat hal yang belum diketahui. |
 | Mengabaikan kebutuhan teman yang sudah disampaikan. | Solusi tidak menjawab prioritas target. | Isi solusi dibandingkan dengan kebutuhan aktual yang disampaikan teman. | Memprioritaskan informasi pasar kerja, kestabilan finansial, keterampilan yang dapat dialihkan, dan kesesuaian nilai pribadi. |
 | Menganggap riset pasti menghasilkan jawaban final. | Hasil riset ditafsirkan secara berlebihan dan pilihan terlalu cepat dibatasi. | Keterbatasan data dicatat dan kesimpulan disesuaikan dengan kekuatan evidence. | Menyampaikan hasil sebagai bahan pertimbangan, bukan keputusan karier yang wajib diikuti. |
-| Riset terlalu luas sehingga tidak menghasilkan tindakan. | Informasi terus dikumpulkan tanpa menentukan langkah berikutnya. | Ada ruang lingkup riset dan kriteria yang jelas untuk menentukan kapan evaluasi awal dilakukan. | Memulai dari beberapa pertanyaan prioritas, kemudian memperluas riset jika diperlukan. |
+| Riset terlalu luas sehingga tidak menghasilkan tindakan. | Informasi terus dikumpulkan tanpa menentukan langkah berikutnya. | Ada ruang lingkup riset dan kriteria yang jelas untuk menentukan kapan evaluasi awal dilakukan. | Membagi riset berdasarkan fokus, menetapkan tenggat, dan melakukan diskusi hasil. |
+| Pembagian tugas tidak diikuti pelaksanaan. | Kesepakatan hanya menjadi rencana tanpa output. | Ada progress check, hasil riset, dan konfirmasi pertukaran. | Memeriksa progres, menyepakati tenggat, dan mendokumentasikan output. |
+| Diskusi tidak menghasilkan langkah lanjutan. | Hasil riset berhenti sebagai informasi tanpa eksplorasi. | Diskusi menghasilkan kesepakatan tindak lanjut yang realistis. | Menentukan bidang yang tetap terbuka dan mencoba proyek kecil untuk mengevaluasi kecocokan. |
 
 ### 7.1 Acceptable Risk
 
@@ -222,6 +331,8 @@ Saya menerima bahwa riset karier tidak dapat memberikan kepastian penuh mengenai
 Risiko yang masih dapat diterima adalah membuat keputusan sementara berdasarkan evidence yang cukup, selama keterbatasannya dipahami dan keputusan tersebut dapat dievaluasi kembali.
 
 Risiko yang tidak ingin saya ambil adalah membuat keputusan besar hanya berdasarkan opini, satu contoh lowongan, satu angka gaji, atau kesimpulan umum yang tidak didukung data.
+
+Saya juga menerima bahwa hasil riset dapat menunjukkan kelebihan dan kekurangan pada semua pilihan karier. Hasil tersebut tidak harus menghasilkan satu jawaban yang mutlak benar.
 
 ### 7.2 Evidence Threshold
 
@@ -234,6 +345,9 @@ Sebelum menarik kesimpulan mengenai kondisi industri, saya perlu memastikan bahw
 5. Perbedaan antara fakta, interpretasi, dan asumsi dijelaskan.
 6. Hasil perbandingan menjawab kebutuhan yang telah disampaikan teman.
 7. Kesimpulan tidak memaksa teman memilih satu jalur karier sebelum ia siap.
+8. Hasil riset memiliki keterbatasan yang dinyatakan secara terbuka.
+9. Kesepakatan tindakan dapat ditelusuri melalui evidence komunikasi.
+10. Tindak lanjut didasarkan pada hasil diskusi, bukan asumsi bahwa salah satu pilihan pasti lebih baik.
 
 Dengan batas tersebut, saya dapat menghindari kesimpulan yang terlalu luas dan membuat analisis lebih sesuai dengan kebutuhan target.
 
@@ -247,7 +361,7 @@ Teman juga menyampaikan bahwa ia tidak ingin langsung mencoret game development 
 
 Respons ini mengonfirmasi bahwa solusi yang relevan adalah membantu menyediakan gambaran yang realistis dan seimbang. Saya tidak seharusnya langsung menyarankan satu pilihan sebagai jawaban final.
 
-Namun, respons tersebut belum membuktikan bahwa riset telah dilakukan atau bahwa hasil riset akan menyelesaikan seluruh kekhawatiran teman.
+Setelah kebutuhan tersebut teridentifikasi, teman menyetujui pembagian tugas riset. Kesepakatan ini menunjukkan bahwa solusi informasi dapat diterjemahkan menjadi tindakan konkret.
 
 ### 8.2 Adaptasi Berdasarkan Respons
 
@@ -255,84 +369,139 @@ Saya menyesuaikan pendekatan dari pembicaraan yang awalnya berfokus pada kekhawa
 
 Riset perlu mencakup beberapa jalur karier, bukan hanya membandingkan game development dengan software engineering. Kriteria yang digunakan juga perlu mencakup aspek finansial, pengembangan kemampuan teknis, kreativitas, prospek jangka panjang, dan makna pekerjaan.
 
-Jika hasil riset menunjukkan adanya keterbatasan data, saya akan menjelaskannya secara terbuka. Saya juga tidak akan menyimpulkan bahwa satu jalur selalu lebih baik daripada jalur lainnya.
+Saya kemudian membagi riset menjadi dua fokus. Saya meneliti kondisi industri game Indonesia, peluang kerja programmer, kompensasi, dan keberlanjutan studio. Teman meneliti perbandingan game development dengan software engineering serta bidang teknologi lain.
 
-Game development sebagai proyek sampingan sambil membangun kompetensi software engineering dapat dipertimbangkan sebagai salah satu kemungkinan. Namun, pilihan tersebut tetap perlu dievaluasi berdasarkan hasil riset dan preferensi teman, bukan ditetapkan sebagai solusi otomatis.
+Pembagian ini membantu mengurangi kemungkinan satu pihak hanya mengumpulkan informasi yang mendukung preferensi awalnya.
+
+Progress check dilakukan untuk memeriksa perkembangan dan menekankan pentingnya mencatat sumber serta keterbatasan informasi.
+
+Setelah hasil riset dipertukarkan, kami membahasnya berdasarkan kriteria yang disepakati. Hasil diskusi tidak digunakan untuk menetapkan satu jalur sebagai pilihan final, melainkan untuk menentukan bidang yang masih layak dieksplorasi.
+
+### 8.3 Adaptasi Setelah Diskusi
+
+Hasil diskusi menunjukkan bahwa game development tetap menarik dari sisi kreativitas dan tantangan teknis, sedangkan software engineering memiliki cakupan pekerjaan yang lebih luas.
+
+Kami sepakat menjaga keduanya sebagai pilihan yang sama-sama terbuka.
+
+Sebagai tindak lanjut, kami mempertimbangkan eksplorasi teknis game development, perbandingan keterampilan yang dapat digunakan lintas bidang, dan proyek kecil untuk memperoleh gambaran langsung mengenai jenis pekerjaan yang paling menarik.
+
+Adaptasi ini tidak berarti hasil riset sudah menentukan kecocokan karier. Pengalaman langsung melalui proyek masih diperlukan untuk menguji minat dan keterampilan dalam praktik.
 
 ## 9. Agreement dan Rencana Tindakan
 
 ### 9.1 Status Kesepakatan
 
-Pesan teman sudah memberikan konfirmasi mengenai kebutuhan informasi dan desired state yang ingin dicapai. Ia ingin memperoleh gambaran realistis untuk mempertimbangkan pilihan karier, bukan menerima jawaban yang langsung menentukan pilihannya.
+Desired state teman telah divalidasi melalui respons aktual. Ia membutuhkan gambaran realistis untuk mempertimbangkan pilihan karier, bukan jawaban yang langsung menentukan pilihannya.
 
-Namun, konfirmasi kebutuhan tersebut perlu dibedakan dari kesepakatan pelaksanaan. Berdasarkan pesan yang tersedia, belum ada pembagian tugas secara spesifik atau tanggal diskusi lanjutan yang ditetapkan.
+Setelah kebutuhan tersebut diperjelas, kami melakukan tindak lanjut dan menyepakati pembagian tugas, kriteria riset, tenggat, serta jadwal diskusi.
 
-Karena itu, status yang paling akurat adalah **desired state telah divalidasi, sedangkan rencana pelaksanaan masih perlu diperjelas**.
+Kesepakatan tersebut tidak hanya bersifat rencana. Evidence komunikasi menunjukkan bahwa masing-masing pihak melakukan riset, mengirimkan hasil, mengonfirmasi penerimaan, dan mengikuti diskusi lanjutan.
 
-Langkah berikutnya adalah mengonfirmasi apakah teman ingin ikut mencari sumber informasi, menerima rangkuman awal untuk ditinjau, atau mendiskusikan hasilnya setelah riset selesai. Pembagian tugas dan waktu tindak lanjut baru dapat dicatat sebagai kesepakatan setelah dikonfirmasi secara langsung.
+Status yang paling akurat adalah:
 
-### 9.2 Rencana Tindakan
+**Desired state tervalidasi, pembagian tugas dan jadwal disepakati, riset dilaksanakan, hasil dipertukarkan, dan diskusi dilakukan. Keputusan karier final belum ditetapkan.**
 
-| Langkah | Tindakan | Evidence yang akan dikumpulkan | Status |
+### 9.2 Rencana Tindakan dan Status Pelaksanaan
+
+| Langkah | Tindakan | Evidence | Status |
 |---|---|---|---|
-| 1 | Menentukan pertanyaan prioritas tentang pilihan karier. | Daftar pertanyaan mengenai peluang kerja, kestabilan finansial, persyaratan kompetensi, dan makna pekerjaan. | Berdasarkan kebutuhan aktual teman; daftar final belum disusun. |
-| 2 | Mencari informasi lowongan dan persyaratan posisi. | Contoh lowongan dengan posisi, persyaratan, sumber, dan tanggal akses yang jelas. | Belum dilakukan. |
-| 3 | Mengumpulkan informasi gaji dan kondisi industri. | Kisaran gaji yang tersedia, konteks posisi, periode, dan keterbatasan data. | Belum dilakukan. |
-| 4 | Mengidentifikasi keterampilan yang dapat dialihkan. | Contoh posisi di bidang teknologi lain yang menggunakan keterampilan relevan, beserta persyaratannya. | Belum dilakukan. |
-| 5 | Membandingkan jalur karier. | Tabel perbandingan game development, software engineering, dan bidang lain berdasarkan kriteria yang sama. | Menunggu evidence. |
-| 6 | Mengonfirmasi format tindak lanjut dengan teman. | Respons teman mengenai cara meninjau hasil riset dan kebutuhan diskusi berikutnya. | Perlu dikonfirmasi. |
-| 7 | Mengevaluasi hasil riset bersama atau menyampaikan rangkuman untuk ditinjau. | Feedback mengenai apakah informasi yang terkumpul sudah membantu menjawab pertanyaan awal. | Belum dilakukan. |
-| 8 | Menentukan langkah eksplorasi berikutnya. | Keputusan sementara mengenai bidang yang ingin dicoba atau kompetensi yang ingin dipelajari. | Menunggu hasil riset dan evaluasi. |
+| 1 | Menentukan pertanyaan prioritas tentang pilihan karier. | Kebutuhan aktual teman mengenai peluang kerja, kestabilan finansial, kompetensi, dan makna pekerjaan. | Dilakukan |
+| 2 | Membagi ruang lingkup riset antara Erin dan teman. | Kesepakatan 5 Oktober 2026. | Disepakati |
+| 3 | Menetapkan kriteria perbandingan bersama. | Stabilitas finansial, prospek jangka panjang, pengembangan teknis, kreativitas, dan dampak pekerjaan. | Disepakati |
+| 4 | Menetapkan tenggat pengumpulan hasil riset. | Kesepakatan pengiriman ringkasan pada 9 Oktober 2026. | Disepakati |
+| 5 | Melakukan progress check. | Percakapan 8 Oktober mengenai perkembangan riset, sumber, dan keterbatasan data. | Dilaksanakan |
+| 6 | Mengumpulkan informasi industri game Indonesia. | Rangkuman riset Erin pada Lampiran 1. | Dilaksanakan |
+| 7 | Membandingkan game development dengan software engineering dan bidang teknologi lain. | Rangkuman riset teman pada Lampiran 2. | Dilaksanakan |
+| 8 | Bertukar hasil riset. | Percakapan 9 Oktober menunjukkan kedua pihak mengirim dan menerima ringkasan. | Dilaksanakan |
+| 9 | Mengonfirmasi jadwal diskusi lanjutan. | Konfirmasi 11 Oktober untuk diskusi 12 Oktober pukul 19.00. | Dilaksanakan |
+| 10 | Membahas hasil riset berdasarkan kriteria bersama. | Catatan diskusi 12 Oktober pada Lampiran 3. | Dilaksanakan |
+| 11 | Menentukan bidang yang tetap terbuka dan langkah eksplorasi berikutnya. | Kesepakatan dalam diskusi 12 Oktober. | Disepakati sebagai tindak lanjut |
+| 12 | Mencoba proyek kecil untuk mengevaluasi kecocokan teknis. | Belum ada evidence pelaksanaan proyek dalam dokumen ini. | Belum dilakukan / tindak lanjut |
 
 ### 9.3 Kriteria Keberhasilan
 
-Tindakan ini dapat dianggap berhasil jika:
+Tindakan ini dapat dianggap berhasil pada tahap komunikasi dan riset awal jika:
 
-1. Informasi diperoleh dari beberapa sumber yang dapat diperiksa.
-2. Konteks data, posisi pekerjaan, dan keterbatasan informasi dicatat.
+1. Informasi diperoleh dari sumber yang dapat diperiksa.
+2. Konteks data dan keterbatasan informasi dicatat.
 3. Perbandingan karier menggunakan kriteria yang konsisten.
 4. Informasi yang disusun menjawab kebutuhan yang disampaikan teman.
-5. Teman dapat memberikan feedback mengenai kegunaan informasi tersebut.
-6. Langkah eksplorasi berikutnya ditentukan tanpa memaksakan keputusan karier final.
+5. Pembagian tugas dan tenggat disepakati secara eksplisit.
+6. Hasil riset masing-masing pihak diselesaikan dan dipertukarkan.
+7. Diskusi lanjutan dilaksanakan sesuai jadwal yang disepakati.
+8. Diskusi menghasilkan pemahaman dan tindak lanjut yang realistis.
+9. Keputusan karier tidak dipaksakan berdasarkan evidence yang terbatas.
+
+Pada tahap ini, keberhasilan komunikasi dan pelaksanaan riset awal telah didukung evidence. Namun, keberhasilan jangka panjang dalam menentukan kecocokan karier belum dapat disimpulkan karena proyek eksplorasi berikutnya belum dilakukan.
 
 ## 10. Analisis Komunikasi
 
 | Elemen | Evidence dan analisis |
 |---|---|
 | **Person & character** | Saya menggunakan percakapan nyata mengenai game development dan masa depan karier. Saya tidak langsung menyamakan kebutuhan teman dengan kebutuhan pribadi, tetapi menggunakan pernyataan langsungnya untuk memahami prioritas target. |
-| **Objective & state** | Saya merumuskan current state, desired state, value, acceptable risk, dan evidence threshold. Pesan teman memberikan konfirmasi langsung mengenai kebutuhan informasi pasar kerja, kestabilan finansial, eksplorasi teknis, dan makna pekerjaan. |
-| **Repertoire, language & AI** | Saya menyusun feature–benefit–value–outcome chain yang menghubungkan riset industri dengan manfaat dan hasil keputusan karier yang diharapkan. AI digunakan untuk membantu struktur analisis, bukan sebagai sumber utama fakta industri. |
+| **Objective & state** | Saya merumuskan current state dan desired state berdasarkan pesan aktual yang menyebut kebutuhan informasi, prioritas finansial, eksplorasi teknis, dan makna pekerjaan. |
+| **Repertoire, language & AI** | Saya menyusun feature–benefit–value–outcome chain yang menghubungkan riset industri dengan manfaat dan outcome keputusan karier yang diharapkan. AI digunakan untuk membantu struktur analisis, bukan sebagai sumber utama fakta industri. |
 | **Response & adaptation** | Saya menyesuaikan pendekatan berdasarkan kebutuhan yang disampaikan teman. Fokus solusi diarahkan pada perbandingan beberapa jalur karier, bukan sekadar meyakinkan teman agar tetap mengejar game development. |
-| **Agreement/action** | Desired state telah divalidasi melalui pesan aktual. Namun, pembagian tugas, jadwal diskusi, dan pelaksanaan riset belum dikonfirmasi atau diselesaikan. |
-| **Relationship outcome** | Percakapan membantu memperjelas kebutuhan teman dan arah informasi yang relevan. Tahap berikutnya adalah memastikan format tindak lanjut serta mengevaluasi apakah hasil riset benar-benar membantu. |
+| **Agreement/action** | Pembagian tugas, kriteria riset, tenggat, dan jadwal diskusi disepakati secara eksplisit. Evidence lanjutan menunjukkan riset dilakukan, hasil dipertukarkan, dan diskusi terlaksana. |
+| **Relationship outcome** | Proses komunikasi menghasilkan pemahaman yang lebih konkret, pelaksanaan riset bersama, dan kesepakatan eksplorasi berikutnya. Keputusan karier tetap menjadi hak masing-masing dan belum ditetapkan secara final. |
+
+### 10.1 Perbaikan Berdasarkan Evaluasi LLM Ticket 1306
+
+Evaluasi awal Ticket 1306 memberikan skor 18 dan status PERLU REVISI. Masalah utamanya adalah belum adanya evidence eksplisit mengenai pembagian tugas riset dan jadwal diskusi lanjutan.
+
+Prioritas perbaikan dari evaluator adalah mengonfirmasi pembagian tugas dan jadwal secara langsung serta menyediakan evidence percakapan yang menunjukkan kesepakatan tersebut.
+
+Pada revisi ini, kekurangan tersebut ditindaklanjuti dengan evidence komunikasi 5–12 Oktober 2026.
+
+Evidence baru mencakup:
+- pembagian tugas spesifik pada 5 Oktober;
+- kriteria riset bersama;
+- tenggat pengumpulan hasil pada 9 Oktober;
+- progress check pada 8 Oktober;
+- pertukaran hasil riset pada 9 Oktober;
+- konfirmasi jadwal diskusi pada 11 Oktober;
+- diskusi hasil pada 12 Oktober;
+- kesepakatan untuk mempertahankan beberapa pilihan karier dan melakukan eksplorasi berikutnya.
+
+Dengan demikian, masalah utama yang disebutkan evaluator telah ditindaklanjuti melalui evidence yang relevan.
+
+Saya tidak mengklaim bahwa revisi ini otomatis menjamin skor penuh. Penilaian akhir tetap bergantung pada pemeriksaan evaluator terhadap evidence dan kesesuaian rubrik.
 
 ## 11. Penggunaan AI
 
-AI dapat digunakan untuk membantu mengelompokkan informasi lowongan, menyusun tabel perbandingan, memeriksa konsistensi kriteria, dan mengidentifikasi lompatan logika dalam feature–benefit–value–outcome chain.
+AI digunakan untuk membantu mengorganisasi analisis, menyusun struktur dokumen, mengembangkan tabel perbandingan, dan mengidentifikasi lompatan logika dalam feature–benefit–value–outcome chain.
 
-### Alat dan Peran AI
+### 11.1 Alat dan Peran AI
 
-ChatGPT digunakan untuk membantu menyusun struktur analisis, mengorganisasi pertanyaan riset, dan membuat perbandingan berdasarkan kriteria yang konsisten.
+ChatGPT digunakan untuk membantu:
+- menyusun struktur analisis current state dan desired state;
+- mengorganisasi pertanyaan riset;
+- membuat tabel perbandingan jalur karier;
+- mengidentifikasi risiko dan keterbatasan evidence;
+- menyusun dokumentasi agreement, action, response, dan adaptation;
+- memeriksa konsistensi antara evidence komunikasi dan kesimpulan.
 
-### Prompt atau Instruksi Penting
+### 11.2 Prompt atau Instruksi Penting
 
-Instruksi yang relevan adalah meminta bantuan menyusun tabel perbandingan jalur karier game development dan software engineering, menghubungkan fitur solusi dengan manfaat serta outcome, dan mengidentifikasi risiko dari kesimpulan yang belum didukung evidence.
+Instruksi yang relevan adalah meminta bantuan menyusun analisis komunikasi berbasis evidence, menghubungkan fitur solusi dengan manfaat serta outcome, mengidentifikasi risiko dari kesimpulan yang belum didukung data, dan memperbaiki dokumen berdasarkan hasil evaluasi.
 
-### Bagian Output yang Digunakan, Diubah, atau Ditolak
+### 11.3 Bagian Output yang Digunakan, Diubah, atau Ditolak
 
-Saran AI digunakan sebagai kerangka awal untuk menyusun analisis, mengidentifikasi kebutuhan yang telah disampaikan, dan merancang rencana riset.
+Saran AI digunakan sebagai kerangka awal untuk menyusun analisis, mengidentifikasi kebutuhan yang telah disampaikan, dan merancang dokumentasi tindakan.
 
-Isi akhirnya disesuaikan dengan pesan aktual teman dan status evidence yang tersedia. Saya tidak menggunakan dialog buatan sebagai pengganti percakapan nyata dan tidak mengklaim bahwa tindakan yang belum dilakukan telah selesai.
+Isi akhirnya disesuaikan dengan pesan aktual teman, kesepakatan yang telah dilakukan, hasil riset, dan status evidence.
 
-Saya juga tidak menganggap angka gaji, jumlah lowongan, atau klaim mengenai industri sebagai fakta sebelum memeriksa sumbernya.
+Saya tidak menggunakan dialog buatan sebagai pengganti percakapan nyata. Evidence agreement dan action ditulis berdasarkan percakapan yang telah disampaikan sebagai bukti pelaksanaan.
 
-### Pemeriksaan Accuracy, Privacy, dan Authority
+Saya juga tidak menganggap angka gaji, jumlah lowongan, atau klaim mengenai industri sebagai fakta sebelum memeriksa sumbernya. Data riset tetap perlu dibaca berdasarkan konteks dan keterbatasannya.
+
+### 11.4 Pemeriksaan Accuracy, Privacy, dan Authority
 
 - **Accuracy:** Setiap angka dan klaim faktual perlu ditelusuri ke sumber yang dapat diperiksa. AI tidak menjadi satu-satunya sumber data gaji atau kondisi industri.
-- **Privacy:** Identitas dan detail pribadi teman yang tidak diperlukan tidak dimasukkan dalam analisis.
+- **Privacy:** Identitas dan detail pribadi teman yang tidak diperlukan tidak dimasukkan dalam analisis. Teman disebut dengan istilah umum atau inisial.
 - **Authority:** AI berfungsi sebagai alat bantu analisis, bukan pengganti evidence aktual atau penentu keputusan karier.
 
-### Apa yang Tetap Saya Pelajari sebagai Manusia
+### 11.5 Apa yang Tetap Saya Pelajari sebagai Manusia
 
 Saya tetap bertanggung jawab untuk memahami kebutuhan target, memeriksa informasi, menilai kualitas evidence, dan menentukan keputusan yang sesuai dengan situasi pribadi.
 
@@ -342,31 +511,40 @@ AI dapat membantu mengorganisasi informasi, tetapi tidak menggantikan percakapan
 
 ### 12.1 Feedback yang Tersedia
 
-Evidence yang tersedia menunjukkan dua tahap komunikasi.
+Evidence yang tersedia menunjukkan beberapa tahap komunikasi.
 
 Percakapan awal memperlihatkan kekhawatiran mengenai industri kreatif, pasar kerja, dan masa depan setelah kuliah. Pesan lanjutan teman kemudian memperjelas kebutuhan yang sebelumnya masih umum.
 
 Teman menyatakan bahwa ia membutuhkan gambaran konkret mengenai peluang kerja, kisaran gaji, kestabilan studio, prospek jangka panjang, dan alternatif karier yang masih memberi ruang bagi kemampuan teknis serta pekerjaan yang bermakna.
 
-Feedback ini menjawab prioritas validasi desired state. Namun, belum ada hasil riset atau evaluasi lanjutan yang menunjukkan apakah solusi informasi yang direncanakan benar-benar memenuhi kebutuhannya.
+Pada 5 Oktober, teman menyetujui pembagian tugas riset. Pada 8 Oktober, kami membahas perkembangan dan pentingnya mencatat sumber serta keterbatasan data.
+
+Pada 9 Oktober, kedua pihak menyelesaikan dan bertukar ringkasan riset. Pada 12 Oktober, hasilnya dibahas bersama.
+
+Feedback dan kesepakatan tersebut menunjukkan bahwa komunikasi menghasilkan respons yang dapat ditindaklanjuti. Namun, belum ada evidence bahwa eksplorasi proyek kecil yang disepakati telah dilakukan atau bahwa keputusan karier final telah dibuat.
 
 ### 12.2 Adaptation/Replay
 
-Pada tindak lanjut berikutnya, saya akan menyusun informasi berdasarkan pertanyaan yang sudah disampaikan teman, kemudian mengonfirmasi apakah informasi tersebut sudah cukup relevan untuk membantu pertimbangannya.
+Pada awalnya, kekhawatiran mengenai masa depan karier masih bersifat umum. Setelah teman menjelaskan prioritasnya, saya menyesuaikan pendekatan menjadi riset terstruktur.
 
-Saya juga perlu memastikan format tindak lanjut yang diinginkan teman. Saya tidak akan menganggap bahwa ia bersedia mengerjakan riset bersama atau mengikuti jadwal tertentu sebelum hal tersebut disepakati secara langsung.
+Pembagian tugas dibuat berdasarkan kebutuhan yang berbeda:
+- saya meneliti kondisi industri, peluang kerja programmer, kompensasi, dan keberlanjutan studio;
+- teman membandingkan jalur karier, kompetensi, dan ruang eksplorasi teknis serta kreativitas.
 
-Jika hasil riset belum menjawab pertanyaan tertentu, saya akan mencatat bagian yang masih kurang dan menentukan apakah diperlukan sumber tambahan.
+Progress check digunakan untuk memeriksa perkembangan. Hasil riset kemudian dipertukarkan dan dibahas berdasarkan kriteria yang sama.
+
+Diskusi menghasilkan kesepakatan untuk tidak langsung menetapkan game development sebagai pilihan utama, tetapi mempertahankannya sebagai bidang eksplorasi bersama software engineering dan bidang teknologi lain.
 
 ### 12.3 Next Practice
 
-Tindakan berikutnya adalah mengumpulkan informasi mengenai lowongan game development dan software engineering di Indonesia, serta mengeksplorasi bidang teknologi lain yang menggunakan keterampilan terkait.
+Tindakan berikutnya adalah:
+1. Mempelajari lebih lanjut aspek teknis game development, terutama gameplay programming dan game engine.
+2. Membandingkan keterampilan yang dapat digunakan lintas bidang teknologi.
+3. Menentukan proyek kecil yang dapat memberikan gambaran langsung mengenai jenis pekerjaan yang paling menarik.
+4. Mengevaluasi pengalaman proyek berdasarkan minat, tantangan teknis, kreativitas, dan kemampuan yang berkembang.
+5. Menjaga beberapa pilihan karier tetap terbuka sambil memperoleh pengalaman langsung.
 
-Saya akan mencatat posisi, persyaratan, sumber, tanggal akses, dan kisaran gaji jika tersedia. Informasi tersebut akan dibandingkan berdasarkan kestabilan finansial, prospek jangka panjang, pengembangan kemampuan teknis, kreativitas, dan makna pekerjaan.
-
-Setelah memperoleh gambaran awal, saya akan meminta feedback teman untuk mengevaluasi apakah informasi tersebut menjawab kebutuhan yang telah disampaikan. Hasil evaluasi dapat digunakan untuk menentukan pertanyaan berikutnya atau memilih langkah eksplorasi yang lebih spesifik.
-
-Riset dan evaluasi tersebut belum selesai, sehingga hasilnya tidak saya klaim sebagai evidence yang sudah tersedia.
+Proyek kecil tersebut merupakan tindak lanjut yang disepakati, bukan evidence pelaksanaan yang sudah tersedia dalam dokumen ini.
 
 ## 13. Refleksi
 
@@ -376,7 +554,13 @@ Saya juga belajar bahwa desired state perlu dirumuskan berdasarkan kebutuhan tar
 
 Dengan demikian, solusi yang sesuai bukan langsung menentukan apakah game development layak dijadikan karier utama. Saya perlu membantu menyediakan gambaran yang realistis agar teman dapat mengevaluasi pilihannya sendiri.
 
-Langkah berikutnya adalah mengumpulkan evidence industri, memastikan format tindak lanjut, dan mengevaluasi apakah informasi yang diperoleh benar-benar membantu. Tujuan saya bukan menghilangkan seluruh ketidakpastian, melainkan membantu membuat keputusan yang lebih terarah berdasarkan informasi yang dapat diperiksa.
+Saya belajar bahwa komunikasi yang efektif perlu bergerak dari pemahaman menuju agreement dan action. Memahami kebutuhan saja belum cukup jika belum ada langkah pelaksanaan yang konkret. Pembagian tugas, kriteria riset, tenggat, dan jadwal diskusi membantu mengubah kebutuhan yang abstrak menjadi tindakan yang dapat diperiksa.
+
+Progress check juga menjadi bagian penting karena kesepakatan tidak selalu berjalan otomatis. Dengan memeriksa perkembangan dan keterbatasan sumber, kami dapat menjaga agar hasil riset tidak hanya selesai, tetapi juga lebih bertanggung jawab dalam penggunaannya.
+
+Hasil diskusi menunjukkan bahwa riset tidak harus menghasilkan satu keputusan final. Kami dapat memperoleh pemahaman yang lebih baik sekaligus mempertahankan beberapa pilihan karier untuk dieksplorasi.
+
+Langkah berikutnya adalah memperoleh pengalaman langsung melalui proyek kecil. Dengan demikian, keputusan selanjutnya dapat didasarkan pada gabungan informasi industri, keterampilan yang dibutuhkan, dan pengalaman mengerjakan sesuatu secara nyata.
 
 ## 14. Self-assessment
 
@@ -385,14 +569,14 @@ Langkah berikutnya adalah mengumpulkan evidence industri, memastikan format tind
 | Person & Character | 4 | Saya menggunakan percakapan nyata dan membedakan kebutuhan teman dari asumsi pribadi. |
 | Objective & State | 4 | Saya merumuskan current state dan desired state berdasarkan pesan aktual yang menyebut kebutuhan informasi, prioritas finansial, eksplorasi teknis, dan makna pekerjaan. |
 | Repertoire, Language & AI | 4 | Saya menyusun feature–benefit–value–outcome chain serta menjelaskan keterbatasan solusi dan peran AI. |
-| Response & Adaptation | 4 | Saya menyesuaikan pendekatan berdasarkan kebutuhan yang disampaikan teman dan mengarahkan solusi pada perbandingan beberapa jalur karier. |
-| Agreement, Action & Relationship | 4 | Saya membedakan validasi kebutuhan yang sudah terjadi dari pembagian tugas, jadwal diskusi, dan riset yang masih perlu ditindaklanjuti. |
+| Response & Adaptation | 4 | Saya menyesuaikan pendekatan berdasarkan kebutuhan teman, melakukan progress check, dan menggunakan hasil riset untuk diskusi. |
+| Agreement, Action & Relationship | 4 | Saya mendokumentasikan pembagian tugas, kriteria riset, tenggat, pertukaran hasil, jadwal diskusi, dan kesepakatan tindak lanjut berdasarkan evidence komunikasi. |
 
-**Total: 20/20, self-assessment**
+**Total: 20/20 — self-assessment**
 
-Skor ini merupakan penilaian mandiri berdasarkan analisis dan evidence komunikasi yang tersedia. Validasi desired state telah diperkuat melalui pesan aktual teman.
+Skor ini merupakan penilaian mandiri berdasarkan analisis dan evidence komunikasi yang tersedia.
 
-Namun, riset industri, penetapan rincian tindak lanjut, dan evaluasi hasil solusi masih menjadi pekerjaan berikutnya. Skor ini bukan jaminan nilai akhir dari pengajar.
+Validasi desired state telah diperkuat melalui pesan aktual teman. Agreement dan action juga telah didokumentasikan melalui percakapan 5–12 Oktober 2026 serta hasil riset dan catatan diskusi.
 
 ## 15. Kesimpulan
 
@@ -400,13 +584,17 @@ Komunikasi mengenai masa depan karier tidak cukup hanya dengan memberikan dorong
 
 Pesan lanjutan teman mengonfirmasi bahwa ia membutuhkan informasi konkret untuk membandingkan game development, software engineering, dan bidang teknologi lain. Prioritasnya mencakup kestabilan finansial, prospek jangka panjang, pengembangan kemampuan teknis, kreativitas, dan pekerjaan yang bermakna.
 
-Dengan demikian, validasi desired state sudah memiliki evidence aktual. Tahap berikutnya adalah mengumpulkan data yang dapat diperiksa, mengonfirmasi rincian tindak lanjut, dan mengevaluasi apakah informasi yang diperoleh menjawab kebutuhan teman.
+Kebutuhan tersebut kemudian diterjemahkan menjadi kesepakatan riset. Pada 5 Oktober, kami menetapkan pembagian tugas, kriteria perbandingan, tenggat, dan jadwal diskusi. Progress check dilakukan pada 8 Oktober, hasil riset dipertukarkan pada 9 Oktober, jadwal diskusi dikonfirmasi pada 11 Oktober, dan diskusi dilaksanakan pada 12 Oktober.
+
+Hasil riset dan diskusi membantu kami melihat bahwa game development tetap menarik dari sisi kreativitas dan tantangan teknis, sedangkan software engineering memiliki cakupan pekerjaan yang lebih luas. Kami sepakat menjaga keduanya sebagai pilihan yang terbuka dan melanjutkan eksplorasi melalui proyek kecil.
+
+Dengan demikian, revisi ini telah menindaklanjuti kekurangan utama pada LLM Ticket 1306, yaitu evidence eksplisit mengenai pembagian tugas dan jadwal diskusi. Evidence baru menunjukkan bahwa agreement telah disepakati dan dilaksanakan, bukan hanya direncanakan.
 
 Tujuan saya bukan menentukan pilihan karier untuk teman, melainkan membantu menyediakan dasar pertimbangan yang realistis agar ia dapat mengevaluasi pilihan sesuai minat, kebutuhan finansial, dan nilai pribadinya.
 
 ::: {.assessor-only}
 
-### Assessment dosen
+### Assessment Dosen
 
 **Skor:** — / 20
 
@@ -417,3 +605,175 @@ Tujuan saya bukan menentukan pilihan karier untuk teman, melainkan membantu meny
 **Keputusan:** Belum dinilai / Perlu revisi / Tercapai
 
 :::
+
+# Lampiran 1. Rangkuman Riset Erin
+
+**Topik:** Prospek industri game Indonesia dan peluang kerja bagi programmer  
+**Tanggal:** 9 Oktober 2026  
+**Tujuan:** Menilai peluang karier di bidang game development, terutama dari sisi kondisi industri, kebutuhan tenaga kerja, kompensasi, dan keberlanjutan studio.
+
+## 1. Kondisi Industri Game Indonesia
+
+Industri game Indonesia memiliki potensi pasar yang cukup besar. Dalam Laporan Kinerja 2025, Kementerian Komunikasi dan Digital mengutip proyeksi Newzoo bahwa nilai ekonomi industri game Indonesia pada 2025 mencapai sekitar Rp32,7 triliun. Indonesia juga disebut sebagai salah satu pasar game terbesar di Asia Tenggara.
+
+Pemerintah turut mendukung pengembangan industri melalui program Indonesia Game Developer Exchange (IGDX). Program ini mempertemukan pengembang game lokal dengan publisher dan investor, sekaligus membuka peluang pengembangan jaringan bisnis dan kerja sama internasional.
+
+Namun, besarnya pasar tidak otomatis menunjukkan bahwa studio lokal memperoleh bagian pendapatan yang sama besar. Pengembang lokal masih perlu bersaing dalam aspek kualitas produk, pendanaan, pemasaran, dan distribusi.
+
+## 2. Peluang Kerja bagi Programmer
+
+Game development memiliki beberapa jenis pekerjaan teknis, antara lain:
+
+- **Gameplay Programmer:** mengembangkan mekanisme permainan, interaksi, dan sistem karakter.
+- **Game Engine Programmer:** mengembangkan atau mengoptimalkan sistem dasar yang digunakan untuk menjalankan game.
+- **AI Programmer:** mengembangkan perilaku karakter non-pemain dan sistem pengambilan keputusan dalam game.
+- **Graphics Programmer:** mengembangkan sistem visual, rendering, dan shader.
+- **Backend Programmer:** mengembangkan sistem server, penyimpanan data, dan fitur daring.
+
+Pekerjaan tersebut membutuhkan kemampuan pemrograman, pemahaman struktur data dan algoritma, debugging, serta kemampuan bekerja sama dengan anggota tim dari bidang desain dan seni.
+
+Beberapa teknologi yang relevan untuk dipelajari adalah C#, C++, Unity, dan Unreal Engine. Kebutuhan keterampilan dapat berbeda tergantung posisi dan studio yang membuka lowongan.
+
+## 3. Gambaran Kompensasi
+
+Data Indeed yang diperbarui pada 21 Juni 2026 mencatat rata-rata gaji pokok Game Developer di Indonesia sekitar Rp2,9 juta per bulan. Akan tetapi, angka tersebut hanya didasarkan pada empat laporan gaji sehingga belum cukup kuat untuk menggambarkan keseluruhan kondisi pasar kerja.
+
+Paylab memberikan gambaran yang berbeda, dengan sekitar 80% responden pada posisi Game Developer berada dalam rentang penghasilan bruto Rp2,85 juta hingga Rp9,32 juta per bulan. Perbedaan ini menunjukkan bahwa angka gaji perlu dibaca dengan memperhatikan jumlah responden, pengalaman, lokasi, dan metode pengumpulan data.
+
+Dengan demikian, saya tidak menggunakan satu angka sebagai patokan pasti untuk menentukan prospek finansial karier game development.
+
+## 4. Keberlanjutan Studio dan Risiko Karier
+
+Keberlanjutan studio dipengaruhi oleh beberapa faktor, seperti kemampuan memperoleh pendanaan, keberhasilan produk, kerja sama dengan publisher, distribusi, dan pengelolaan biaya pengembangan.
+
+Pertumbuhan pasar game dapat membuka peluang bagi studio lokal, tetapi tidak menjamin setiap studio mampu bertahan dalam jangka panjang. Karena itu, calon pekerja perlu mempertimbangkan portofolio studio, proyek yang pernah dirilis, model bisnis, dan kondisi lowongan yang tersedia.
+
+Salah satu cara mengurangi risiko adalah mengembangkan keterampilan yang dapat digunakan di bidang lain, seperti software engineering, pengembangan aplikasi, dan sistem backend.
+
+## 5. Kesimpulan Sementara
+
+Game development menawarkan ruang untuk menggabungkan kemampuan teknis dan kreativitas. Namun, prospek kariernya masih perlu dipertimbangkan bersama faktor kestabilan pekerjaan dan kondisi studio.
+
+Menurut saya, game development tetap menarik untuk dieksplorasi, terutama pada sisi teknis seperti gameplay programming, game engine, dan optimasi. Namun, saya belum bisa menyimpulkan bahwa bidang ini merupakan pilihan karier yang paling sesuai sebelum membandingkannya dengan bidang teknologi lain.
+
+# Lampiran 2. Rangkuman Riset Teman
+
+**Topik:** Perbandingan game development dengan software engineering dan bidang teknologi lainnya  
+**Tanggal:** 9 Oktober 2026  
+**Tujuan:** Mengidentifikasi pilihan karier yang memiliki ruang untuk pengembangan teknis, kreativitas, stabilitas, dan pekerjaan yang bermakna.
+
+## 1. Game Development
+
+Game development menggabungkan pemrograman, desain, seni, dan pengembangan pengalaman pengguna. Beberapa bidang teknis yang dapat dieksplorasi meliputi:
+
+- Gameplay programming.
+- Game engine dan sistem simulasi.
+- Graphics programming.
+- Physics dan collision system.
+- Optimasi performa.
+
+Bidang ini cocok untuk orang yang tertarik membangun sistem interaktif dan menyelesaikan permasalahan teknis yang berkaitan dengan pengalaman bermain. Namun, proses pengembangan game membutuhkan kolaborasi lintas bidang dan dapat dipengaruhi oleh kondisi proyek serta kemampuan finansial studio.
+
+## 2. Software Engineering
+
+Software engineering memiliki cakupan yang lebih luas daripada pengembangan game. Pekerjaannya mencakup pengembangan aplikasi, sistem informasi, layanan berbasis web, aplikasi seluler, dan infrastruktur perangkat lunak.
+
+Beberapa spesialisasi yang dapat dipertimbangkan:
+
+- **Backend Development:** mengembangkan logika aplikasi, API, dan pengelolaan data.
+- **Frontend Development:** membangun antarmuka dan interaksi pengguna.
+- **Mobile Development:** mengembangkan aplikasi untuk perangkat seluler.
+- **Systems Engineering:** merancang dan mengembangkan sistem perangkat lunak yang kompleks.
+- **DevOps:** membantu proses pengembangan, pengujian, dan penerapan perangkat lunak.
+
+Keterampilan pemrograman, algoritma, struktur data, pengujian, dan pemahaman arsitektur perangkat lunak dapat digunakan pada berbagai jenis proyek. Hal ini membuat pilihan pekerjaan software engineering lebih beragam, meskipun kondisi setiap perusahaan tetap perlu diperiksa.
+
+## 3. Bidang Teknologi Lainnya
+
+Selain game development dan software engineering, terdapat beberapa bidang lain yang memiliki ruang eksplorasi teknis.
+
+| Bidang | Fokus teknis | Potensi eksplorasi |
+|---|---|---|
+| Data Science | Pengolahan dan analisis data | Menemukan pola dan menghasilkan informasi dari data |
+| Artificial Intelligence | Model dan sistem cerdas | Mengembangkan sistem yang dapat membantu proses pengambilan keputusan |
+| Geographic Information System (GIS) | Data dan informasi geografis | Pemetaan, analisis wilayah, dan pengolahan data spasial |
+| Cybersecurity | Keamanan sistem dan informasi | Mengidentifikasi serta mengurangi risiko keamanan |
+| Robotics dan IoT | Integrasi perangkat keras dan perangkat lunak | Membuat sistem yang berinteraksi dengan lingkungan fisik |
+
+Bidang-bidang tersebut memiliki kebutuhan keterampilan yang berbeda. Karena itu, pemilihan bidang sebaiknya mempertimbangkan minat terhadap jenis permasalahan yang ingin diselesaikan, bukan hanya tren teknologi.
+
+## 4. Perbandingan Berdasarkan Kriteria
+
+| Kriteria | Game Development | Software Engineering |
+|---|---|---|
+| Stabilitas pilihan pekerjaan | Bergantung pada kondisi studio dan proyek | Pilihan sektor dan jenis perusahaan lebih beragam |
+| Ruang kreativitas | Tinggi, terutama pada mekanisme dan pengalaman bermain | Bervariasi tergantung produk dan kebutuhan pengguna |
+| Eksplorasi teknis | Engine, physics, rendering, optimasi | Arsitektur sistem, backend, aplikasi, dan infrastruktur |
+| Keterampilan yang dapat dialihkan | Pemrograman, debugging, algoritma, kolaborasi | Pemrograman, debugging, algoritma, arsitektur sistem |
+| Dampak pekerjaan | Bergantung pada tujuan dan audiens produk | Bergantung pada masalah yang diselesaikan |
+
+## 5. Kesimpulan Sementara
+
+Game development memiliki daya tarik dari sisi kreativitas dan tantangan teknis. Namun, software engineering menawarkan cakupan pekerjaan yang lebih luas dan memungkinkan keterampilan yang sama digunakan pada berbagai industri.
+
+Menurut saya, keduanya masih layak dipertimbangkan. Game development tidak harus langsung dijadikan pilihan karier utama. Bidang ini juga dapat dieksplorasi melalui proyek pribadi sambil mengembangkan kemampuan software engineering.
+
+# Lampiran 3. Catatan Diskusi Hasil Riset
+
+**Tanggal:** Senin, 12 Oktober 2026  
+**Topik:** Perbandingan prospek game development dan bidang teknologi lainnya  
+**Peserta:** Erin dan teman
+
+## 1. Pokok Pembahasan
+
+Kami membandingkan hasil riset berdasarkan beberapa pertimbangan yang sebelumnya telah disepakati, yaitu stabilitas finansial, prospek karier jangka panjang, pengembangan kemampuan teknis, kreativitas, dan dampak pekerjaan.
+
+Dari hasil riset Erin, kami melihat bahwa industri game Indonesia memiliki pasar yang besar dan memperoleh dukungan melalui program pengembangan ekosistem seperti IGDX. Namun, pertumbuhan pasar belum cukup untuk memastikan kestabilan setiap studio maupun menjamin ketersediaan pekerjaan bagi seluruh calon programmer.
+
+Dari hasil riset teman, kami melihat bahwa software engineering memiliki cakupan pekerjaan yang lebih luas. Keterampilan pemrograman dapat diterapkan pada berbagai jenis produk dan industri, sehingga memberikan alternatif karier yang lebih beragam.
+
+## 2. Hasil Perbandingan
+
+| Pertimbangan | Hasil diskusi |
+|---|---|
+| Stabilitas finansial | Software engineering memiliki pilihan sektor pekerjaan yang lebih beragam. |
+| Prospek jangka panjang | Keduanya masih memiliki ruang pengembangan, tetapi bergantung pada kebutuhan industri dan kemampuan individu. |
+| Pengembangan teknis | Game development menarik dari sisi engine, physics, dan optimasi. Software engineering menawarkan eksplorasi arsitektur sistem dan pengembangan aplikasi. |
+| Kreativitas | Game development memiliki hubungan yang kuat dengan desain pengalaman interaktif. |
+| Dampak pekerjaan | Keduanya dapat menghasilkan manfaat, bergantung pada produk dan masalah yang ingin diselesaikan. |
+
+## 3. Kesepakatan dan Tindak Lanjut
+
+Berdasarkan hasil pembahasan, kami sepakat untuk tidak langsung menetapkan game development sebagai pilihan karier utama. Kami akan tetap mempertimbangkannya sebagai salah satu bidang yang ingin dieksplorasi, sambil mempelajari kemungkinan karier di software engineering dan bidang teknologi lainnya.
+
+Sebagai tindak lanjut, kami menyepakati beberapa hal:
+
+1. Mempertahankan game development sebagai salah satu bidang eksplorasi.
+2. Mempelajari lebih lanjut aspek teknis game development, terutama gameplay programming dan game engine.
+3. Membandingkan keterampilan yang dapat digunakan lintas bidang teknologi.
+4. Mencoba proyek kecil untuk memperoleh gambaran langsung mengenai jenis pekerjaan yang paling menarik.
+
+## 4. Kesimpulan Diskusi
+
+Diskusi ini membantu kami melihat pilihan karier secara lebih konkret. Kami belum menetapkan satu bidang sebagai keputusan akhir karena masih perlu memperoleh pengalaman langsung melalui proyek kecil.
+
+Untuk sementara, kami sepakat menjaga game development dan software engineering sebagai dua pilihan yang sama-sama terbuka. Keputusan berikutnya akan dipertimbangkan berdasarkan hasil eksplorasi dan pengalaman mengerjakan proyek.
+
+# Lampiran 4. Daftar Sumber Riset
+
+1. **Kementerian Komunikasi dan Digital, Laporan Kinerja 2025**, bagian Industri Gim. Sumber ini memuat gambaran pasar game Indonesia dan program IGDX.  
+   Situs: eppid.komdigi.go.id
+
+2. **Agate, The State of Indonesia’s Game Industry White Paper (25 September 2025).** Berguna untuk memperdalam kondisi ekosistem, tantangan studio, dan peluang pasar.  
+   Sumber: Agate
+
+3. **Indeed, Gaji Game Developer di Indonesia**, data diperbarui 21 Juni 2026. Perlu dicatat bahwa data yang ditampilkan hanya berdasarkan empat laporan gaji.  
+   Sumber: Indeed
+
+4. **Paylab, Salary for Game Developer in Indonesia.** Menyediakan distribusi gaji berdasarkan survei responden.  
+   Sumber: Paylab Indonesia
+
+5. **Komdigi, Indeks Masyarakat Digital Indonesia 2025**, bagian kebutuhan keterampilan digital. Digunakan sebagai konteks tambahan untuk membahas keterampilan teknologi lintas industri.
+
+**Catatan batas sumber:** Rangkuman riset ini merupakan bahan pertimbangan awal. Angka gaji dan gambaran industri tidak digunakan sebagai jaminan kondisi pasar kerja atau kepastian prospek karier. Setiap sumber perlu dibaca dengan memperhatikan periode, cakupan, metode pengumpulan data, dan keterbatasannya.
+
