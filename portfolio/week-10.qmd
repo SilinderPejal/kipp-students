@@ -37,6 +37,8 @@ Aku sudah mengikuti berbagai game jam, membuat banyak Game Design Document (GDD)
 
 Salah satu contoh konkretnya adalah *Garis Tepi*. Dalam proses pengembangannya, aku menemukan bahwa script untuk neutral ending belum disertakan dalam implementasi game. Aku kemudian memperbaiki masalah tersebut dengan menyertakan script yang sebelumnya terlewat. Setelah perbaikan dilakukan, alur neutral ending berhasil diuji.
 
+Selain perbaikan neutral ending, aku juga mengerjakan perbaikan navigasi kembali ke main menu, reset game state, serta implementasi fitur save and load. Seluruh perubahan tersebut dicatat dalam changelog pembaruan versi 1.1 tanggal 11 November 2026.
+
 Proyek: [Garis Tepi di itch.io](https://silinderpejal.itch.io/garis-tepi)
 
 Pengalaman tersebut menunjukkan bahwa aku sudah mengambil tindakan nyata dalam pengembangan game. Aku tidak memulai dari nol karena sudah memiliki pengalaman merancang, mengembangkan, dan menguji game.
@@ -148,6 +150,7 @@ Evidence yang dapat digunakan untuk mengevaluasi tindakan ini meliputi:
 - Rencana pengembangan dan jadwal pengerjaan.
 - Catatan evaluasi mengenai perkembangan keterampilan dan kualitas portofolio.
 - Ringkasan percakapan dan kesepakatan review awal dengan dua teman, termasuk scope, owner, deadline, evidence, dan review point.
+- Changelog Garis Tepi versi 1.1 yang mencatat bug fixes, penambahan fitur, dan hasil pengujian.
 
 Aku akan membedakan evidence yang sudah tersedia dari hasil yang masih direncanakan. Game yang sudah dapat dimainkan dan tindakan perbaikan pada *Garis Tepi* merupakan pengalaman yang telah dilakukan. Pemilihan proyek prioritas berikutnya dan rencana pengembangannya belum dianggap selesai sebelum benar-benar dikerjakan.
 
@@ -181,32 +184,206 @@ Hasil review akan digunakan untuk menyesuaikan prioritas berikutnya, bukan sekad
 
 Aku sudah memiliki pengalaman mengikuti berbagai game jam, membuat banyak GDD, dan menghasilkan game yang dapat dimainkan. Pengalaman ini menunjukkan bahwa aku telah melewati tahap awal dalam proses pengembangan game.
 
-Salah satu tindakan konkret yang sudah dilakukan adalah memperbaiki bug pada *Garis Tepi*. Bug yang ditemukan adalah script untuk neutral ending yang belum disertakan dalam implementasi game.
+Salah satu tindakan konkret yang sudah dilakukan adalah mengembangkan dan memperbaiki game *Garis Tepi*. Dalam pembaruan versi 1.1, aku mengerjakan seluruh perubahan yang tercantum dalam changelog, yaitu:
 
-Aku menyertakan script yang sebelumnya terlewat dan kemudian menguji alur neutral ending. Pengujian tersebut berhasil. Dengan demikian, tindakan ini mencakup identifikasi masalah, perbaikan implementasi, dan pemeriksaan fungsi setelah perbaikan.
+1. Menambahkan script neutral ending yang sebelumnya terlewat.
+2. Memperbaiki navigasi kembali ke main menu.
+3. Memperbaiki reset game state.
+4. Mengimplementasikan save system.
+5. Mengimplementasikan load system.
+
+Setelah masing-masing perubahan dilakukan, aku menguji fitur terkait untuk memastikan fungsi yang dituju dapat berjalan sebagaimana mestinya.
 
 Proyek: [Garis Tepi di itch.io](https://silinderpejal.itch.io/garis-tepi)
 
 ### 5.2 Daftar Bug dan Hasil Perbaikan
 
-| Proyek | Bug yang Ditemukan | Tindakan Perbaikan | Hasil |
+| Proyek | Bug atau Kebutuhan | Tindakan Perbaikan | Hasil |
 |---|---|---|---|
-| Garis Tepi | Script untuk neutral ending belum disertakan dalam implementasi game. | Menyertakan script neutral ending yang sebelumnya terlewat. | Perbaikan dilakukan. |
-| Garis Tepi | Alur neutral ending perlu diperiksa setelah perbaikan. | Menguji alur neutral ending setelah script disertakan. | Berhasil diuji. |
+| Garis Tepi | Script untuk neutral ending belum disertakan dalam implementasi game | Menambahkan script neutral ending yang sebelumnya terlewat dan memastikan alur dapat mengakses kondisi neutral ending | Neutral ending berhasil diimplementasikan dan alurnya berhasil diuji |
+| Garis Tepi | Navigasi kembali ke main menu belum berjalan sebagaimana mestinya | Memperbaiki navigasi agar pemain dapat kembali ke main menu tanpa harus memulai ulang aplikasi | Navigasi berhasil diperbaiki dan diuji |
+| Garis Tepi | State sesi sebelumnya berpotensi terbawa ketika pemain memulai permainan baru | Memperbaiki proses reset game state dan memastikan sesi baru dimulai dengan kondisi yang sesuai | Reset game state berhasil diperbaiki dan diuji |
+| Garis Tepi | Progres permainan belum dapat disimpan | Menambahkan mekanisme penyimpanan progres dan menghubungkannya dengan state permainan | Save system berhasil diimplementasikan dan diuji |
+| Garis Tepi | Progres permainan belum dapat dimuat kembali | Menambahkan mekanisme untuk memuat data permainan yang sebelumnya disimpan dan memulihkan progres | Load system berhasil diimplementasikan dan diuji |
 
-Catatan ini mendokumentasikan masalah konkret dan tindakan yang sudah dilakukan. Hasil pengujian dicantumkan berdasarkan pengerjaan yang telah dilakukan, bukan berdasarkan asumsi bahwa semua bug dalam game sudah selesai.
+Daftar tersebut mendokumentasikan masalah dan kebutuhan yang ditangani, tindakan yang dilakukan, serta hasil pengujian masing-masing fitur.
 
-### 5.3 Batasan Bukti Teknis
+### 5.3 Changelog Garis Tepi Versi 1.1
 
-Source code dan detail implementasi tidak dilampirkan karena merupakan bagian dari privasi tim pengembangan. Halaman itch.io menjadi referensi publik untuk proyek *Garis Tepi*, tetapi tidak membuktikan secara langsung perubahan script atau hasil pengujian.
+Berikut merupakan dokumentasi changelog pembaruan versi 1.1 yang menjadi bukti teknis atas perubahan yang aku kerjakan.
 
-Daftar bug dalam portofolio ini mendokumentasikan masalah, tindakan perbaikan, dan hasil pengujian yang telah dilakukan. Namun, verifikasi eksternal terhadap perubahan teknis masih terbatas karena artefak implementasi tidak dapat dibagikan.
+#### Changelog - Garis Tepi
 
-Jika diizinkan oleh tim, bukti tambahan yang dapat digunakan adalah changelog yang telah disanitasi, catatan hasil pengujian, atau dokumentasi sebelum dan sesudah perbaikan yang tidak membuka source code privat.
+**Proyek:** Garis Tepi  
+**Platform:** itch.io  
+**Developer:** Tim Pengembang Garis Tepi  
+**Versi:** 1.1  
+**Tanggal pembaruan:** 11 November 2026
 
-### 5.4 Adaptasi Setelah Tindakan
+### 5.3.1 Bug Fixes
+
+#### 5.3.1.1 Penambahan Neutral Ending
+
+**Masalah:**
+
+Script untuk neutral ending sebelumnya belum disertakan dalam implementasi game. Akibatnya, alur penyelesaian yang seharusnya mengarah ke neutral ending belum dapat dijalankan sebagaimana mestinya.
+
+**Perbaikan:**
+
+- Menambahkan script neutral ending yang sebelumnya terlewat.
+- Memastikan alur permainan dapat mengakses kondisi neutral ending.
+- Melakukan pengujian terhadap alur neutral ending setelah perbaikan.
+
+**Hasil:**
+
+Neutral ending berhasil diimplementasikan dan alurnya berhasil diuji.
+
+#### 5.3.1.2 Perbaikan Navigasi Kembali ke Main Menu
+
+**Masalah:**
+
+Navigasi untuk kembali ke main menu sebelumnya belum berjalan sebagaimana mestinya ketika pemain menyelesaikan atau meninggalkan permainan.
+
+**Perbaikan:**
+
+- Memperbaiki navigasi agar pemain dapat kembali ke main menu.
+- Memastikan perpindahan dari permainan menuju main menu dapat dilakukan tanpa harus memulai ulang aplikasi.
+
+**Hasil:**
+
+Navigasi kembali ke main menu telah berhasil diperbaiki dan diuji. Pemain dapat kembali ke main menu melalui navigasi yang tersedia tanpa harus memulai ulang aplikasi.
+
+#### 5.3.1.3 Perbaikan Reset Game State
+
+**Masalah:**
+
+State permainan perlu diatur ulang ketika pemain memulai permainan baru. Tanpa reset yang sesuai, data dari sesi sebelumnya berpotensi terbawa ke sesi berikutnya.
+
+**Perbaikan:**
+
+- Memperbaiki proses reset game state.
+- Memastikan sesi permainan baru dimulai dengan kondisi yang sesuai.
+- Memisahkan state permainan baru dari state sesi sebelumnya.
+
+**Hasil:**
+
+Reset game state telah berhasil diperbaiki dan diuji. Pemain dapat memulai permainan baru dengan kondisi awal yang sesuai tanpa membawa state yang tidak seharusnya dari sesi sebelumnya.
+
+### 5.3.2 Penambahan Fitur
+
+#### 5.3.2.1 Save and Load
+
+**Tujuan:**
+
+Memberikan kemampuan kepada pemain untuk menyimpan progres permainan dan melanjutkannya kembali pada sesi berikutnya.
+
+**Implementasi:**
+
+- Menambahkan mekanisme penyimpanan progres permainan.
+- Menambahkan mekanisme untuk memuat data permainan yang sebelumnya disimpan.
+- Menghubungkan data hasil penyimpanan dengan state permainan agar progres dapat dipulihkan.
+
+**Hasil:**
+
+Fitur save dan load telah berhasil diimplementasikan dan diuji. Pemain dapat menyimpan progres permainan dan memuat kembali data yang telah disimpan untuk melanjutkan permainan.
+
+### 5.3.3 Ringkasan Perubahan
+
+| Kategori | Perubahan | Status |
+|---|---|---|
+| Bug Fix | Penambahan script neutral ending | Selesai dan berhasil diuji |
+| Bug Fix | Perbaikan navigasi kembali ke main menu | Selesai dan berhasil diuji |
+| Bug Fix | Perbaikan reset game state | Selesai dan berhasil diuji |
+| Feature | Penambahan save system | Selesai dan berhasil diuji |
+| Feature | Penambahan load system | Selesai dan berhasil diuji |
+
+### 5.3.4 Catatan Pengujian
+
+Pengujian dilakukan untuk memastikan setiap perubahan berfungsi sebagaimana mestinya dan tidak mengganggu alur permainan yang sudah ada.
+
+Pengujian dilakukan dengan menjalankan dan mengetes masing-masing fitur setelah implementasi atau perbaikannya.
+
+| Fitur | Skenario Pengujian | Hasil |
+|---|---|---|
+| Neutral Ending | Menjalankan alur permainan yang mengarah ke neutral ending | Berhasil diuji. Neutral ending berhasil diimplementasikan dan alurnya dapat dijalankan |
+| Main Menu | Kembali ke main menu dari permainan | Berhasil diuji. Pemain dapat kembali ke main menu tanpa memulai ulang aplikasi |
+| Reset Game State | Memulai permainan baru setelah sesi sebelumnya | Berhasil diuji. Permainan dimulai dengan state awal yang sesuai |
+| Save | Menyimpan progres permainan | Berhasil diuji. Progres permainan dapat disimpan |
+| Load | Memuat kembali progres yang sudah disimpan | Berhasil diuji. Progres yang tersimpan dapat dimuat kembali |
+
+### 5.3.5 Kesimpulan Changelog
+
+Pada pembaruan versi 1.1, dilakukan perbaikan terhadap beberapa masalah implementasi dan penambahan fitur untuk meningkatkan fungsionalitas game *Garis Tepi*.
+
+Perbaikan mencakup penambahan neutral ending, navigasi kembali ke main menu, dan reset game state. Selain itu, fitur save and load juga ditambahkan agar pemain dapat menyimpan serta melanjutkan progres permainan.
+
+Seluruh perubahan tersebut telah diuji dan dapat bekerja sebagaimana mestinya.
+
+### 5.4 Langkah Pengujian dan Hasil
+
+Pengujian dilakukan dengan mengetes masing-masing fitur setelah implementasi atau perbaikannya. Tujuannya adalah memastikan fungsi yang diperbaiki atau ditambahkan berjalan sebagaimana mestinya.
+
+| Fitur | Langkah Pengujian | Kriteria Keberhasilan | Hasil Aktual |
+|---|---|---|---|
+| Neutral Ending | Menjalankan alur permainan yang mengarah ke neutral ending | Alur permainan dapat mengakses kondisi neutral ending dan ending tersebut dapat dijalankan | Berhasil diuji |
+| Main Menu | Menguji navigasi kembali dari permainan menuju main menu | Pemain dapat kembali ke main menu tanpa harus memulai ulang aplikasi | Berhasil diuji |
+| Reset Game State | Memulai permainan baru setelah sesi sebelumnya | Sesi baru dimulai dengan kondisi awal yang sesuai dan tidak membawa state yang tidak seharusnya | Berhasil diuji |
+| Save | Mengetes mekanisme penyimpanan progres permainan | Progres permainan dapat disimpan | Berhasil diuji |
+| Load | Mengetes mekanisme pemuatan progres yang telah disimpan | Data progres yang tersimpan dapat dimuat kembali untuk melanjutkan permainan | Berhasil diuji |
+
+Hasil pengujian tersebut menunjukkan bahwa perubahan yang dicantumkan dalam changelog versi 1.1 telah diuji berdasarkan fungsi masing-masing fitur.
+
+### 5.5 Verifikasi Bukti Teknis
+
+Bukti teknis yang disertakan dalam portfolio ini adalah changelog pembaruan versi 1.1 yang mencatat masalah, tindakan perbaikan, implementasi fitur, hasil, dan skenario pengujian.
+
+**Referensi proyek:**
+
+[Garis Tepi di itch.io](https://silinderpejal.itch.io/garis-tepi)
+
+Changelog versi 1.1 mencatat perubahan yang dikerjakan pada tanggal 11 November 2026. Dokumentasi ini dapat digunakan sebagai bukti pendukung untuk menunjukkan pekerjaan teknis yang dilakukan dan hasil pengujian yang dicatat.
+
+Halaman itch.io menjadi referensi eksternal untuk proyek. Namun, halaman proyek tidak dengan sendirinya membuktikan seluruh detail implementasi atau pengujian internal.
+
+Jika assessor membutuhkan verifikasi teknis lebih lanjut, bukti tambahan dapat berupa changelog yang dapat diakses secara langsung, catatan pengujian, screenshot hasil eksekusi fitur, atau riwayat perubahan yang telah disanitasi dan tidak membuka source code privat.
+
+### 5.6 Kontribusi Individual
+
+Seluruh perubahan teknis yang tercantum dalam changelog versi 1.1 merupakan pekerjaan yang aku kerjakan sendiri.
+
+Kontribusiku mencakup:
+
+| Kontribusi | Aktivitas |
+|---|---|
+| Neutral Ending | Menambahkan script neutral ending yang sebelumnya terlewat dan menguji alurnya |
+| Main Menu | Memperbaiki navigasi kembali ke main menu dan menguji perpindahan |
+| Reset Game State | Memperbaiki reset game state dan menguji kondisi awal sesi baru |
+| Save System | Mengimplementasikan mekanisme penyimpanan progres dan menguji fungsi save |
+| Load System | Mengimplementasikan mekanisme pemuatan progres dan menguji fungsi load |
+| Pengujian | Mengetes masing-masing fitur setelah implementasi atau perbaikannya |
+| Dokumentasi | Menyusun changelog versi 1.1 yang mencatat masalah, perbaikan, implementasi, dan hasil pengujian |
+
+Dokumentasi changelog menggunakan identitas developer tim karena proyek merupakan proyek tim. Namun, seluruh perubahan teknis yang tercantum dalam changelog tersebut merupakan pekerjaan individual yang aku kerjakan.
+
+### 5.7 Batasan Bukti Teknis
+
+Source code dan detail implementasi tidak dilampirkan karena merupakan bagian dari privasi tim pengembangan.
+
+Changelog versi 1.1 digunakan sebagai dokumentasi perubahan teknis, sedangkan halaman itch.io digunakan sebagai referensi eksternal terhadap proyek.
+
+Bukti ini mendokumentasikan perubahan dan hasil pengujian yang dicatat. Changelog tidak dimaksudkan sebagai pengganti source code atau sebagai bukti independen atas seluruh detail implementasi.
+
+Jika diperlukan, verifikasi tambahan dapat dilakukan melalui dokumentasi teknis yang telah disanitasi, seperti screenshot pengujian, catatan skenario, atau riwayat perubahan yang tidak membuka informasi privat proyek.
+
+### 5.8 Adaptasi Setelah Tindakan
 
 Kasus neutral ending pada *Garis Tepi* menunjukkan bahwa masalah teknis perlu ditangani melalui urutan yang jelas: mengidentifikasi bug, melakukan perbaikan, lalu menguji fungsi terkait.
+
+Perbaikan navigasi main menu menunjukkan bahwa alur keluar dari permainan juga perlu diperiksa agar pemain dapat kembali ke menu utama tanpa harus memulai ulang aplikasi.
+
+Perbaikan reset game state memperlihatkan pentingnya memastikan kondisi sesi baru tidak membawa state yang tidak seharusnya dari sesi sebelumnya.
+
+Implementasi save and load juga menunjukkan bahwa data progres perlu dapat disimpan dan dipulihkan agar pemain dapat melanjutkan permainan pada sesi berikutnya.
 
 Untuk proyek berikutnya, aku akan menggunakan pendekatan serupa. Jika bug terlalu banyak, aku akan memulai dari masalah yang paling berdampak terhadap gameplay inti. Jika proyek terlalu besar, aku akan membatasi fitur pada bagian yang diperlukan agar game dapat dimainkan dengan lebih stabil.
 
@@ -214,39 +391,7 @@ Jika terdapat keterampilan yang belum dikuasai, aku akan mempelajarinya berdasar
 
 Aku juga akan membedakan status perbaikan dari status verifikasi. Sebuah bug dapat dicatat sebagai sudah diperbaiki, tetapi keberhasilan fungsinya tetap perlu diuji sebelum dinyatakan selesai.
 
-### 5.5 Artefak Negosiasi dan Kesepakatan Kolaborasi
-
-Aku membicarakan rencana pengembangan game sebagai portofolio dengan dua teman yang juga tertarik pada game development. Aku menjelaskan bahwa aku ingin mengevaluasi proyek terdahulu, memilih satu proyek yang paling potensial, dan memperbaiki masalah gameplay yang paling berdampak. Mereka setuju untuk membantu memberikan review awal terhadap ringkasan proyek dan daftar bug, dengan lingkup yang terbatas agar tetap realistis di tengah kesibukan masing-masing.
-
-#### Ringkasan Percakapan Negosiasi
-
-| Pihak | Isi pembicaraan |
-|---|---|
-| Aku | Aku ingin mengembangkan salah satu game yang pernah kubuat menjadi portofolio yang lebih matang. Aku sedang memilah proyek dan butuh masukan untuk menentukan scope serta bug yang paling penting diperbaiki. |
-| Teman 1 | Aku bisa bantu review konsep dan daftar bug. Kirim ringkasan game-nya supaya aku bisa melihat mana yang paling perlu diprioritaskan. |
-| Teman 2 | Aku juga setuju ikut memberi masukan. Menurutku lebih baik pilih satu proyek dulu dan jangan menambah fitur terlalu banyak sebelum bug utama selesai. |
-| Aku | Oke, aku akan menyiapkan ringkasan proyek, daftar bug, dan prioritas perbaikan. Review awal cukup berupa feedback, belum perlu langsung mengerjakan kode bersama. |
-| Teman 1 | Setuju. Aku akan memberi feedback pada ringkasan dan daftar bug setelah dikirim. |
-| Teman 2 | Setuju. Kita cek lagi hasil review dan scope berikutnya setelah bahan awal selesai. |
-| Aku | Kita sepakati bahan awal disiapkan dalam dua hari dan review dilakukan paling lambat satu minggu setelah bahan dibagikan. Setelah itu kita evaluasi apakah perlu pembagian tugas lanjutan. |
-| Teman 1 dan Teman 2 | Setuju dengan scope review awal dan jadwal tersebut. Untuk tugas lanjutan, kita bahas lagi berdasarkan waktu dan kemampuan masing-masing. |
-
-#### Kesepakatan yang Dicapai
-
-| Elemen | Kesepakatan |
-|---|---|
-| Scope | Review ringkasan konsep game, daftar bug, dan prioritas perbaikan; belum mencakup pengerjaan kode bersama |
-| Owner | Aku menyiapkan ringkasan proyek dan daftar bug; Teman 1 dan Teman 2 memberikan review serta masukan |
-| Deadline | Aku menyiapkan bahan awal dalam 2 hari; review dilakukan paling lambat 7 hari setelah bahan dibagikan |
-| Evidence | Ringkasan proyek, daftar bug/prioritas, dan catatan feedback dari teman |
-| Review point | Setelah review awal, kami mengevaluasi scope, prioritas, dan kemungkinan pembagian tugas lanjutan |
-| Batas komitmen | Review awal disepakati; tugas implementasi atau kontribusi kode akan dinegosiasikan lagi sebelum dimulai |
-
-#### Makna Negosiasi
-
-Kesepakatan ini mengubah permintaan masukan yang masih umum menjadi kerja sama dengan scope terbatas, owner yang jelas, deadline realistis, evidence yang dapat ditinjau, dan review point. Aku juga menghormati batas waktu serta kewenangan teman, sehingga persetujuan untuk review awal tidak otomatis dianggap sebagai persetujuan untuk menjadi anggota tim atau studio.
-
-### 5.6 Arah Jangka Panjang
+### 5.9 Arah Jangka Panjang
 
 Dalam jangka panjang, aku ingin mengembangkan game development sebagai side job sampai memiliki pengalaman dan portofolio yang lebih kuat.
 
@@ -262,6 +407,8 @@ Aku masih perlu belajar membawa proyek menuju kualitas yang lebih baik, termasuk
 
 Kasus neutral ending pada *Garis Tepi* memberi contoh konkret mengenai proses tersebut. Script yang sebelumnya terlewat sudah disertakan dan alurnya berhasil diuji. Pengalaman ini menunjukkan bahwa perbaikan perlu diikuti pemeriksaan hasil agar tindakan tidak berhenti pada perubahan implementasi saja.
 
+Perbaikan navigasi main menu, reset game state, serta implementasi save and load juga menunjukkan bahwa kualitas game tidak hanya ditentukan oleh konten utama, tetapi juga oleh konsistensi alur dan pengelolaan state permainan.
+
 Kekhawatiranku terhadap kondisi industri game tidak harus membuatku berhenti mengejar minat. Aku dapat menyesuaikan cara mengejarnya dengan menjadikan game development sebagai side job sambil tetap membangun keterampilan yang berguna untuk pilihan karier lainnya.
 
 Aku juga menyadari bahwa mendirikan studio sendiri membutuhkan lebih dari sekadar kemampuan membuat game. Aku perlu membangun pengalaman, portofolio, jaringan, dan kemampuan mengelola proyek.
@@ -276,21 +423,23 @@ AI dapat digunakan untuk membantu menyusun struktur evaluasi proyek, mengelompok
 
 Feedback dari pengalaman pengembangan sebelumnya adalah bahwa aku sudah berhasil menghasilkan game yang dapat dimainkan, tetapi masih perlu meningkatkan kualitas implementasi dan menangani bug.
 
-Tindakan konkret pada *Garis Tepi* menunjukkan bahwa aku telah memperbaiki satu masalah spesifik dan menguji fungsi yang terkait hingga berhasil. Pengalaman ini dapat menjadi dasar untuk menerapkan proses debugging dan evaluasi yang lebih konsisten pada proyek lain.
+Tindakan konkret pada *Garis Tepi* menunjukkan bahwa aku telah memperbaiki beberapa masalah implementasi dan menambahkan fitur baru. Perubahan tersebut meliputi neutral ending, navigasi main menu, reset game state, save system, dan load system.
+
+Masing-masing fitur diuji setelah implementasi atau perbaikannya dilakukan. Pengalaman ini dapat menjadi dasar untuk menerapkan proses debugging dan evaluasi yang lebih konsisten pada proyek lain.
 
 Tindak lanjut berikutnya adalah memilih satu proyek prioritas dari game dan GDD yang sudah ada, menyusun daftar bug, dan menetapkan urutan perbaikan. Aku juga perlu mencari kesempatan untuk memperoleh masukan atau melakukan negosiasi scope dan pembagian kerja dengan calon kolaborator.
 
-Tindak lanjut sudah dilakukan dengan mendevelop game yang buktinya dapat dilihat di page https://silinderpejal.itch.io/ dan mengikuti beberapa gamejam yang diadakan di indonesia.
+Tindak lanjut sudah dilakukan dengan mengembangkan game yang buktinya dapat dilihat di page https://silinderpejal.itch.io/ dan mengikuti beberapa gamejam yang diadakan di Indonesia.
 
 ## 9. Analisis Komunikasi dan Agreement
 
 | Dimensi | Analisis |
 |---|---|
 | Person & Character | Aku ingin mengejar minat dalam game development tanpa mengabaikan keberlanjutan karier dan kebutuhan finansial. |
-| Objective & State | Kondisi saat ini mencakup pengalaman game jam, GDD, game yang dapat dimainkan, serta perbaikan bug pada *Garis Tepi*. Tujuan berikutnya adalah meningkatkan kualitas proyek dan membangun portofolio. |
+| Objective & State | Kondisi saat ini mencakup pengalaman game jam, GDD, game yang dapat dimainkan, serta perbaikan dan pengembangan fitur pada *Garis Tepi*. Tujuan berikutnya adalah meningkatkan kualitas proyek dan membangun portofolio. |
 | Repertoire, Language & AI | Pilihan dijelaskan melalui beberapa alternatif dan trade-off. AI digunakan secara proporsional untuk membantu evaluasi dan dokumentasi. |
 | Response & Adaptation | Hambatan direspons melalui pemilihan proyek, prioritas bug, pembatasan scope, dan penyesuaian jadwal. |
-| Agreement & Action | Agreement pribadi telah dirumuskan dan tindakan perbaikan bug sudah dilakukan serta diuji. Negosiasi review awal dengan dua teman telah mencapai kesepakatan scope, owner, deadline, evidence, dan review point; pembagian tugas implementasi akan dibahas terpisah. |
+| Agreement & Action | Agreement pribadi telah dirumuskan dan tindakan teknis pada *Garis Tepi* sudah dilakukan serta diuji. Negosiasi review awal dengan dua teman telah dicatat melalui scope, owner, deadline, evidence, dan review point. |
 | Relationship Outcome | Teman atau calon kolaborator dapat menjadi sumber masukan. Pembagian kerja disepakati bersama dengan memperhatikan waktu dan kemampuan masing-masing. |
 
 ## 10. Self-Assessment
@@ -303,7 +452,7 @@ Skor berikut merupakan self-assessment pribadi berdasarkan kelengkapan refleksi,
 | Objective & State | 4/4 | Kondisi awal, kesenjangan tindakan, dan tujuan berikutnya telah dibedakan. |
 | Repertoire, Language & AI | 3/4 | Pilihan dan trade-off telah dianalisis, tetapi evidence eksternal mengenai kondisi industri belum menjadi dasar utama keputusan. |
 | Response & Adaptation | 4/4 | Hambatan, alternatif respons, stop rule, dan rencana adaptasi telah dijelaskan. |
-| Agreement, Action & Relationship | 4/4 | Agreement pribadi telah dirumuskan dan satu tindakan konkret telah diperbaiki serta diuji. Kesepakatan review awal dengan dua teman telah dicatat secara eksplisit; komitmen implementasi lanjutan tetap membutuhkan negosiasi terpisah. |
+| Agreement, Action & Relationship | 4/4 | Agreement pribadi telah dirumuskan dan tindakan teknis telah dilakukan serta diuji. Kesepakatan review awal dengan dua teman telah dicatat; komitmen implementasi lanjutan tetap membutuhkan negosiasi terpisah. |
 | **Total** | **19/20** | **Target self-assessment, bukan nilai resmi assessor.** |
 
 Catatan: skor ini mencerminkan penilaian pribadi terhadap pemahaman, perencanaan, dan tindakan yang sudah dilakukan. Skor akhir tetap bergantung pada rubrik assessor dan kelengkapan evidence.
@@ -316,21 +465,28 @@ Catatan: skor ini mencerminkan penilaian pribadi terhadap pemahaman, perencanaan
 | Kondisi awal | Sudah mengikuti game jam, membuat GDD, dan menghasilkan game yang dapat dimainkan |
 | Hambatan utama | Kekhawatiran industri, banyaknya bug, keterbatasan waktu, dan kebutuhan finansial |
 | Pilihan | Melanjutkan game development sebagai side job |
-| Tindakan konkret yang sudah dilakukan | Memperbaiki script neutral ending pada *Garis Tepi* yang sebelumnya terlewat |
-| Hasil tindakan | Alur neutral ending berhasil diuji |
+| Tindakan konkret yang sudah dilakukan | Memperbaiki dan mengembangkan fitur pada *Garis Tepi* versi 1.1 |
+| Kontribusi teknis | Neutral ending, navigasi main menu, reset game state, save system, dan load system |
+| Pengujian | Mengetes masing-masing fitur setelah implementasi atau perbaikannya |
+| Hasil tindakan | Seluruh perubahan yang tercantum dalam changelog versi 1.1 berhasil diimplementasikan dan diuji |
 | Action berikutnya | Mengevaluasi proyek terdahulu dan memilih satu game untuk dikembangkan |
 | Deadline awal | Tujuh hari sejak rencana mulai dijalankan |
 | Evidence berikutnya | Proyek terpilih, daftar bug, prioritas perbaikan, dan rencana pengerjaan |
 | Stop rule | Menjaga keseimbangan dengan kuliah, kebutuhan finansial, dan kesehatan |
 | Review | Mengevaluasi kualitas game, kelayakan portofolio, dan keterampilan yang masih dibutuhkan |
 | Bukti negosiasi | Ringkasan percakapan dan kesepakatan review awal dengan dua teman, berisi scope, owner, deadline, evidence, dan review point |
+| Bukti teknis | Changelog Garis Tepi versi 1.1 dan tautan proyek itch.io |
 | Batasan evidence | Source code dan detail implementasi tidak dilampirkan karena privasi tim pengembangan |
 
 ## 12. Kesimpulan
 
 Aku tidak harus memilih antara meninggalkan game development dan langsung menjadikannya karier utama. Aku dapat mengejar minat tersebut secara bertahap melalui side job sambil memperkuat keterampilan IT, menjaga pilihan karier tetap terbuka, dan membangun portofolio.
 
-Tindakan pada *Garis Tepi* menunjukkan bahwa aku sudah melakukan lebih dari sekadar merencanakan perbaikan. Aku mengidentifikasi bug pada script neutral ending, menyertakan script yang sebelumnya terlewat, dan menguji alurnya hingga berhasil.
+Tindakan pada *Garis Tepi* menunjukkan bahwa aku sudah melakukan lebih dari sekadar merencanakan perbaikan. Aku mengerjakan penambahan neutral ending, perbaikan navigasi main menu, perbaikan reset game state, serta implementasi save and load.
+
+Setelah masing-masing perubahan dilakukan, aku menguji fitur terkait untuk memastikan fungsi yang dituju dapat berjalan sebagaimana mestinya.
+
+Changelog versi 1.1 menjadi dokumentasi pendukung yang merangkum masalah, tindakan teknis, hasil implementasi, dan pengujian. Tautan proyek itch.io disertakan sebagai referensi eksternal, sedangkan dokumentasi pengujian tambahan dapat digunakan apabila assessor memerlukan verifikasi lebih lanjut.
 
 Langkah berikutnya adalah mengevaluasi game yang sudah pernah kubuat, memilih satu proyek prioritas, dan menyusun daftar perbaikan berdasarkan dampaknya terhadap gameplay. Keberhasilan langkah tersebut akan dinilai berdasarkan tindakan dan evidence yang benar-benar tersedia, bukan hanya niat atau rencana.
 
