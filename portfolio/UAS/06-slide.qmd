@@ -92,38 +92,67 @@ format:
 
 ---
 
-## Abstrak
+## Latar Belakang
 
 Limbah makanan merupakan salah satu jenis sampah organik yang berpotensi menimbulkan permasalahan lingkungan apabila tidak dikelola dengan baik.
 
-Proyek ini mengusulkan rancangan artefak pengelolaan limbah makanan berbasis maggot *Black Soldier Fly* (BSF) di lingkungan kampus.
+Di lingkungan kampus, limbah makanan dihasilkan melalui aktivitas konsumsi dan penjualan makanan. Pengelolaannya melibatkan mahasiswa, pedagang, petugas kebersihan, dan pengelola kampus.
 
-Perancangan dilakukan melalui studi literatur, survei terhadap 23 responden, dan wawancara terhadap 10 responden di sekitar ITB Jatinangor.
+Salah satu alternatif pemanfaatan limbah organik adalah menggunakan larva *Black Soldier Fly* (BSF) atau maggot.
 
-Artefak mengintegrasikan edukasi, pemilahan sampah, pengumpulan limbah organik, dan pengolahan menggunakan maggot BSF.
+**Permasalahan utama:**
+- Sisa makanan berpotensi tercampur dengan jenis sampah lainnya.
+- Fasilitas dan label pemilahan masih dapat diperbaiki.
+- Pengelolaan membutuhkan koordinasi antarpihak.
+- Pengolahan organik memerlukan pemeriksaan bahan dan prosedur yang sesuai.
 
-**Hasil yang diharapkan:** terbentuknya alternatif sistem pengelolaan limbah makanan yang lebih terstruktur, edukatif, dan mendukung prinsip ekonomi sirkular.
+**Gagasan proyek:** merancang sistem pengelolaan limbah makanan yang menghubungkan edukasi, pemilahan, pengumpulan, dan pengolahan menggunakan maggot BSF.
+
+---
+
+## Bukti dan Temuan Awal
+
+### Dasar perancangan artefak
+
+Pengumpulan data dilakukan melalui survei dan wawancara di sekitar ITB Jatinangor.
+
+| Sumber data | Jumlah | Keterangan |
+|---|---:|---|
+| Survei | 23 responden | Penilaian terhadap kondisi pengelolaan sampah |
+| Wawancara | 10 responden | Konsumen, pedagang makanan, dan petugas kebersihan |
+
+### Hasil survei
+
+| Indikator | Rata-rata |
+|---|---:|
+| Keyakinan bahwa sampah dapat diolah | **5,48/7** |
+| Kecukupan tempat sampah | 4,83/7 |
+| Kejelasan label tempat sampah | 4,61/7 |
+| Kepuasan terhadap pengelolaan sampah | 4,57/7 |
+
+**Interpretasi:** keyakinan terhadap kemungkinan pengolahan sampah relatif lebih tinggi dibandingkan penilaian terhadap fasilitas dan pelaksanaan pengelolaan.
+
+Temuan ini menjadi dasar untuk merancang artefak yang tidak hanya menawarkan teknologi pengolahan, tetapi juga memperhatikan edukasi dan pemilahan.
+
+<small>Catatan: hasil survei bersifat deskriptif dan menggambarkan 23 responden proyek, bukan seluruh warga kampus.</small>
 
 ---
 
 ## Target
 
-### Permasalahan yang ingin diselesaikan
+### Perubahan yang ingin dicapai
 
-- Limbah makanan masih berpotensi tercampur dengan jenis sampah lainnya.
-- Ketersediaan tempat sampah dan kejelasan label pemilahan belum sepenuhnya memenuhi kebutuhan.
-- Pengelolaan sampah organik membutuhkan keterlibatan berbagai pihak.
+**Target utama:** mengembangkan rancangan sistem yang membantu mengelola limbah makanan melalui pemilahan dan pengolahan sampah organik.
 
-### Temuan awal
+Perubahan yang diharapkan:
 
-| Indikator survei | Rata-rata |
-|---|---:|
-| Keyakinan bahwa sampah dapat diolah | 5,48/7 |
-| Kecukupan tempat sampah | 4,83/7 |
-| Kejelasan label tempat sampah | 4,61/7 |
-| Kepuasan terhadap pengelolaan sampah | 4,57/7 |
+1. Pengguna memahami pentingnya memisahkan sisa makanan dari sampah lainnya.
+2. Pengguna dapat mengenali jenis limbah yang sesuai untuk dikumpulkan.
+3. Pedagang dan pengelola kantin dapat mendukung pemisahan limbah makanan.
+4. Petugas kebersihan memiliki alur pengumpulan yang lebih terarah.
+5. Pengelola kampus memiliki dasar untuk mempertimbangkan uji coba pengolahan berbasis maggot.
 
-**Target utama:** mengembangkan rancangan sistem yang membantu mengurangi limbah makanan melalui pemilahan dan pengolahan sampah organik.
+**Fokus perubahan:** dari pembuangan sampah tanpa pemilahan menuju pengelolaan limbah makanan yang lebih terstruktur.
 
 ---
 
@@ -154,28 +183,28 @@ Artefak mengintegrasikan edukasi, pemilahan sampah, pengumpulan limbah organik, 
 **3. Petugas kebersihan**
 
 - Mengumpulkan sampah terpilah.
-- Memastikan sampah tidak tercampur kembali.
-- Mendukung pengangkutan limbah organik.
+- Mencegah sampah tercampur kembali.
+- Mendukung pemindahan limbah organik.
 
 **4. Pengelola kampus**
 
 - Menyediakan fasilitas.
 - Mengatur sistem pengumpulan.
-- Melakukan pemantauan dan evaluasi.
+- Mendukung pemantauan dan evaluasi.
 
 :::
 
 :::
 
-**Prinsip utama:** sistem hanya dapat berjalan apabila setiap kelompok memahami peran dan tanggung jawabnya.
+**Prinsip utama:** setiap kelompok memiliki peran berbeda, tetapi saling bergantung dalam satu sistem pengelolaan.
 
 ---
 
 ## Intent
 
-### Tujuan dan pesan utama
+### Tujuan komunikasi dan pesan utama
 
-Artefak dirancang untuk mendorong perubahan perilaku sekaligus menyediakan alternatif pengolahan limbah makanan.
+Artefak dirancang untuk mendorong perubahan pemahaman dan perilaku terhadap limbah makanan sekaligus memperkenalkan alternatif pengolahannya.
 
 **Pesan utama:**
 
@@ -183,12 +212,16 @@ Artefak dirancang untuk mendorong perubahan perilaku sekaligus menyediakan alter
 
 ### Tujuan yang ingin dicapai
 
-1. Meningkatkan kesadaran mengenai pemilahan sampah organik.
+1. Meningkatkan pemahaman mengenai pemilahan sampah organik.
 2. Mempermudah pemisahan limbah makanan dari sampah lainnya.
-3. Mengarahkan limbah organik yang sesuai ke proses pengolahan maggot BSF.
-4. Mendorong kolaborasi antara mahasiswa, pedagang, petugas kebersihan, dan pengelola kampus.
+3. Memperkenalkan potensi pengolahan limbah organik menggunakan maggot BSF.
+4. Mendorong kolaborasi antarpihak dalam pengelolaan sampah.
 
-**Fokus:** bukan sekadar menyediakan tempat sampah, tetapi membangun alur pengelolaan yang saling terhubung.
+**Penyesuaian pesan untuk audiens:**
+- Konsumen: membuang sisa makanan pada wadah yang tepat.
+- Pedagang: memisahkan limbah dari kegiatan penjualan.
+- Petugas kebersihan: menjaga konsistensi pemilahan saat pengumpulan.
+- Pengelola kampus: mendukung fasilitas dan kelayakan penerapan.
 
 ---
 
@@ -196,85 +229,160 @@ Artefak dirancang untuk mendorong perubahan perilaku sekaligus menyediakan alter
 
 ### Rancangan sistem pengelolaan
 
-Sistem mengintegrasikan edukasi, fasilitas pemilahan, pengumpulan, dan pengolahan limbah organik.
+Sistem mengintegrasikan edukasi, fasilitas pemilahan, pengumpulan, pemeriksaan bahan, dan pengolahan limbah organik.
+
+### Alur pemilahan dan pengolahan yang diusulkan
 
 ::: {.center-content}
 
-**Alur pengelolaan yang diusulkan**
+**Sumber limbah makanan**
+
+Mahasiswa, konsumen, dan pedagang
+
+↓
+
+**Pemilahan di sumber**
+
+Memisahkan sisa makanan dari sampah lainnya
+
+↓
+
+**Pengumpulan limbah organik**
+
+Menjaga sampah terpilah agar tidak tercampur kembali
+
+↓
+
+**Pemeriksaan bahan**
+
+Memeriksa kontaminasi dan kesesuaian bahan
+
+↓
+
+**Pengolahan menggunakan maggot BSF**
+
+Dilakukan dengan prosedur dan kondisi terkendali
+
+↓
+
+**Pemeriksaan hasil dan residu**
+
+Menilai kualitas dan keamanan sebelum pemanfaatan
 
 :::
+
+**Catatan penting:** tidak semua sisa makanan otomatis sesuai untuk diolah menggunakan maggot. Bahan harus diperiksa terlebih dahulu.
+
+---
+
+## Design
+
+### Komponen artefak
 
 ::: {.columns}
 
-::: {.column width="25%"}
+::: {.column width="50%"}
 
-### 1. Edukasi
+**1. Media edukasi**
 
-Penyampaian informasi tentang jenis sampah dan cara pemilahan.
+Poster, label, dan panduan visual untuk menjelaskan pemilahan.
 
-:::
+**2. Fasilitas pemilahan**
 
-::: {.column width="25%"}
+Wadah khusus limbah makanan dengan label yang mudah dipahami.
 
-### 2. Pemilahan
+**3. Pengumpulan dan pemeriksaan**
 
-Penyediaan tempat sampah dengan label yang jelas.
-
-:::
-
-::: {.column width="25%"}
-
-### 3. Pengumpulan
-
-Pemeriksaan dan pengumpulan limbah organik yang sesuai.
+Alur pengumpulan serta pemeriksaan kontaminasi bahan.
 
 :::
 
-::: {.column width="25%"}
+::: {.column width="50%"}
 
-### 4. Pengolahan
+**4. Pengolahan maggot**
 
-Pengolahan menggunakan maggot BSF dalam kondisi terkendali.
+Pengolahan bahan yang memenuhi persyaratan menggunakan maggot BSF.
+
+**5. Penanganan hasil**
+
+Pemeriksaan biomassa larva dan residu sebelum pemanfaatan.
+
+**6. Evaluasi**
+
+Pencatatan jumlah limbah, kontaminasi, kendala, dan tanggapan pengguna.
 
 :::
 
 :::
 
-### Hasil yang perlu dievaluasi
-
+**Hal yang perlu diuji:**
 - Kesesuaian limbah makanan sebagai bahan pakan maggot.
-- Kondisi dan keamanan proses pengolahan.
-- Kualitas biomassa maggot dan residu hasil pengolahan.
-- Konsistensi pemilahan dan pengumpulan sampah.
+- Kebutuhan fasilitas dan pemeliharaan.
+- Kondisi serta keamanan proses pengolahan.
+- Kualitas biomassa dan residu.
+- Konsistensi pemilahan dan pengumpulan.
 
 ---
 
 ## Action
 
-### Tahapan penerapan dan evaluasi
+### Tindakan yang telah dilakukan
 
-Rancangan artefak perlu diuji secara bertahap sebelum diterapkan secara lebih luas.
+Tahap *Action* mencakup tindakan komunikasi untuk memperkenalkan proyek kepada audiens.
 
-1. **Persiapan**
-   - Menentukan lokasi dan kebutuhan fasilitas.
-   - Menyusun panduan pemilahan.
-   - Menentukan pihak yang bertanggung jawab.
+**1. Pembuatan poster mengenai proyek**
 
-2. **Uji coba terbatas**
-   - Menerapkan pemilahan pada area yang ditentukan.
-   - Mengumpulkan limbah organik yang sesuai.
-   - Menguji proses pengolahan menggunakan maggot BSF.
+- Membuat poster yang memuat informasi mengenai proyek.
+- Menggunakan media visual untuk memperkenalkan gagasan pengelolaan limbah makanan berbasis maggot.
+- Menyampaikan pesan utama proyek secara ringkas.
 
-3. **Evaluasi**
-   - Mengukur konsistensi pemilahan.
-   - Memeriksa kelayakan bahan dan proses.
-   - Mengevaluasi hasil pengolahan dan kendala operasional.
+**2. Edukasi melalui presentasi di dalam kelas**
 
-4. **Pengembangan**
-   - Memperbaiki sistem berdasarkan hasil evaluasi.
-   - Mempertimbangkan perluasan penerapan apabila hasilnya memenuhi kriteria.
+- Memperkenalkan proyek melalui presentasi.
+- Menjelaskan persoalan limbah makanan dan gagasan pengolahan menggunakan maggot BSF.
+- Menyampaikan pentingnya pemilahan dan keterlibatan berbagai pihak.
 
-**Indikator keberhasilan:** pemilahan berjalan konsisten, alur pengumpulan berfungsi, dan proses pengolahan memenuhi persyaratan teknis serta keamanan.
+**Kedua kegiatan tersebut merupakan aksi komunikasi dan promosi proyek yang telah dilakukan.**
+
+---
+
+## Action
+
+### Rencana tindak lanjut penerapan
+
+Penerapan operasional sistem masih memerlukan persiapan dan uji coba.
+
+| Tahap | Tindakan lanjutan |
+|---|---|
+| Persiapan | Menentukan lokasi, kebutuhan fasilitas, prosedur, dan penanggung jawab |
+| Koordinasi | Mengajak pengelola kantin, petugas kebersihan, dan pengelola kampus menyepakati peran |
+| Uji coba pemilahan | Menyediakan wadah dan mengamati konsistensi pemilahan |
+| Pemeriksaan bahan | Mengukur jumlah limbah dan tingkat kontaminasi |
+| Uji coba pengolahan | Mengolah bahan yang sesuai menggunakan maggot dengan pengawasan |
+| Evaluasi | Menilai hasil, keamanan, kendala, dan tanggapan pengguna |
+
+### Indikator evaluasi
+
+- Jumlah limbah makanan yang terkumpul.
+- Tingkat kontaminasi bahan.
+- Kesesuaian bahan untuk pengolahan.
+- Konsistensi alur pengumpulan.
+- Kondisi proses dan keamanan hasil.
+- Kemudahan pengguna memahami petunjuk pemilahan.
+
+**Status:** poster dan presentasi telah dilakukan; uji coba operasional merupakan rencana tindak lanjut, bukan hasil yang sudah terbukti.
+
+---
+
+## Kesimpulan
+
+- Survei dan wawancara menunjukkan perlunya memperhatikan fasilitas, informasi pemilahan, dan koordinasi antarpihak dalam pengelolaan limbah makanan.
+- Kerangka TAIDA membantu menghubungkan sasaran perubahan, audiens, tujuan komunikasi, rancangan sistem, dan tindakan.
+- Artefak mengintegrasikan edukasi, pemilahan, pengumpulan, pemeriksaan bahan, pengolahan maggot BSF, dan evaluasi.
+- Aksi komunikasi yang telah dilakukan adalah pembuatan poster mengenai proyek dan edukasi melalui presentasi di dalam kelas.
+- Penerapan operasional masih memerlukan persiapan, uji coba terbatas, serta evaluasi teknis dan keamanan.
+
+**Pengelolaan limbah makanan bukan hanya persoalan teknologi pengolahan, tetapi juga membutuhkan pemilahan yang konsisten dan keterlibatan seluruh pihak.**
 
 ---
 
