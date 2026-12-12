@@ -37,6 +37,7 @@ Evidence yang digunakan dalam dokumen ini meliputi:
 9. Rangkuman riset mengenai industri game Indonesia dan pilihan karier teknologi lainnya.
 10. Catatan diskusi yang menunjukkan hasil perbandingan, kesepakatan, dan tindak lanjut.
 11. Refleksi atas keterbatasan evidence dan langkah eksplorasi berikutnya.
+12. Evidence pelaksanaan prototipe kecil Godot untuk mengevaluasi kecocokan teknis game development.
 
 ::: {.callout-tip title="Lihat contoh pengisian"}
 [Buka contoh fiktif Minggu 9](../examples/week-09.qmd) untuk melihat tingkat kekonkretan evidence dan analisis. Contoh tersebut bukan evidence pribadi.
@@ -55,6 +56,8 @@ Dalam percakapan lanjutan, teman menjelaskan prioritas karier dan informasi yang
 Pada 5 Oktober 2026, kami mulai menyepakati pembagian tugas riset, ruang lingkup informasi yang dikumpulkan, dan jadwal diskusi.
 
 Pada 8 Oktober, kami melakukan progress check. Pada 9 Oktober, kami menyelesaikan dan bertukar rangkuman riset. Pada 11 Oktober, kami kembali mengonfirmasi jadwal diskusi. Diskusi hasil riset kemudian dilakukan pada 12 Oktober 2026.
+
+Sebagai tindak lanjut diskusi, saya mencoba prototipe kecil menggunakan Godot 4.5 untuk mengevaluasi aspek teknis game development melalui implementasi pergerakan karakter dan collision. Prototipe berhasil dijalankan dan fitur-fitur yang diuji berjalan sesuai kriteria pengujian.
 
 ### 3.2 Persons dan Relationship
 
@@ -89,7 +92,7 @@ Dengan demikian, desired state teman dapat dirumuskan berdasarkan pernyataan lan
 
 ### 4.1 Desired State Teman Berdasarkan Respons Aktual
 
-Berdasarkan pesan yang diterima, teman ingin membandingkan game development dengan software engineering secara umum dan bidang teknologi lain yang masih memberi ruang bagi eksplorasi teknis serta kreativitas.
+Berdasarkan pesan yang diterima, teman ingin membandingkan game development dengan software engineering secara umum dan bidang teknologi lain yang masih punya ruang buat eksplorasi teknis dan kreativitas.
 
 Ia belum ingin membatasi pilihan terlalu awal. Prioritas yang disampaikan mencakup kestabilan finansial, prospek karier jangka panjang, pengembangan kemampuan teknis, dan kesempatan mengerjakan sesuatu yang memiliki dampak nyata.
 
@@ -112,6 +115,7 @@ Karena itu, tujuan komunikasinya adalah memperoleh gambaran yang realistis sebag
 | Kesepakatan jadwal diskusi lanjutan | Terkonfirmasi | Diskusi disepakati pada 12 Oktober 2026 pukul 19.00 dan dikonfirmasi kembali pada 11 Oktober. |
 | Pelaksanaan riset dan pertukaran hasil | Terkonfirmasi | Percakapan 9 Oktober menunjukkan kedua pihak menyampaikan dan menerima rangkuman riset masing-masing. |
 | Diskusi hasil riset | Terkonfirmasi | Catatan diskusi 12 Oktober memuat pembahasan hasil, perbandingan, dan kesepakatan tindak lanjut. |
+| Pelaksanaan proyek eksplorasi teknis | Terkonfirmasi | Prototipe Godot 4.5 untuk pergerakan karakter dan collision berhasil dijalankan serta fitur yang diuji berjalan sesuai kriteria. |
 | Keputusan karier final | Belum ditentukan | Kedua pihak sepakat menjaga beberapa pilihan tetap terbuka dan melakukan eksplorasi lebih lanjut. |
 
 ## 5. Evidence yang Tersedia
@@ -153,13 +157,13 @@ Dalam percakapan lanjutan, teman menyampaikan kebutuhan dan prioritas kariernya 
 **Pesan lanjutan:**
 
 > Menurut aku, yang paling bikin khawatir itu kestabilan karier dan peluang kerja di industri game Indonesia. Aku suka game development, terutama bagian teknisnya, kayak game engine, physics, rendering, dan optimasi. Tapi aku juga sadar kalau suka sesuatu belum tentu berarti bidang itu bisa jadi sumber penghidupan yang stabil.
->
+
 > Aku juga nggak terlalu tertarik sama kehidupan kerja yang ujung-ujungnya cuma ngejar profit perusahaan. Aku pengin kerja di bidang yang punya dampak nyata dan sesuai sama hal-hal yang aku peduliin. Jadi, aku agak bingung gimana caranya menyeimbangkan minat, idealisme, dan kebutuhan finansial.
->
+
 > Menurut aku, yang paling membantu sekarang adalah membandingkan beberapa pilihan karier berdasarkan informasi yang konkret. Aku pengin tahu kondisi industri game Indonesia, peluang kerja buat programmer, kisaran gaji, kestabilan studio, dan prospek jangka panjangnya. Aku juga pengin tahu apakah ada jalur karier lain yang masih memungkinkan aku buat mengembangkan kemampuan teknis sekaligus melakukan sesuatu yang bermakna.
->
+
 > Aku nggak pengin langsung mencoret game development cuma karena prospek kariernya kelihatan berisiko. Tapi aku juga nggak mau terlalu idealis sampai mengabaikan realitas di lapangan.
->
+
 > Pada akhirnya, aku pengin lebih jelas soal pilihan karier yang bisa aku tekuni tanpa harus mengorbankan minat, kebutuhan finansial, dan hal-hal yang menurut aku penting dalam hidup. Untuk sekarang, aku masih pengin eksplorasi dulu. Aku butuh gambaran yang realistis buat jadi bahan pertimbangan, bukan jawaban yang langsung menentukan aku harus pilih apa.
 
 ### 5.3 Analisis Respons Aktual
@@ -240,6 +244,7 @@ Kami sepakat untuk membahas hasil riset berdasarkan kriteria yang telah ditentuk
 Pada 12 Oktober 2026, kami membahas hasil riset yang telah dikumpulkan.
 
 Pembahasan mencakup:
+
 - kondisi dan peluang industri game Indonesia;
 - pilihan pekerjaan programmer dan gambaran kompensasi;
 - perbandingan game development dengan software engineering;
@@ -265,6 +270,7 @@ Sebagai tindak lanjut, kami sepakat untuk mempertahankan beberapa pilihan karier
 | Pertukaran hasil | Kedua pihak mengirim dan mengonfirmasi penerimaan ringkasan pada 9 Oktober. | Dilaksanakan |
 | Jadwal diskusi | Diskusi 12 Oktober pukul 19.00 dikonfirmasi kembali pada 11 Oktober. | Disepakati dan dikonfirmasi |
 | Diskusi hasil | Catatan diskusi 12 Oktober memuat hasil perbandingan dan kesepakatan tindak lanjut. | Dilaksanakan |
+| Proyek eksplorasi teknis | Prototipe Godot 4.5 untuk pergerakan karakter dan collision berhasil dijalankan dan diuji. | Dilaksanakan |
 | Keputusan karier final | Kedua pihak sepakat menjaga beberapa pilihan tetap terbuka. | Belum ditetapkan |
 
 ### 5.6 Analisis Perubahan dari Initial State ke Action
@@ -273,11 +279,46 @@ Pada tahap awal, percakapan berisi kekhawatiran tentang kondisi industri dan mas
 
 Pada tahap berikutnya, kami menyepakati pembagian tugas, kriteria perbandingan, tenggat, dan jadwal diskusi. Kesepakatan tersebut kemudian ditindaklanjuti melalui progress check, pertukaran hasil riset, dan diskusi.
 
+Setelah diskusi, eksplorasi dilanjutkan melalui proyek teknis kecil. Prototipe Godot berhasil dijalankan dengan fitur pergerakan empat arah dan collision yang sesuai dengan kriteria pengujian.
+
 Dengan demikian, proses komunikasi berkembang dari:
 
-**Kekhawatiran umum → validasi desired state → kebutuhan informasi konkret → pembagian tugas → riset → pertukaran hasil → diskusi → kesepakatan eksplorasi berikutnya.**
+**Kekhawatiran umum → validasi desired state → kebutuhan informasi konkret → pembagian tugas → riset → pertukaran hasil → diskusi → eksplorasi teknis → kesepakatan eksplorasi berikutnya.**
 
 Proses tersebut menunjukkan bahwa desired state tidak hanya dipahami secara konseptual, tetapi juga diterjemahkan menjadi tindakan yang memiliki ruang lingkup, tenggat, dan evidence pelaksanaan.
+
+### 5.7 Evidence Tambahan: Prototipe Godot — Pergerakan Karakter dan Collision
+
+Sebagai tindak lanjut diskusi 12 Oktober 2026, saya melakukan eksplorasi teknis game development melalui prototipe kecil menggunakan Godot 4.5 dan GDScript.
+
+Tujuan prototipe ini adalah mencoba implementasi dasar gameplay programming, terutama pergerakan karakter dan collision, untuk memperoleh pengalaman langsung dalam mengembangkan mekanisme permainan.
+
+Fitur yang diuji meliputi:
+
+- pergerakan karakter ke empat arah;
+- input keyboard untuk mengendalikan karakter;
+- penggunaan grid map;
+- collision terhadap dinding;
+- pergerakan di area terbuka;
+- pergerakan karakter di area sudut peta.
+
+Prototipe berhasil dijalankan. Pengujian dilakukan dengan mencoba pergerakan ke empat arah, menguji collision terhadap dinding, serta memeriksa pergerakan di area terbuka dan sudut peta.
+
+| Fitur | Pengujian | Hasil |
+|---|---|---|
+| Pergerakan ke atas | Memberikan input keyboard ke arah atas. | Berhasil |
+| Pergerakan ke bawah | Memberikan input keyboard ke arah bawah. | Berhasil |
+| Pergerakan ke kiri | Memberikan input keyboard ke arah kiri. | Berhasil |
+| Pergerakan ke kanan | Memberikan input keyboard ke arah kanan. | Berhasil |
+| Collision dinding | Menggerakkan karakter ke arah dinding. | Karakter tidak menembus dinding |
+| Area terbuka | Menggerakkan karakter di area yang tidak terhalang. | Pergerakan berjalan sesuai input |
+| Area sudut peta | Menguji pergerakan di sekitar sudut dan batas map. | Pergerakan berjalan sesuai kondisi collision |
+
+Hasil pengujian menunjukkan bahwa fitur yang diuji berjalan sesuai kriteria. Prototipe ini menjadi evidence awal bahwa eksplorasi teknis game development telah dilaksanakan, bukan sekadar direncanakan.
+
+Namun, prototipe tersebut masih terbatas pada pergerakan karakter dan collision dasar. Hasilnya belum cukup untuk menilai kecocokan karier secara menyeluruh atau membuktikan kemampuan mengembangkan game berskala besar.
+
+Evidence ini digunakan untuk menunjukkan pelaksanaan eksplorasi awal dan memberikan pengalaman teknis langsung. Evaluasi kecocokan karier masih memerlukan proyek yang lebih kompleks, pembelajaran lanjutan, dan pengalaman mengerjakan berbagai aspek pengembangan game.
 
 ## 6. Feature–Benefit–Value–Outcome Chain
 
@@ -298,17 +339,21 @@ Perbandingan game development, software engineering, dan bidang teknologi lain �
 
 Pembagian tugas berdasarkan fokus riset yang berbeda → informasi dikumpulkan dari dua perspektif → hasil saling diperiksa dan dibandingkan melalui kriteria yang disepakati → diskusi menjadi lebih konkret dan tidak hanya bergantung pada asumsi awal → kedua pihak dapat menentukan langkah eksplorasi berikutnya.
 
-### 6.3 Hubungan Solusi dengan Desired State
+### 6.3 Chain Keempat: Eksplorasi Teknis melalui Prototipe
+
+Mencoba prototipe kecil dengan Godot → mengimplementasikan pergerakan karakter dan collision → menguji mekanisme gameplay dasar secara langsung → memperoleh pengalaman teknis yang lebih konkret daripada sekadar membaca informasi industri → memiliki dasar awal untuk mengevaluasi minat dan tantangan teknis game development.
+
+### 6.4 Hubungan Solusi dengan Desired State
 
 Solusi berupa riset dan perbandingan jalur karier berkaitan langsung dengan desired state teman karena ia secara eksplisit meminta informasi konkret sebagai bahan pertimbangan.
 
-Feature berupa pengumpulan informasi menghasilkan benefit berupa gambaran peluang dan persyaratan yang lebih jelas. Benefit tersebut memiliki value karena membantu teman menimbang minat teknis, kebutuhan finansial, dan nilai pribadi.
+Feature berupa pengumpulan informasi menghasilkan benefit berupa gambaran peluang dan persyaratan yang lebih jelas. Benefit tersebut memiliki value karena membantu teman menimbang minat teknis, kebutuhan finansial, dan nilai pribadi. Outcome yang diharapkan adalah kemampuan mengevaluasi pilihan karier dengan lebih terarah.
 
-Outcome yang diharapkan adalah kemampuan mengevaluasi pilihan karier dengan lebih terarah.
+Eksplorasi teknis melalui prototipe juga berkaitan dengan kebutuhan untuk memperoleh pengalaman langsung. Implementasi pergerakan karakter dan collision membantu menguji sebagian aspek teknis game development dalam skala kecil.
 
-Namun, chain tersebut tetap merupakan model hubungan solusi dan outcome, bukan jaminan hasil. Informasi industri tidak otomatis menghilangkan ketidakpastian, menjamin pekerjaan, atau menentukan pilihan terbaik bagi seseorang.
+Namun, chain tersebut tetap merupakan model hubungan solusi dan outcome, bukan jaminan hasil. Informasi industri tidak otomatis menghilangkan ketidakpastian, menjamin pekerjaan, atau menentukan pilihan terbaik bagi seseorang. Prototipe sederhana juga tidak otomatis membuktikan kecocokan karier.
 
-Evidence pelaksanaan riset dan diskusi sudah tersedia, tetapi keberhasilan jangka panjang dalam menentukan kecocokan karier masih perlu diperiksa melalui pengalaman langsung dan eksplorasi berikutnya.
+Evidence pelaksanaan riset, diskusi, dan prototipe sudah tersedia, tetapi keberhasilan jangka panjang dalam menentukan kecocokan karier masih perlu diperiksa melalui pengalaman langsung dan eksplorasi berikutnya.
 
 ## 7. Risk dan Evidence Threshold
 
@@ -323,6 +368,8 @@ Evidence pelaksanaan riset dan diskusi sudah tersedia, tetapi keberhasilan jangk
 | Riset terlalu luas sehingga tidak menghasilkan tindakan. | Informasi terus dikumpulkan tanpa menentukan langkah berikutnya. | Ada ruang lingkup riset dan kriteria yang jelas untuk menentukan kapan evaluasi awal dilakukan. | Membagi riset berdasarkan fokus, menetapkan tenggat, dan melakukan diskusi hasil. |
 | Pembagian tugas tidak diikuti pelaksanaan. | Kesepakatan hanya menjadi rencana tanpa output. | Ada progress check, hasil riset, dan konfirmasi pertukaran. | Memeriksa progres, menyepakati tenggat, dan mendokumentasikan output. |
 | Diskusi tidak menghasilkan langkah lanjutan. | Hasil riset berhenti sebagai informasi tanpa eksplorasi. | Diskusi menghasilkan kesepakatan tindak lanjut yang realistis. | Menentukan bidang yang tetap terbuka dan mencoba proyek kecil untuk mengevaluasi kecocokan. |
+| Prototipe terlalu sederhana untuk menilai kecocokan karier. | Keberhasilan fitur dasar dianggap sebagai bukti bahwa seluruh bidang game development pasti cocok. | Evaluasi dibatasi pada fitur yang benar-benar diuji dan pengalaman yang diperoleh. | Menggunakan hasil prototipe sebagai evidence eksplorasi awal, bukan kesimpulan karier final. |
+| Pengujian hanya berfokus pada fitur dasar. | Masalah pada mekanisme yang lebih kompleks tidak teridentifikasi. | Pengujian mencakup input, pergerakan, collision, dan kondisi map yang digunakan dalam prototipe. | Menambah kompleksitas secara bertahap pada proyek eksplorasi berikutnya. |
 
 ### 7.1 Acceptable Risk
 
@@ -333,6 +380,8 @@ Risiko yang masih dapat diterima adalah membuat keputusan sementara berdasarkan 
 Risiko yang tidak ingin saya ambil adalah membuat keputusan besar hanya berdasarkan opini, satu contoh lowongan, satu angka gaji, atau kesimpulan umum yang tidak didukung data.
 
 Saya juga menerima bahwa hasil riset dapat menunjukkan kelebihan dan kekurangan pada semua pilihan karier. Hasil tersebut tidak harus menghasilkan satu jawaban yang mutlak benar.
+
+Dalam eksplorasi teknis, saya menerima risiko bahwa prototipe awal belum mencakup kompleksitas game development secara menyeluruh. Hasil pengujian dasar hanya digunakan untuk mengevaluasi fitur yang telah dibuat, bukan untuk menggeneralisasi kemampuan atau kecocokan karier.
 
 ### 7.2 Evidence Threshold
 
@@ -348,6 +397,8 @@ Sebelum menarik kesimpulan mengenai kondisi industri, saya perlu memastikan bahw
 8. Hasil riset memiliki keterbatasan yang dinyatakan secara terbuka.
 9. Kesepakatan tindakan dapat ditelusuri melalui evidence komunikasi.
 10. Tindak lanjut didasarkan pada hasil diskusi, bukan asumsi bahwa salah satu pilihan pasti lebih baik.
+11. Pengujian prototipe dicatat berdasarkan fitur dan kondisi yang benar-benar diuji.
+12. Kesimpulan dari prototipe dibatasi pada pengalaman eksplorasi teknis awal.
 
 Dengan batas tersebut, saya dapat menghindari kesimpulan yang terlalu luas dan membuat analisis lebih sesuai dengan kebutuhan target.
 
@@ -385,7 +436,9 @@ Kami sepakat menjaga keduanya sebagai pilihan yang sama-sama terbuka.
 
 Sebagai tindak lanjut, kami mempertimbangkan eksplorasi teknis game development, perbandingan keterampilan yang dapat digunakan lintas bidang, dan proyek kecil untuk memperoleh gambaran langsung mengenai jenis pekerjaan yang paling menarik.
 
-Adaptasi ini tidak berarti hasil riset sudah menentukan kecocokan karier. Pengalaman langsung melalui proyek masih diperlukan untuk menguji minat dan keterampilan dalam praktik.
+Eksplorasi teknis tersebut kemudian diwujudkan melalui prototipe Godot kecil. Saya mencoba pergerakan karakter empat arah, input keyboard, grid map, dan collision terhadap dinding. Prototipe berhasil dijalankan dan fitur-fitur yang diuji berjalan sesuai kriteria.
+
+Adaptasi ini tidak berarti hasil riset atau prototipe sudah menentukan kecocokan karier. Pengalaman melalui proyek yang lebih kompleks masih diperlukan untuk menguji minat dan keterampilan dalam praktik.
 
 ## 9. Agreement dan Rencana Tindakan
 
@@ -397,9 +450,11 @@ Setelah kebutuhan tersebut diperjelas, kami melakukan tindak lanjut dan menyepak
 
 Kesepakatan tersebut tidak hanya bersifat rencana. Evidence komunikasi menunjukkan bahwa masing-masing pihak melakukan riset, mengirimkan hasil, mengonfirmasi penerimaan, dan mengikuti diskusi lanjutan.
 
+Diskusi kemudian menghasilkan tindak lanjut berupa eksplorasi teknis. Prototipe Godot kecil berhasil dijalankan untuk mencoba pergerakan karakter dan collision sebagai implementasi dasar gameplay programming.
+
 Status yang paling akurat adalah:
 
-**Desired state tervalidasi, pembagian tugas dan jadwal disepakati, riset dilaksanakan, hasil dipertukarkan, dan diskusi dilakukan. Keputusan karier final belum ditetapkan.**
+**Desired state tervalidasi, pembagian tugas dan jadwal disepakati, riset dilaksanakan, hasil dipertukarkan, diskusi dilakukan, dan eksplorasi teknis melalui prototipe telah dilaksanakan. Keputusan karier final belum ditetapkan.**
 
 ### 9.2 Rencana Tindakan dan Status Pelaksanaan
 
@@ -416,7 +471,9 @@ Status yang paling akurat adalah:
 | 9 | Mengonfirmasi jadwal diskusi lanjutan. | Konfirmasi 11 Oktober untuk diskusi 12 Oktober pukul 19.00. | Dilaksanakan |
 | 10 | Membahas hasil riset berdasarkan kriteria bersama. | Catatan diskusi 12 Oktober pada Lampiran 3. | Dilaksanakan |
 | 11 | Menentukan bidang yang tetap terbuka dan langkah eksplorasi berikutnya. | Kesepakatan dalam diskusi 12 Oktober. | Disepakati sebagai tindak lanjut |
-| 12 | Mencoba proyek kecil untuk mengevaluasi kecocokan teknis. | Belum ada evidence pelaksanaan proyek dalam dokumen ini. | Belum dilakukan / tindak lanjut |
+| 12 | Mencoba proyek kecil untuk mengevaluasi kecocokan teknis. | Prototipe Godot 4.5 untuk pergerakan karakter dan collision berhasil dijalankan serta diuji. | Dilaksanakan |
+| 13 | Menguji fitur prototipe berdasarkan kriteria dasar. | Pengujian pergerakan empat arah, collision dinding, area terbuka, dan sudut peta. | Dilaksanakan dan berhasil |
+| 14 | Mengembangkan eksplorasi teknis ke proyek yang lebih kompleks. | Prototipe saat ini masih terbatas pada mekanisme dasar. | Tindak lanjut |
 
 ### 9.3 Kriteria Keberhasilan
 
@@ -431,8 +488,13 @@ Tindakan ini dapat dianggap berhasil pada tahap komunikasi dan riset awal jika:
 7. Diskusi lanjutan dilaksanakan sesuai jadwal yang disepakati.
 8. Diskusi menghasilkan pemahaman dan tindak lanjut yang realistis.
 9. Keputusan karier tidak dipaksakan berdasarkan evidence yang terbatas.
+10. Prototipe dapat dijalankan dan fitur yang diuji berjalan sesuai kriteria.
+11. Pengujian mencakup pergerakan empat arah, collision terhadap dinding, area terbuka, dan sudut peta.
+12. Kesimpulan dari proyek eksplorasi dibatasi pada fitur dan pengalaman yang benar-benar diuji.
 
-Pada tahap ini, keberhasilan komunikasi dan pelaksanaan riset awal telah didukung evidence. Namun, keberhasilan jangka panjang dalam menentukan kecocokan karier belum dapat disimpulkan karena proyek eksplorasi berikutnya belum dilakukan.
+Pada tahap ini, keberhasilan komunikasi dan pelaksanaan riset awal telah didukung evidence. Eksplorasi teknis juga telah dilaksanakan melalui prototipe Godot yang berhasil dijalankan dan diuji.
+
+Namun, keberhasilan jangka panjang dalam menentukan kecocokan karier belum dapat disimpulkan karena prototipe masih sederhana dan pengalaman pengembangan proyek yang lebih kompleks masih diperlukan.
 
 ## 10. Analisis Komunikasi
 
@@ -442,8 +504,8 @@ Pada tahap ini, keberhasilan komunikasi dan pelaksanaan riset awal telah didukun
 | **Objective & state** | Saya merumuskan current state dan desired state berdasarkan pesan aktual yang menyebut kebutuhan informasi, prioritas finansial, eksplorasi teknis, dan makna pekerjaan. |
 | **Repertoire, language & AI** | Saya menyusun feature–benefit–value–outcome chain yang menghubungkan riset industri dengan manfaat dan outcome keputusan karier yang diharapkan. AI digunakan untuk membantu struktur analisis, bukan sebagai sumber utama fakta industri. |
 | **Response & adaptation** | Saya menyesuaikan pendekatan berdasarkan kebutuhan yang disampaikan teman. Fokus solusi diarahkan pada perbandingan beberapa jalur karier, bukan sekadar meyakinkan teman agar tetap mengejar game development. |
-| **Agreement/action** | Pembagian tugas, kriteria riset, tenggat, dan jadwal diskusi disepakati secara eksplisit. Evidence lanjutan menunjukkan riset dilakukan, hasil dipertukarkan, dan diskusi terlaksana. |
-| **Relationship outcome** | Proses komunikasi menghasilkan pemahaman yang lebih konkret, pelaksanaan riset bersama, dan kesepakatan eksplorasi berikutnya. Keputusan karier tetap menjadi hak masing-masing dan belum ditetapkan secara final. |
+| **Agreement & action** | Pembagian tugas, kriteria riset, tenggat, dan jadwal diskusi disepakati secara eksplisit. Evidence lanjutan menunjukkan riset dilakukan, hasil dipertukarkan, dan diskusi terlaksana. Prototipe teknis juga berhasil dijalankan sebagai tindak lanjut eksplorasi. |
+| **Relationship outcome** | Proses komunikasi menghasilkan pemahaman yang lebih konkret, pelaksanaan riset bersama, eksplorasi teknis awal, dan kesepakatan eksplorasi berikutnya. Keputusan karier tetap menjadi hak masing-masing dan belum ditetapkan secara final. |
 
 ### 10.1 Perbaikan Berdasarkan Evaluasi LLM Ticket 1306
 
@@ -454,6 +516,7 @@ Prioritas perbaikan dari evaluator adalah mengonfirmasi pembagian tugas dan jadw
 Pada revisi ini, kekurangan tersebut ditindaklanjuti dengan evidence komunikasi 5–12 Oktober 2026.
 
 Evidence baru mencakup:
+
 - pembagian tugas spesifik pada 5 Oktober;
 - kriteria riset bersama;
 - tenggat pengumpulan hasil pada 9 Oktober;
@@ -461,7 +524,8 @@ Evidence baru mencakup:
 - pertukaran hasil riset pada 9 Oktober;
 - konfirmasi jadwal diskusi pada 11 Oktober;
 - diskusi hasil pada 12 Oktober;
-- kesepakatan untuk mempertahankan beberapa pilihan karier dan melakukan eksplorasi berikutnya.
+- kesepakatan untuk mempertahankan beberapa pilihan karier dan melakukan eksplorasi berikutnya;
+- pelaksanaan prototipe Godot untuk mengevaluasi aspek teknis game development.
 
 Dengan demikian, masalah utama yang disebutkan evaluator telah ditindaklanjuti melalui evidence yang relevan.
 
@@ -474,12 +538,14 @@ AI digunakan untuk membantu mengorganisasi analisis, menyusun struktur dokumen, 
 ### 11.1 Alat dan Peran AI
 
 ChatGPT digunakan untuk membantu:
+
 - menyusun struktur analisis current state dan desired state;
 - mengorganisasi pertanyaan riset;
 - membuat tabel perbandingan jalur karier;
 - mengidentifikasi risiko dan keterbatasan evidence;
 - menyusun dokumentasi agreement, action, response, dan adaptation;
-- memeriksa konsistensi antara evidence komunikasi dan kesimpulan.
+- memeriksa konsistensi antara evidence komunikasi dan kesimpulan;
+- mengorganisasi dokumentasi pengujian prototipe dan batas kesimpulannya.
 
 ### 11.2 Prompt atau Instruksi Penting
 
@@ -495,6 +561,8 @@ Saya tidak menggunakan dialog buatan sebagai pengganti percakapan nyata. Evidenc
 
 Saya juga tidak menganggap angka gaji, jumlah lowongan, atau klaim mengenai industri sebagai fakta sebelum memeriksa sumbernya. Data riset tetap perlu dibaca berdasarkan konteks dan keterbatasannya.
 
+Dokumentasi prototipe digunakan untuk merapikan laporan pengujian. Keberhasilan pengujian tetap didasarkan pada pelaksanaan prototipe dan hasil yang diperiksa, bukan semata-mata output AI.
+
 ### 11.4 Pemeriksaan Accuracy, Privacy, dan Authority
 
 - **Accuracy:** Setiap angka dan klaim faktual perlu ditelusuri ke sumber yang dapat diperiksa. AI tidak menjadi satu-satunya sumber data gaji atau kondisi industri.
@@ -506,6 +574,8 @@ Saya juga tidak menganggap angka gaji, jumlah lowongan, atau klaim mengenai indu
 Saya tetap bertanggung jawab untuk memahami kebutuhan target, memeriksa informasi, menilai kualitas evidence, dan menentukan keputusan yang sesuai dengan situasi pribadi.
 
 AI dapat membantu mengorganisasi informasi, tetapi tidak menggantikan percakapan langsung untuk memahami kebutuhan teman. Keputusan karier tetap membutuhkan pertimbangan manusia terhadap minat, kemampuan, kondisi finansial, dan prioritas pribadi.
+
+Pengujian prototipe juga memberikan pengalaman langsung yang tidak dapat digantikan oleh pembacaan informasi karier saja. Saya perlu mengimplementasikan fitur, menjalankannya, dan memeriksa apakah perilaku sistem sesuai dengan kriteria pengujian.
 
 ## 12. Feedback dan Tindak Lanjut
 
@@ -521,13 +591,16 @@ Pada 5 Oktober, teman menyetujui pembagian tugas riset. Pada 8 Oktober, kami mem
 
 Pada 9 Oktober, kedua pihak menyelesaikan dan bertukar ringkasan riset. Pada 12 Oktober, hasilnya dibahas bersama.
 
-Feedback dan kesepakatan tersebut menunjukkan bahwa komunikasi menghasilkan respons yang dapat ditindaklanjuti. Namun, belum ada evidence bahwa eksplorasi proyek kecil yang disepakati telah dilakukan atau bahwa keputusan karier final telah dibuat.
+Sebagai tindak lanjut diskusi, saya mencoba prototipe Godot kecil untuk menguji mekanisme gameplay dasar. Prototipe berhasil dijalankan dan fitur yang diuji berjalan sesuai kriteria.
+
+Feedback dan kesepakatan tersebut menunjukkan bahwa komunikasi menghasilkan respons yang dapat ditindaklanjuti. Namun, belum ada evidence bahwa eksplorasi proyek yang lebih kompleks telah dilakukan atau bahwa keputusan karier final telah dibuat.
 
 ### 12.2 Adaptation/Replay
 
 Pada awalnya, kekhawatiran mengenai masa depan karier masih bersifat umum. Setelah teman menjelaskan prioritasnya, saya menyesuaikan pendekatan menjadi riset terstruktur.
 
 Pembagian tugas dibuat berdasarkan kebutuhan yang berbeda:
+
 - saya meneliti kondisi industri, peluang kerja programmer, kompensasi, dan keberlanjutan studio;
 - teman membandingkan jalur karier, kompetensi, dan ruang eksplorasi teknis serta kreativitas.
 
@@ -535,16 +608,21 @@ Progress check digunakan untuk memeriksa perkembangan. Hasil riset kemudian dipe
 
 Diskusi menghasilkan kesepakatan untuk tidak langsung menetapkan game development sebagai pilihan utama, tetapi mempertahankannya sebagai bidang eksplorasi bersama software engineering dan bidang teknologi lain.
 
+Tindak lanjut teknis dilakukan dengan mencoba prototipe kecil Godot yang mencakup pergerakan karakter dan collision. Hasil pengujian membantu memperoleh pengalaman langsung dalam implementasi gameplay programming dasar.
+
 ### 12.3 Next Practice
 
 Tindakan berikutnya adalah:
-1. Mempelajari lebih lanjut aspek teknis game development, terutama gameplay programming dan game engine.
-2. Membandingkan keterampilan yang dapat digunakan lintas bidang teknologi.
-3. Menentukan proyek kecil yang dapat memberikan gambaran langsung mengenai jenis pekerjaan yang paling menarik.
+
+1. Mengembangkan prototipe menjadi proyek yang lebih kompleks secara bertahap.
+2. Mempelajari lebih lanjut aspek teknis game development, terutama gameplay programming dan game engine.
+3. Membandingkan keterampilan yang dapat digunakan lintas bidang teknologi.
 4. Mengevaluasi pengalaman proyek berdasarkan minat, tantangan teknis, kreativitas, dan kemampuan yang berkembang.
 5. Menjaga beberapa pilihan karier tetap terbuka sambil memperoleh pengalaman langsung.
+6. Menguji fitur tambahan dengan kriteria pengujian yang lebih jelas, termasuk mekanisme gameplay dan struktur proyek.
+7. Mencatat hasil pengujian dan keterbatasan proyek agar evaluasi tidak hanya berdasarkan kesan subjektif.
 
-Proyek kecil tersebut merupakan tindak lanjut yang disepakati, bukan evidence pelaksanaan yang sudah tersedia dalam dokumen ini.
+Prototipe dasar pergerakan karakter dan collision telah dilaksanakan. Pengembangan proyek yang lebih kompleks merupakan tindak lanjut, bukan evidence pelaksanaan yang sudah tersedia dalam dokumen ini.
 
 ## 13. Refleksi
 
@@ -560,7 +638,11 @@ Progress check juga menjadi bagian penting karena kesepakatan tidak selalu berja
 
 Hasil diskusi menunjukkan bahwa riset tidak harus menghasilkan satu keputusan final. Kami dapat memperoleh pemahaman yang lebih baik sekaligus mempertahankan beberapa pilihan karier untuk dieksplorasi.
 
-Langkah berikutnya adalah memperoleh pengalaman langsung melalui proyek kecil. Dengan demikian, keputusan selanjutnya dapat didasarkan pada gabungan informasi industri, keterampilan yang dibutuhkan, dan pengalaman mengerjakan sesuatu secara nyata.
+Tindak lanjut melalui prototipe Godot memberi saya kesempatan untuk mencoba aspek teknis game development secara langsung. Saya mengimplementasikan pergerakan karakter empat arah dan collision, kemudian menjalankan pengujian pada dinding, area terbuka, dan sudut peta. Prototipe berhasil dijalankan dan fitur yang diuji berjalan sesuai kriteria.
+
+Pengalaman ini memberikan evidence awal bahwa saya telah melakukan eksplorasi teknis, bukan hanya mengumpulkan informasi tentang industri. Namun, saya menyadari bahwa prototipe sederhana belum cukup untuk menentukan kecocokan karier secara menyeluruh. Pengalaman berikutnya perlu mencakup pengembangan fitur yang lebih kompleks, pemecahan masalah teknis yang lebih beragam, dan evaluasi terhadap proses pengerjaan.
+
+Langkah berikutnya adalah memperoleh pengalaman langsung melalui proyek yang lebih kompleks. Dengan demikian, keputusan selanjutnya dapat didasarkan pada gabungan informasi industri, keterampilan yang dibutuhkan, dan pengalaman mengerjakan sesuatu secara nyata.
 
 ## 14. Self-assessment
 
@@ -570,13 +652,15 @@ Langkah berikutnya adalah memperoleh pengalaman langsung melalui proyek kecil. D
 | Objective & State | 4 | Saya merumuskan current state dan desired state berdasarkan pesan aktual yang menyebut kebutuhan informasi, prioritas finansial, eksplorasi teknis, dan makna pekerjaan. |
 | Repertoire, Language & AI | 4 | Saya menyusun feature–benefit–value–outcome chain serta menjelaskan keterbatasan solusi dan peran AI. |
 | Response & Adaptation | 4 | Saya menyesuaikan pendekatan berdasarkan kebutuhan teman, melakukan progress check, dan menggunakan hasil riset untuk diskusi. |
-| Agreement, Action & Relationship | 4 | Saya mendokumentasikan pembagian tugas, kriteria riset, tenggat, pertukaran hasil, jadwal diskusi, dan kesepakatan tindak lanjut berdasarkan evidence komunikasi. |
+| Agreement, Action & Relationship | 4 | Saya mendokumentasikan pembagian tugas, kriteria riset, tenggat, pertukaran hasil, jadwal diskusi, dan kesepakatan tindak lanjut. Saya juga melaksanakan eksplorasi teknis melalui prototipe Godot dan menguji fitur yang dibuat. |
 
 **Total: 20/20 — self-assessment**
 
 Skor ini merupakan penilaian mandiri berdasarkan analisis dan evidence komunikasi yang tersedia.
 
 Validasi desired state telah diperkuat melalui pesan aktual teman. Agreement dan action juga telah didokumentasikan melalui percakapan 5–12 Oktober 2026 serta hasil riset dan catatan diskusi.
+
+Eksplorasi teknis melalui prototipe Godot telah dilaksanakan dan diuji. Namun, hasil tersebut tetap dibatasi sebagai evidence pengalaman teknis awal, bukan bukti kecocokan karier secara menyeluruh.
 
 ## 15. Kesimpulan
 
@@ -588,9 +672,13 @@ Kebutuhan tersebut kemudian diterjemahkan menjadi kesepakatan riset. Pada 5 Okto
 
 Hasil riset dan diskusi membantu kami melihat bahwa game development tetap menarik dari sisi kreativitas dan tantangan teknis, sedangkan software engineering memiliki cakupan pekerjaan yang lebih luas. Kami sepakat menjaga keduanya sebagai pilihan yang terbuka dan melanjutkan eksplorasi melalui proyek kecil.
 
-Dengan demikian, revisi ini telah menindaklanjuti kekurangan utama pada LLM Ticket 1306, yaitu evidence eksplisit mengenai pembagian tugas dan jadwal diskusi. Evidence baru menunjukkan bahwa agreement telah disepakati dan dilaksanakan, bukan hanya direncanakan.
+Sebagai tindak lanjut, prototipe Godot 4.5 untuk pergerakan karakter dan collision berhasil dijalankan. Pengujian mencakup pergerakan empat arah, collision terhadap dinding, area terbuka, dan sudut peta. Fitur yang diuji berjalan sesuai kriteria. Hal ini memberikan evidence bahwa eksplorasi teknis game development telah dilaksanakan.
+
+Dengan demikian, revisi ini telah menindaklanjuti kekurangan utama pada LLM Ticket 1306, yaitu evidence eksplisit mengenai pembagian tugas dan jadwal diskusi. Evidence baru menunjukkan bahwa agreement telah disepakati dan dilaksanakan, bukan hanya direncanakan. Tindak lanjut berupa prototipe juga telah dilakukan dan diuji.
 
 Tujuan saya bukan menentukan pilihan karier untuk teman, melainkan membantu menyediakan dasar pertimbangan yang realistis agar ia dapat mengevaluasi pilihan sesuai minat, kebutuhan finansial, dan nilai pribadinya.
+
+Eksplorasi teknis yang telah dilakukan juga belum menentukan keputusan karier final. Pengalaman melalui proyek yang lebih kompleks masih diperlukan untuk mengevaluasi kecocokan minat, kemampuan, dan kebutuhan industri secara lebih menyeluruh.
 
 ::: {.assessor-only}
 
@@ -777,3 +865,61 @@ Untuk sementara, kami sepakat menjaga game development dan software engineering 
 
 **Catatan batas sumber:** Rangkuman riset ini merupakan bahan pertimbangan awal. Angka gaji dan gambaran industri tidak digunakan sebagai jaminan kondisi pasar kerja atau kepastian prospek karier. Setiap sumber perlu dibaca dengan memperhatikan periode, cakupan, metode pengumpulan data, dan keterbatasannya.
 
+# Lampiran 5. Prototipe Pergerakan Karakter dan Collision — Godot 4.5
+
+## 1. Tujuan
+
+Prototipe ini dibuat sebagai eksplorasi teknis awal untuk mencoba gameplay programming dan memperoleh pengalaman langsung dalam implementasi mekanisme permainan.
+
+Fokus pengujian adalah pergerakan karakter, input keyboard, grid map, dan collision terhadap dinding.
+
+## 2. Tools dan Teknologi
+
+| Komponen | Teknologi |
+|---|---|
+| Game engine | Godot 4.5 |
+| Bahasa pemrograman | GDScript |
+| Mekanisme yang diuji | Character movement dan collision |
+| Sistem map | Grid map dengan area terbuka dan dinding |
+| Input | Keyboard |
+
+## 3. Fitur yang Diimplementasikan
+
+- Pergerakan karakter ke empat arah.
+- Input keyboard untuk mengendalikan karakter.
+- Penggunaan grid map.
+- Collision terhadap dinding.
+- Pergerakan di area terbuka.
+- Pergerakan di sekitar sudut dan batas peta.
+
+## 4. Langkah Pengujian
+
+Pengujian dilakukan dengan menjalankan prototipe dan mencoba fitur yang telah diimplementasikan.
+
+| No. | Fitur | Langkah pengujian | Kriteria keberhasilan | Hasil |
+|---:|---|---|---|---|
+| 1 | Gerak ke atas | Memberikan input keyboard ke arah atas | Karakter bergerak sesuai input | Berhasil |
+| 2 | Gerak ke bawah | Memberikan input keyboard ke arah bawah | Karakter bergerak sesuai input | Berhasil |
+| 3 | Gerak ke kiri | Memberikan input keyboard ke arah kiri | Karakter bergerak sesuai input | Berhasil |
+| 4 | Gerak ke kanan | Memberikan input keyboard ke arah kanan | Karakter bergerak sesuai input | Berhasil |
+| 5 | Collision dinding | Menggerakkan karakter ke arah dinding | Karakter tidak menembus dinding | Berhasil |
+| 6 | Area terbuka | Menggerakkan karakter di area yang tidak terhalang | Karakter dapat bergerak sesuai input | Berhasil |
+| 7 | Area sudut peta | Menggerakkan karakter di sekitar sudut dan batas map | Pergerakan tetap sesuai kondisi collision | Berhasil |
+
+## 5. Hasil
+
+Prototipe berhasil dijalankan. Pengujian terhadap fitur pergerakan empat arah, collision dinding, area terbuka, dan sudut peta menunjukkan bahwa fitur yang diuji berjalan sesuai kriteria.
+
+Hasil ini menjadi evidence pelaksanaan eksplorasi teknis game development melalui implementasi dan pengujian prototipe.
+
+## 6. Keterbatasan
+
+Prototipe masih terbatas pada mekanisme pergerakan dan collision dasar. Pengujian ini belum mencakup sistem gameplay yang lebih kompleks, pengembangan AI, sistem bomb atau combat, optimasi skala besar, maupun keseluruhan proses produksi game.
+
+Karena itu, keberhasilan prototipe digunakan sebagai evidence eksplorasi awal, bukan bukti bahwa seluruh aspek game development telah dikuasai atau bahwa bidang ini sudah pasti cocok sebagai karier jangka panjang.
+
+## 7. Kesimpulan
+
+Eksplorasi prototipe memberikan pengalaman langsung dalam mencoba implementasi gameplay programming. Saya dapat menjalankan prototipe, menguji fitur yang dibuat, dan memeriksa perilakunya berdasarkan kriteria pengujian.
+
+Hasil ini mendukung tindak lanjut dari diskusi karier dengan memberikan pengalaman teknis yang lebih konkret. Proyek berikutnya perlu meningkatkan kompleksitas secara bertahap agar evaluasi minat dan kemampuan dapat dilakukan berdasarkan pengalaman yang lebih luas.

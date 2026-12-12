@@ -299,12 +299,14 @@ ul.task-list li input[type="checkbox"] {
   <li><a href="#batas-evidence-sebelum-tindak-lanjut" id="toc-batas-evidence-sebelum-tindak-lanjut" class="nav-link" data-scroll-target="#batas-evidence-sebelum-tindak-lanjut">5.4 Batas Evidence Sebelum Tindak Lanjut</a></li>
   <li><a href="#evidence-tambahan-agreement-action-dan-follow-up" id="toc-evidence-tambahan-agreement-action-dan-follow-up" class="nav-link" data-scroll-target="#evidence-tambahan-agreement-action-dan-follow-up">5.5 Evidence Tambahan: Agreement, Action, dan Follow-up</a></li>
   <li><a href="#analisis-perubahan-dari-initial-state-ke-action" id="toc-analisis-perubahan-dari-initial-state-ke-action" class="nav-link" data-scroll-target="#analisis-perubahan-dari-initial-state-ke-action">5.6 Analisis Perubahan dari Initial State ke Action</a></li>
+  <li><a href="#evidence-tambahan-prototipe-godot-pergerakan-karakter-dan-collision" id="toc-evidence-tambahan-prototipe-godot-pergerakan-karakter-dan-collision" class="nav-link" data-scroll-target="#evidence-tambahan-prototipe-godot-pergerakan-karakter-dan-collision">5.7 Evidence Tambahan: Prototipe Godot — Pergerakan Karakter dan Collision</a></li>
   </ul></li>
   <li><a href="#featurebenefitvalueoutcome-chain" id="toc-featurebenefitvalueoutcome-chain" class="nav-link" data-scroll-target="#featurebenefitvalueoutcome-chain">6. Feature–Benefit–Value–Outcome Chain</a>
   <ul class="collapse">
   <li><a href="#chain-kedua-perbandingan-jalur-karier" id="toc-chain-kedua-perbandingan-jalur-karier" class="nav-link" data-scroll-target="#chain-kedua-perbandingan-jalur-karier">6.1 Chain Kedua: Perbandingan Jalur Karier</a></li>
   <li><a href="#chain-ketiga-riset-bersama-dan-diskusi" id="toc-chain-ketiga-riset-bersama-dan-diskusi" class="nav-link" data-scroll-target="#chain-ketiga-riset-bersama-dan-diskusi">6.2 Chain Ketiga: Riset Bersama dan Diskusi</a></li>
-  <li><a href="#hubungan-solusi-dengan-desired-state" id="toc-hubungan-solusi-dengan-desired-state" class="nav-link" data-scroll-target="#hubungan-solusi-dengan-desired-state">6.3 Hubungan Solusi dengan Desired State</a></li>
+  <li><a href="#chain-keempat-eksplorasi-teknis-melalui-prototipe" id="toc-chain-keempat-eksplorasi-teknis-melalui-prototipe" class="nav-link" data-scroll-target="#chain-keempat-eksplorasi-teknis-melalui-prototipe">6.3 Chain Keempat: Eksplorasi Teknis melalui Prototipe</a></li>
+  <li><a href="#hubungan-solusi-dengan-desired-state" id="toc-hubungan-solusi-dengan-desired-state" class="nav-link" data-scroll-target="#hubungan-solusi-dengan-desired-state">6.4 Hubungan Solusi dengan Desired State</a></li>
   </ul></li>
   <li><a href="#risk-dan-evidence-threshold" id="toc-risk-dan-evidence-threshold" class="nav-link" data-scroll-target="#risk-dan-evidence-threshold">7. Risk dan Evidence Threshold</a>
   <ul class="collapse">
@@ -372,6 +374,16 @@ ul.task-list li input[type="checkbox"] {
   <li><a href="#kesimpulan-diskusi" id="toc-kesimpulan-diskusi" class="nav-link" data-scroll-target="#kesimpulan-diskusi">4. Kesimpulan Diskusi</a></li>
   </ul></li>
   <li><a href="#lampiran-4.-daftar-sumber-riset" id="toc-lampiran-4.-daftar-sumber-riset" class="nav-link" data-scroll-target="#lampiran-4.-daftar-sumber-riset">Lampiran 4. Daftar Sumber Riset</a></li>
+  <li><a href="#lampiran-5.-prototipe-pergerakan-karakter-dan-collision-godot-4.5" id="toc-lampiran-5.-prototipe-pergerakan-karakter-dan-collision-godot-4.5" class="nav-link" data-scroll-target="#lampiran-5.-prototipe-pergerakan-karakter-dan-collision-godot-4.5">Lampiran 5. Prototipe Pergerakan Karakter dan Collision — Godot 4.5</a>
+  <ul class="collapse">
+  <li><a href="#tujuan" id="toc-tujuan" class="nav-link" data-scroll-target="#tujuan">1. Tujuan</a></li>
+  <li><a href="#tools-dan-teknologi" id="toc-tools-dan-teknologi" class="nav-link" data-scroll-target="#tools-dan-teknologi">2. Tools dan Teknologi</a></li>
+  <li><a href="#fitur-yang-diimplementasikan" id="toc-fitur-yang-diimplementasikan" class="nav-link" data-scroll-target="#fitur-yang-diimplementasikan">3. Fitur yang Diimplementasikan</a></li>
+  <li><a href="#langkah-pengujian" id="toc-langkah-pengujian" class="nav-link" data-scroll-target="#langkah-pengujian">4. Langkah Pengujian</a></li>
+  <li><a href="#hasil" id="toc-hasil" class="nav-link" data-scroll-target="#hasil">5. Hasil</a></li>
+  <li><a href="#keterbatasan" id="toc-keterbatasan" class="nav-link" data-scroll-target="#keterbatasan">6. Keterbatasan</a></li>
+  <li><a href="#kesimpulan-1" id="toc-kesimpulan-1" class="nav-link" data-scroll-target="#kesimpulan-1">7. Kesimpulan</a></li>
+  </ul></li>
   </ul>
 </nav>
     </div>
@@ -431,6 +443,7 @@ ul.task-list li input[type="checkbox"] {
 <li>Rangkuman riset mengenai industri game Indonesia dan pilihan karier teknologi lainnya.</li>
 <li>Catatan diskusi yang menunjukkan hasil perbandingan, kesepakatan, dan tindak lanjut.</li>
 <li>Refleksi atas keterbatasan evidence dan langkah eksplorasi berikutnya.</li>
+<li>Evidence pelaksanaan prototipe kecil Godot untuk mengevaluasi kecocokan teknis game development.</li>
 </ol>
 <div class="callout callout-style-default callout-tip callout-titled" title="Lihat contoh pengisian">
 <div class="callout-header d-flex align-content-center">
@@ -455,6 +468,7 @@ ul.task-list li input[type="checkbox"] {
 <p>Dalam percakapan lanjutan, teman menjelaskan prioritas karier dan informasi yang dibutuhkan untuk mempertimbangkan beberapa pilihan secara lebih realistis.</p>
 <p>Pada 5 Oktober 2026, kami mulai menyepakati pembagian tugas riset, ruang lingkup informasi yang dikumpulkan, dan jadwal diskusi.</p>
 <p>Pada 8 Oktober, kami melakukan progress check. Pada 9 Oktober, kami menyelesaikan dan bertukar rangkuman riset. Pada 11 Oktober, kami kembali mengonfirmasi jadwal diskusi. Diskusi hasil riset kemudian dilakukan pada 12 Oktober 2026.</p>
+<p>Sebagai tindak lanjut diskusi, saya mencoba prototipe kecil menggunakan Godot 4.5 untuk mengevaluasi aspek teknis game development melalui implementasi pergerakan karakter dan collision. Prototipe berhasil dijalankan dan fitur-fitur yang diuji berjalan sesuai kriteria pengujian.</p>
 </section>
 <section id="persons-dan-relationship" class="level3">
 <h3 class="anchored" data-anchor-id="persons-dan-relationship">3.2 Persons dan Relationship</h3>
@@ -513,7 +527,7 @@ ul.task-list li input[type="checkbox"] {
 </table>
 <section id="desired-state-teman-berdasarkan-respons-aktual" class="level3">
 <h3 class="anchored" data-anchor-id="desired-state-teman-berdasarkan-respons-aktual">4.1 Desired State Teman Berdasarkan Respons Aktual</h3>
-<p>Berdasarkan pesan yang diterima, teman ingin membandingkan game development dengan software engineering secara umum dan bidang teknologi lain yang masih memberi ruang bagi eksplorasi teknis serta kreativitas.</p>
+<p>Berdasarkan pesan yang diterima, teman ingin membandingkan game development dengan software engineering secara umum dan bidang teknologi lain yang masih punya ruang buat eksplorasi teknis dan kreativitas.</p>
 <p>Ia belum ingin membatasi pilihan terlalu awal. Prioritas yang disampaikan mencakup kestabilan finansial, prospek karier jangka panjang, pengembangan kemampuan teknis, dan kesempatan mengerjakan sesuatu yang memiliki dampak nyata.</p>
 <p>Teman juga menyampaikan kekhawatiran mengenai peluang kerja di industri game Indonesia. Ia ingin mengetahui kondisi industri, peluang kerja programmer, kisaran gaji, kestabilan studio, dan prospek jangka panjang. Selain itu, ia ingin mengetahui apakah ada jalur karier lain yang memungkinkan pengembangan kemampuan teknis sekaligus pekerjaan yang terasa bermakna.</p>
 <p>Desired state tersebut tidak berarti teman ingin segera meninggalkan game development. Ia secara eksplisit menyampaikan bahwa ia tidak ingin langsung mencoret bidang tersebut hanya karena prospek kariernya terlihat berisiko. Ia juga tidak ingin mengabaikan realitas industri demi idealisme.</p>
@@ -581,6 +595,11 @@ ul.task-list li input[type="checkbox"] {
 <td>Catatan diskusi 12 Oktober memuat pembahasan hasil, perbandingan, dan kesepakatan tindak lanjut.</td>
 </tr>
 <tr class="even">
+<td>Pelaksanaan proyek eksplorasi teknis</td>
+<td>Terkonfirmasi</td>
+<td>Prototipe Godot 4.5 untuk pergerakan karakter dan collision berhasil dijalankan serta fitur yang diuji berjalan sesuai kriteria.</td>
+</tr>
+<tr class="odd">
 <td>Keputusan karier final</td>
 <td>Belum ditentukan</td>
 <td>Kedua pihak sepakat menjaga beberapa pilihan tetap terbuka dan melakukan eksplorasi lebih lanjut.</td>
@@ -628,9 +647,17 @@ ul.task-list li input[type="checkbox"] {
 <p><strong>Pesan lanjutan:</strong></p>
 <blockquote class="blockquote">
 <p>Menurut aku, yang paling bikin khawatir itu kestabilan karier dan peluang kerja di industri game Indonesia. Aku suka game development, terutama bagian teknisnya, kayak game engine, physics, rendering, dan optimasi. Tapi aku juga sadar kalau suka sesuatu belum tentu berarti bidang itu bisa jadi sumber penghidupan yang stabil.</p>
+</blockquote>
+<blockquote class="blockquote">
 <p>Aku juga nggak terlalu tertarik sama kehidupan kerja yang ujung-ujungnya cuma ngejar profit perusahaan. Aku pengin kerja di bidang yang punya dampak nyata dan sesuai sama hal-hal yang aku peduliin. Jadi, aku agak bingung gimana caranya menyeimbangkan minat, idealisme, dan kebutuhan finansial.</p>
+</blockquote>
+<blockquote class="blockquote">
 <p>Menurut aku, yang paling membantu sekarang adalah membandingkan beberapa pilihan karier berdasarkan informasi yang konkret. Aku pengin tahu kondisi industri game Indonesia, peluang kerja buat programmer, kisaran gaji, kestabilan studio, dan prospek jangka panjangnya. Aku juga pengin tahu apakah ada jalur karier lain yang masih memungkinkan aku buat mengembangkan kemampuan teknis sekaligus melakukan sesuatu yang bermakna.</p>
+</blockquote>
+<blockquote class="blockquote">
 <p>Aku nggak pengin langsung mencoret game development cuma karena prospek kariernya kelihatan berisiko. Tapi aku juga nggak mau terlalu idealis sampai mengabaikan realitas di lapangan.</p>
+</blockquote>
+<blockquote class="blockquote">
 <p>Pada akhirnya, aku pengin lebih jelas soal pilihan karier yang bisa aku tekuni tanpa harus mengorbankan minat, kebutuhan finansial, dan hal-hal yang menurut aku penting dalam hidup. Untuk sekarang, aku masih pengin eksplorasi dulu. Aku butuh gambaran yang realistis buat jadi bahan pertimbangan, bukan jawaban yang langsung menentukan aku harus pilih apa.</p>
 </blockquote>
 </section>
@@ -718,7 +745,16 @@ ul.task-list li input[type="checkbox"] {
 <section id="e.-diskusi-hasil-riset-12-oktober-2026" class="level4">
 <h4 class="anchored" data-anchor-id="e.-diskusi-hasil-riset-12-oktober-2026">E. Diskusi Hasil Riset — 12 Oktober 2026</h4>
 <p>Pada 12 Oktober 2026, kami membahas hasil riset yang telah dikumpulkan.</p>
-<p>Pembahasan mencakup: - kondisi dan peluang industri game Indonesia; - pilihan pekerjaan programmer dan gambaran kompensasi; - perbandingan game development dengan software engineering; - keterampilan teknis yang dapat dikembangkan dan dialihkan; - kestabilan finansial dan prospek karier jangka panjang; - kreativitas dan dampak pekerjaan; - keterbatasan informasi yang tersedia.</p>
+<p>Pembahasan mencakup:</p>
+<ul>
+<li>kondisi dan peluang industri game Indonesia;</li>
+<li>pilihan pekerjaan programmer dan gambaran kompensasi;</li>
+<li>perbandingan game development dengan software engineering;</li>
+<li>keterampilan teknis yang dapat dikembangkan dan dialihkan;</li>
+<li>kestabilan finansial dan prospek karier jangka panjang;</li>
+<li>kreativitas dan dampak pekerjaan;</li>
+<li>keterbatasan informasi yang tersedia.</li>
+</ul>
 <p>Kami menyepakati bahwa game development tetap menjadi bidang yang menarik untuk dieksplorasi, tetapi belum perlu ditetapkan sebagai pilihan karier utama.</p>
 <p>Software engineering juga tetap terbuka sebagai pilihan karena cakupan pekerjaannya lebih luas dan keterampilan yang dikembangkan dapat digunakan pada berbagai industri.</p>
 <p>Sebagai tindak lanjut, kami sepakat untuk mempertahankan beberapa pilihan karier, mempelajari aspek teknis game development lebih lanjut, membandingkan keterampilan lintas bidang, dan mencoba proyek kecil untuk memperoleh gambaran langsung mengenai jenis pekerjaan yang paling menarik.</p>
@@ -775,6 +811,11 @@ ul.task-list li input[type="checkbox"] {
 <td>Dilaksanakan</td>
 </tr>
 <tr class="even">
+<td>Proyek eksplorasi teknis</td>
+<td>Prototipe Godot 4.5 untuk pergerakan karakter dan collision berhasil dijalankan dan diuji.</td>
+<td>Dilaksanakan</td>
+</tr>
+<tr class="odd">
 <td>Keputusan karier final</td>
 <td>Kedua pihak sepakat menjaga beberapa pilihan tetap terbuka.</td>
 <td>Belum ditetapkan</td>
@@ -787,9 +828,79 @@ ul.task-list li input[type="checkbox"] {
 <h3 class="anchored" data-anchor-id="analisis-perubahan-dari-initial-state-ke-action">5.6 Analisis Perubahan dari Initial State ke Action</h3>
 <p>Pada tahap awal, percakapan berisi kekhawatiran tentang kondisi industri dan masa depan karier. Setelah kebutuhan target diperjelas, solusi diarahkan pada pengumpulan informasi konkret.</p>
 <p>Pada tahap berikutnya, kami menyepakati pembagian tugas, kriteria perbandingan, tenggat, dan jadwal diskusi. Kesepakatan tersebut kemudian ditindaklanjuti melalui progress check, pertukaran hasil riset, dan diskusi.</p>
+<p>Setelah diskusi, eksplorasi dilanjutkan melalui proyek teknis kecil. Prototipe Godot berhasil dijalankan dengan fitur pergerakan empat arah dan collision yang sesuai dengan kriteria pengujian.</p>
 <p>Dengan demikian, proses komunikasi berkembang dari:</p>
-<p><strong>Kekhawatiran umum → validasi desired state → kebutuhan informasi konkret → pembagian tugas → riset → pertukaran hasil → diskusi → kesepakatan eksplorasi berikutnya.</strong></p>
+<p><strong>Kekhawatiran umum → validasi desired state → kebutuhan informasi konkret → pembagian tugas → riset → pertukaran hasil → diskusi → eksplorasi teknis → kesepakatan eksplorasi berikutnya.</strong></p>
 <p>Proses tersebut menunjukkan bahwa desired state tidak hanya dipahami secara konseptual, tetapi juga diterjemahkan menjadi tindakan yang memiliki ruang lingkup, tenggat, dan evidence pelaksanaan.</p>
+</section>
+<section id="evidence-tambahan-prototipe-godot-pergerakan-karakter-dan-collision" class="level3">
+<h3 class="anchored" data-anchor-id="evidence-tambahan-prototipe-godot-pergerakan-karakter-dan-collision">5.7 Evidence Tambahan: Prototipe Godot — Pergerakan Karakter dan Collision</h3>
+<p>Sebagai tindak lanjut diskusi 12 Oktober 2026, saya melakukan eksplorasi teknis game development melalui prototipe kecil menggunakan Godot 4.5 dan GDScript.</p>
+<p>Tujuan prototipe ini adalah mencoba implementasi dasar gameplay programming, terutama pergerakan karakter dan collision, untuk memperoleh pengalaman langsung dalam mengembangkan mekanisme permainan.</p>
+<p>Fitur yang diuji meliputi:</p>
+<ul>
+<li>pergerakan karakter ke empat arah;</li>
+<li>input keyboard untuk mengendalikan karakter;</li>
+<li>penggunaan grid map;</li>
+<li>collision terhadap dinding;</li>
+<li>pergerakan di area terbuka;</li>
+<li>pergerakan karakter di area sudut peta.</li>
+</ul>
+<p>Prototipe berhasil dijalankan. Pengujian dilakukan dengan mencoba pergerakan ke empat arah, menguji collision terhadap dinding, serta memeriksa pergerakan di area terbuka dan sudut peta.</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 33%">
+<col style="width: 33%">
+<col style="width: 33%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Fitur</th>
+<th>Pengujian</th>
+<th>Hasil</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Pergerakan ke atas</td>
+<td>Memberikan input keyboard ke arah atas.</td>
+<td>Berhasil</td>
+</tr>
+<tr class="even">
+<td>Pergerakan ke bawah</td>
+<td>Memberikan input keyboard ke arah bawah.</td>
+<td>Berhasil</td>
+</tr>
+<tr class="odd">
+<td>Pergerakan ke kiri</td>
+<td>Memberikan input keyboard ke arah kiri.</td>
+<td>Berhasil</td>
+</tr>
+<tr class="even">
+<td>Pergerakan ke kanan</td>
+<td>Memberikan input keyboard ke arah kanan.</td>
+<td>Berhasil</td>
+</tr>
+<tr class="odd">
+<td>Collision dinding</td>
+<td>Menggerakkan karakter ke arah dinding.</td>
+<td>Karakter tidak menembus dinding</td>
+</tr>
+<tr class="even">
+<td>Area terbuka</td>
+<td>Menggerakkan karakter di area yang tidak terhalang.</td>
+<td>Pergerakan berjalan sesuai input</td>
+</tr>
+<tr class="odd">
+<td>Area sudut peta</td>
+<td>Menguji pergerakan di sekitar sudut dan batas map.</td>
+<td>Pergerakan berjalan sesuai kondisi collision</td>
+</tr>
+</tbody>
+</table>
+<p>Hasil pengujian menunjukkan bahwa fitur yang diuji berjalan sesuai kriteria. Prototipe ini menjadi evidence awal bahwa eksplorasi teknis game development telah dilaksanakan, bukan sekadar direncanakan.</p>
+<p>Namun, prototipe tersebut masih terbatas pada pergerakan karakter dan collision dasar. Hasilnya belum cukup untuk menilai kecocokan karier secara menyeluruh atau membuktikan kemampuan mengembangkan game berskala besar.</p>
+<p>Evidence ini digunakan untuk menunjukkan pelaksanaan eksplorasi awal dan memberikan pengalaman teknis langsung. Evaluasi kecocokan karier masih memerlukan proyek yang lebih kompleks, pembelajaran lanjutan, dan pengalaman mengerjakan berbagai aspek pengembangan game.</p>
 </section>
 </section>
 <section id="featurebenefitvalueoutcome-chain" class="level2">
@@ -833,13 +944,17 @@ ul.task-list li input[type="checkbox"] {
 <h3 class="anchored" data-anchor-id="chain-ketiga-riset-bersama-dan-diskusi">6.2 Chain Ketiga: Riset Bersama dan Diskusi</h3>
 <p>Pembagian tugas berdasarkan fokus riset yang berbeda → informasi dikumpulkan dari dua perspektif → hasil saling diperiksa dan dibandingkan melalui kriteria yang disepakati → diskusi menjadi lebih konkret dan tidak hanya bergantung pada asumsi awal → kedua pihak dapat menentukan langkah eksplorasi berikutnya.</p>
 </section>
+<section id="chain-keempat-eksplorasi-teknis-melalui-prototipe" class="level3">
+<h3 class="anchored" data-anchor-id="chain-keempat-eksplorasi-teknis-melalui-prototipe">6.3 Chain Keempat: Eksplorasi Teknis melalui Prototipe</h3>
+<p>Mencoba prototipe kecil dengan Godot → mengimplementasikan pergerakan karakter dan collision → menguji mekanisme gameplay dasar secara langsung → memperoleh pengalaman teknis yang lebih konkret daripada sekadar membaca informasi industri → memiliki dasar awal untuk mengevaluasi minat dan tantangan teknis game development.</p>
+</section>
 <section id="hubungan-solusi-dengan-desired-state" class="level3">
-<h3 class="anchored" data-anchor-id="hubungan-solusi-dengan-desired-state">6.3 Hubungan Solusi dengan Desired State</h3>
+<h3 class="anchored" data-anchor-id="hubungan-solusi-dengan-desired-state">6.4 Hubungan Solusi dengan Desired State</h3>
 <p>Solusi berupa riset dan perbandingan jalur karier berkaitan langsung dengan desired state teman karena ia secara eksplisit meminta informasi konkret sebagai bahan pertimbangan.</p>
-<p>Feature berupa pengumpulan informasi menghasilkan benefit berupa gambaran peluang dan persyaratan yang lebih jelas. Benefit tersebut memiliki value karena membantu teman menimbang minat teknis, kebutuhan finansial, dan nilai pribadi.</p>
-<p>Outcome yang diharapkan adalah kemampuan mengevaluasi pilihan karier dengan lebih terarah.</p>
-<p>Namun, chain tersebut tetap merupakan model hubungan solusi dan outcome, bukan jaminan hasil. Informasi industri tidak otomatis menghilangkan ketidakpastian, menjamin pekerjaan, atau menentukan pilihan terbaik bagi seseorang.</p>
-<p>Evidence pelaksanaan riset dan diskusi sudah tersedia, tetapi keberhasilan jangka panjang dalam menentukan kecocokan karier masih perlu diperiksa melalui pengalaman langsung dan eksplorasi berikutnya.</p>
+<p>Feature berupa pengumpulan informasi menghasilkan benefit berupa gambaran peluang dan persyaratan yang lebih jelas. Benefit tersebut memiliki value karena membantu teman menimbang minat teknis, kebutuhan finansial, dan nilai pribadi. Outcome yang diharapkan adalah kemampuan mengevaluasi pilihan karier dengan lebih terarah.</p>
+<p>Eksplorasi teknis melalui prototipe juga berkaitan dengan kebutuhan untuk memperoleh pengalaman langsung. Implementasi pergerakan karakter dan collision membantu menguji sebagian aspek teknis game development dalam skala kecil.</p>
+<p>Namun, chain tersebut tetap merupakan model hubungan solusi dan outcome, bukan jaminan hasil. Informasi industri tidak otomatis menghilangkan ketidakpastian, menjamin pekerjaan, atau menentukan pilihan terbaik bagi seseorang. Prototipe sederhana juga tidak otomatis membuktikan kecocokan karier.</p>
+<p>Evidence pelaksanaan riset, diskusi, dan prototipe sudah tersedia, tetapi keberhasilan jangka panjang dalam menentukan kecocokan karier masih perlu diperiksa melalui pengalaman langsung dan eksplorasi berikutnya.</p>
 </section>
 </section>
 <section id="risk-dan-evidence-threshold" class="level2">
@@ -914,6 +1029,18 @@ ul.task-list li input[type="checkbox"] {
 <td>Diskusi menghasilkan kesepakatan tindak lanjut yang realistis.</td>
 <td>Menentukan bidang yang tetap terbuka dan mencoba proyek kecil untuk mengevaluasi kecocokan.</td>
 </tr>
+<tr class="even">
+<td>Prototipe terlalu sederhana untuk menilai kecocokan karier.</td>
+<td>Keberhasilan fitur dasar dianggap sebagai bukti bahwa seluruh bidang game development pasti cocok.</td>
+<td>Evaluasi dibatasi pada fitur yang benar-benar diuji dan pengalaman yang diperoleh.</td>
+<td>Menggunakan hasil prototipe sebagai evidence eksplorasi awal, bukan kesimpulan karier final.</td>
+</tr>
+<tr class="odd">
+<td>Pengujian hanya berfokus pada fitur dasar.</td>
+<td>Masalah pada mekanisme yang lebih kompleks tidak teridentifikasi.</td>
+<td>Pengujian mencakup input, pergerakan, collision, dan kondisi map yang digunakan dalam prototipe.</td>
+<td>Menambah kompleksitas secara bertahap pada proyek eksplorasi berikutnya.</td>
+</tr>
 </tbody>
 </table>
 <section id="acceptable-risk" class="level3">
@@ -922,6 +1049,7 @@ ul.task-list li input[type="checkbox"] {
 <p>Risiko yang masih dapat diterima adalah membuat keputusan sementara berdasarkan evidence yang cukup, selama keterbatasannya dipahami dan keputusan tersebut dapat dievaluasi kembali.</p>
 <p>Risiko yang tidak ingin saya ambil adalah membuat keputusan besar hanya berdasarkan opini, satu contoh lowongan, satu angka gaji, atau kesimpulan umum yang tidak didukung data.</p>
 <p>Saya juga menerima bahwa hasil riset dapat menunjukkan kelebihan dan kekurangan pada semua pilihan karier. Hasil tersebut tidak harus menghasilkan satu jawaban yang mutlak benar.</p>
+<p>Dalam eksplorasi teknis, saya menerima risiko bahwa prototipe awal belum mencakup kompleksitas game development secara menyeluruh. Hasil pengujian dasar hanya digunakan untuk mengevaluasi fitur yang telah dibuat, bukan untuk menggeneralisasi kemampuan atau kecocokan karier.</p>
 </section>
 <section id="evidence-threshold" class="level3">
 <h3 class="anchored" data-anchor-id="evidence-threshold">7.2 Evidence Threshold</h3>
@@ -937,6 +1065,8 @@ ul.task-list li input[type="checkbox"] {
 <li>Hasil riset memiliki keterbatasan yang dinyatakan secara terbuka.</li>
 <li>Kesepakatan tindakan dapat ditelusuri melalui evidence komunikasi.</li>
 <li>Tindak lanjut didasarkan pada hasil diskusi, bukan asumsi bahwa salah satu pilihan pasti lebih baik.</li>
+<li>Pengujian prototipe dicatat berdasarkan fitur dan kondisi yang benar-benar diuji.</li>
+<li>Kesimpulan dari prototipe dibatasi pada pengalaman eksplorasi teknis awal.</li>
 </ol>
 <p>Dengan batas tersebut, saya dapat menghindari kesimpulan yang terlalu luas dan membuat analisis lebih sesuai dengan kebutuhan target.</p>
 </section>
@@ -964,7 +1094,8 @@ ul.task-list li input[type="checkbox"] {
 <p>Hasil diskusi menunjukkan bahwa game development tetap menarik dari sisi kreativitas dan tantangan teknis, sedangkan software engineering memiliki cakupan pekerjaan yang lebih luas.</p>
 <p>Kami sepakat menjaga keduanya sebagai pilihan yang sama-sama terbuka.</p>
 <p>Sebagai tindak lanjut, kami mempertimbangkan eksplorasi teknis game development, perbandingan keterampilan yang dapat digunakan lintas bidang, dan proyek kecil untuk memperoleh gambaran langsung mengenai jenis pekerjaan yang paling menarik.</p>
-<p>Adaptasi ini tidak berarti hasil riset sudah menentukan kecocokan karier. Pengalaman langsung melalui proyek masih diperlukan untuk menguji minat dan keterampilan dalam praktik.</p>
+<p>Eksplorasi teknis tersebut kemudian diwujudkan melalui prototipe Godot kecil. Saya mencoba pergerakan karakter empat arah, input keyboard, grid map, dan collision terhadap dinding. Prototipe berhasil dijalankan dan fitur-fitur yang diuji berjalan sesuai kriteria.</p>
+<p>Adaptasi ini tidak berarti hasil riset atau prototipe sudah menentukan kecocokan karier. Pengalaman melalui proyek yang lebih kompleks masih diperlukan untuk menguji minat dan keterampilan dalam praktik.</p>
 </section>
 </section>
 <section id="agreement-dan-rencana-tindakan" class="level2">
@@ -974,8 +1105,9 @@ ul.task-list li input[type="checkbox"] {
 <p>Desired state teman telah divalidasi melalui respons aktual. Ia membutuhkan gambaran realistis untuk mempertimbangkan pilihan karier, bukan jawaban yang langsung menentukan pilihannya.</p>
 <p>Setelah kebutuhan tersebut diperjelas, kami melakukan tindak lanjut dan menyepakati pembagian tugas, kriteria riset, tenggat, serta jadwal diskusi.</p>
 <p>Kesepakatan tersebut tidak hanya bersifat rencana. Evidence komunikasi menunjukkan bahwa masing-masing pihak melakukan riset, mengirimkan hasil, mengonfirmasi penerimaan, dan mengikuti diskusi lanjutan.</p>
+<p>Diskusi kemudian menghasilkan tindak lanjut berupa eksplorasi teknis. Prototipe Godot kecil berhasil dijalankan untuk mencoba pergerakan karakter dan collision sebagai implementasi dasar gameplay programming.</p>
 <p>Status yang paling akurat adalah:</p>
-<p><strong>Desired state tervalidasi, pembagian tugas dan jadwal disepakati, riset dilaksanakan, hasil dipertukarkan, dan diskusi dilakukan. Keputusan karier final belum ditetapkan.</strong></p>
+<p><strong>Desired state tervalidasi, pembagian tugas dan jadwal disepakati, riset dilaksanakan, hasil dipertukarkan, diskusi dilakukan, dan eksplorasi teknis melalui prototipe telah dilaksanakan. Keputusan karier final belum ditetapkan.</strong></p>
 </section>
 <section id="rencana-tindakan-dan-status-pelaksanaan" class="level3">
 <h3 class="anchored" data-anchor-id="rencana-tindakan-dan-status-pelaksanaan">9.2 Rencana Tindakan dan Status Pelaksanaan</h3>
@@ -1064,8 +1196,20 @@ ul.task-list li input[type="checkbox"] {
 <tr class="even">
 <td>12</td>
 <td>Mencoba proyek kecil untuk mengevaluasi kecocokan teknis.</td>
-<td>Belum ada evidence pelaksanaan proyek dalam dokumen ini.</td>
-<td>Belum dilakukan / tindak lanjut</td>
+<td>Prototipe Godot 4.5 untuk pergerakan karakter dan collision berhasil dijalankan serta diuji.</td>
+<td>Dilaksanakan</td>
+</tr>
+<tr class="odd">
+<td>13</td>
+<td>Menguji fitur prototipe berdasarkan kriteria dasar.</td>
+<td>Pengujian pergerakan empat arah, collision dinding, area terbuka, dan sudut peta.</td>
+<td>Dilaksanakan dan berhasil</td>
+</tr>
+<tr class="even">
+<td>14</td>
+<td>Mengembangkan eksplorasi teknis ke proyek yang lebih kompleks.</td>
+<td>Prototipe saat ini masih terbatas pada mekanisme dasar.</td>
+<td>Tindak lanjut</td>
 </tr>
 </tbody>
 </table>
@@ -1083,8 +1227,12 @@ ul.task-list li input[type="checkbox"] {
 <li>Diskusi lanjutan dilaksanakan sesuai jadwal yang disepakati.</li>
 <li>Diskusi menghasilkan pemahaman dan tindak lanjut yang realistis.</li>
 <li>Keputusan karier tidak dipaksakan berdasarkan evidence yang terbatas.</li>
+<li>Prototipe dapat dijalankan dan fitur yang diuji berjalan sesuai kriteria.</li>
+<li>Pengujian mencakup pergerakan empat arah, collision terhadap dinding, area terbuka, dan sudut peta.</li>
+<li>Kesimpulan dari proyek eksplorasi dibatasi pada fitur dan pengalaman yang benar-benar diuji.</li>
 </ol>
-<p>Pada tahap ini, keberhasilan komunikasi dan pelaksanaan riset awal telah didukung evidence. Namun, keberhasilan jangka panjang dalam menentukan kecocokan karier belum dapat disimpulkan karena proyek eksplorasi berikutnya belum dilakukan.</p>
+<p>Pada tahap ini, keberhasilan komunikasi dan pelaksanaan riset awal telah didukung evidence. Eksplorasi teknis juga telah dilaksanakan melalui prototipe Godot yang berhasil dijalankan dan diuji.</p>
+<p>Namun, keberhasilan jangka panjang dalam menentukan kecocokan karier belum dapat disimpulkan karena prototipe masih sederhana dan pengalaman pengembangan proyek yang lebih kompleks masih diperlukan.</p>
 </section>
 </section>
 <section id="analisis-komunikasi" class="level2">
@@ -1118,12 +1266,12 @@ ul.task-list li input[type="checkbox"] {
 <td>Saya menyesuaikan pendekatan berdasarkan kebutuhan yang disampaikan teman. Fokus solusi diarahkan pada perbandingan beberapa jalur karier, bukan sekadar meyakinkan teman agar tetap mengejar game development.</td>
 </tr>
 <tr class="odd">
-<td><strong>Agreement/action</strong></td>
-<td>Pembagian tugas, kriteria riset, tenggat, dan jadwal diskusi disepakati secara eksplisit. Evidence lanjutan menunjukkan riset dilakukan, hasil dipertukarkan, dan diskusi terlaksana.</td>
+<td><strong>Agreement &amp; action</strong></td>
+<td>Pembagian tugas, kriteria riset, tenggat, dan jadwal diskusi disepakati secara eksplisit. Evidence lanjutan menunjukkan riset dilakukan, hasil dipertukarkan, dan diskusi terlaksana. Prototipe teknis juga berhasil dijalankan sebagai tindak lanjut eksplorasi.</td>
 </tr>
 <tr class="even">
 <td><strong>Relationship outcome</strong></td>
-<td>Proses komunikasi menghasilkan pemahaman yang lebih konkret, pelaksanaan riset bersama, dan kesepakatan eksplorasi berikutnya. Keputusan karier tetap menjadi hak masing-masing dan belum ditetapkan secara final.</td>
+<td>Proses komunikasi menghasilkan pemahaman yang lebih konkret, pelaksanaan riset bersama, eksplorasi teknis awal, dan kesepakatan eksplorasi berikutnya. Keputusan karier tetap menjadi hak masing-masing dan belum ditetapkan secara final.</td>
 </tr>
 </tbody>
 </table>
@@ -1132,7 +1280,18 @@ ul.task-list li input[type="checkbox"] {
 <p>Evaluasi awal Ticket 1306 memberikan skor 18 dan status PERLU REVISI. Masalah utamanya adalah belum adanya evidence eksplisit mengenai pembagian tugas riset dan jadwal diskusi lanjutan.</p>
 <p>Prioritas perbaikan dari evaluator adalah mengonfirmasi pembagian tugas dan jadwal secara langsung serta menyediakan evidence percakapan yang menunjukkan kesepakatan tersebut.</p>
 <p>Pada revisi ini, kekurangan tersebut ditindaklanjuti dengan evidence komunikasi 5–12 Oktober 2026.</p>
-<p>Evidence baru mencakup: - pembagian tugas spesifik pada 5 Oktober; - kriteria riset bersama; - tenggat pengumpulan hasil pada 9 Oktober; - progress check pada 8 Oktober; - pertukaran hasil riset pada 9 Oktober; - konfirmasi jadwal diskusi pada 11 Oktober; - diskusi hasil pada 12 Oktober; - kesepakatan untuk mempertahankan beberapa pilihan karier dan melakukan eksplorasi berikutnya.</p>
+<p>Evidence baru mencakup:</p>
+<ul>
+<li>pembagian tugas spesifik pada 5 Oktober;</li>
+<li>kriteria riset bersama;</li>
+<li>tenggat pengumpulan hasil pada 9 Oktober;</li>
+<li>progress check pada 8 Oktober;</li>
+<li>pertukaran hasil riset pada 9 Oktober;</li>
+<li>konfirmasi jadwal diskusi pada 11 Oktober;</li>
+<li>diskusi hasil pada 12 Oktober;</li>
+<li>kesepakatan untuk mempertahankan beberapa pilihan karier dan melakukan eksplorasi berikutnya;</li>
+<li>pelaksanaan prototipe Godot untuk mengevaluasi aspek teknis game development.</li>
+</ul>
 <p>Dengan demikian, masalah utama yang disebutkan evaluator telah ditindaklanjuti melalui evidence yang relevan.</p>
 <p>Saya tidak mengklaim bahwa revisi ini otomatis menjamin skor penuh. Penilaian akhir tetap bergantung pada pemeriksaan evaluator terhadap evidence dan kesesuaian rubrik.</p>
 </section>
@@ -1142,7 +1301,16 @@ ul.task-list li input[type="checkbox"] {
 <p>AI digunakan untuk membantu mengorganisasi analisis, menyusun struktur dokumen, mengembangkan tabel perbandingan, dan mengidentifikasi lompatan logika dalam feature–benefit–value–outcome chain.</p>
 <section id="alat-dan-peran-ai" class="level3">
 <h3 class="anchored" data-anchor-id="alat-dan-peran-ai">11.1 Alat dan Peran AI</h3>
-<p>ChatGPT digunakan untuk membantu: - menyusun struktur analisis current state dan desired state; - mengorganisasi pertanyaan riset; - membuat tabel perbandingan jalur karier; - mengidentifikasi risiko dan keterbatasan evidence; - menyusun dokumentasi agreement, action, response, dan adaptation; - memeriksa konsistensi antara evidence komunikasi dan kesimpulan.</p>
+<p>ChatGPT digunakan untuk membantu:</p>
+<ul>
+<li>menyusun struktur analisis current state dan desired state;</li>
+<li>mengorganisasi pertanyaan riset;</li>
+<li>membuat tabel perbandingan jalur karier;</li>
+<li>mengidentifikasi risiko dan keterbatasan evidence;</li>
+<li>menyusun dokumentasi agreement, action, response, dan adaptation;</li>
+<li>memeriksa konsistensi antara evidence komunikasi dan kesimpulan;</li>
+<li>mengorganisasi dokumentasi pengujian prototipe dan batas kesimpulannya.</li>
+</ul>
 </section>
 <section id="prompt-atau-instruksi-penting" class="level3">
 <h3 class="anchored" data-anchor-id="prompt-atau-instruksi-penting">11.2 Prompt atau Instruksi Penting</h3>
@@ -1154,6 +1322,7 @@ ul.task-list li input[type="checkbox"] {
 <p>Isi akhirnya disesuaikan dengan pesan aktual teman, kesepakatan yang telah dilakukan, hasil riset, dan status evidence.</p>
 <p>Saya tidak menggunakan dialog buatan sebagai pengganti percakapan nyata. Evidence agreement dan action ditulis berdasarkan percakapan yang telah disampaikan sebagai bukti pelaksanaan.</p>
 <p>Saya juga tidak menganggap angka gaji, jumlah lowongan, atau klaim mengenai industri sebagai fakta sebelum memeriksa sumbernya. Data riset tetap perlu dibaca berdasarkan konteks dan keterbatasannya.</p>
+<p>Dokumentasi prototipe digunakan untuk merapikan laporan pengujian. Keberhasilan pengujian tetap didasarkan pada pelaksanaan prototipe dan hasil yang diperiksa, bukan semata-mata output AI.</p>
 </section>
 <section id="pemeriksaan-accuracy-privacy-dan-authority" class="level3">
 <h3 class="anchored" data-anchor-id="pemeriksaan-accuracy-privacy-dan-authority">11.4 Pemeriksaan Accuracy, Privacy, dan Authority</h3>
@@ -1167,6 +1336,7 @@ ul.task-list li input[type="checkbox"] {
 <h3 class="anchored" data-anchor-id="apa-yang-tetap-saya-pelajari-sebagai-manusia">11.5 Apa yang Tetap Saya Pelajari sebagai Manusia</h3>
 <p>Saya tetap bertanggung jawab untuk memahami kebutuhan target, memeriksa informasi, menilai kualitas evidence, dan menentukan keputusan yang sesuai dengan situasi pribadi.</p>
 <p>AI dapat membantu mengorganisasi informasi, tetapi tidak menggantikan percakapan langsung untuk memahami kebutuhan teman. Keputusan karier tetap membutuhkan pertimbangan manusia terhadap minat, kemampuan, kondisi finansial, dan prioritas pribadi.</p>
+<p>Pengujian prototipe juga memberikan pengalaman langsung yang tidak dapat digantikan oleh pembacaan informasi karier saja. Saya perlu mengimplementasikan fitur, menjalankannya, dan memeriksa apakah perilaku sistem sesuai dengan kriteria pengujian.</p>
 </section>
 </section>
 <section id="feedback-dan-tindak-lanjut" class="level2">
@@ -1178,19 +1348,34 @@ ul.task-list li input[type="checkbox"] {
 <p>Teman menyatakan bahwa ia membutuhkan gambaran konkret mengenai peluang kerja, kisaran gaji, kestabilan studio, prospek jangka panjang, dan alternatif karier yang masih memberi ruang bagi kemampuan teknis serta pekerjaan yang bermakna.</p>
 <p>Pada 5 Oktober, teman menyetujui pembagian tugas riset. Pada 8 Oktober, kami membahas perkembangan dan pentingnya mencatat sumber serta keterbatasan data.</p>
 <p>Pada 9 Oktober, kedua pihak menyelesaikan dan bertukar ringkasan riset. Pada 12 Oktober, hasilnya dibahas bersama.</p>
-<p>Feedback dan kesepakatan tersebut menunjukkan bahwa komunikasi menghasilkan respons yang dapat ditindaklanjuti. Namun, belum ada evidence bahwa eksplorasi proyek kecil yang disepakati telah dilakukan atau bahwa keputusan karier final telah dibuat.</p>
+<p>Sebagai tindak lanjut diskusi, saya mencoba prototipe Godot kecil untuk menguji mekanisme gameplay dasar. Prototipe berhasil dijalankan dan fitur yang diuji berjalan sesuai kriteria.</p>
+<p>Feedback dan kesepakatan tersebut menunjukkan bahwa komunikasi menghasilkan respons yang dapat ditindaklanjuti. Namun, belum ada evidence bahwa eksplorasi proyek yang lebih kompleks telah dilakukan atau bahwa keputusan karier final telah dibuat.</p>
 </section>
 <section id="adaptationreplay" class="level3">
 <h3 class="anchored" data-anchor-id="adaptationreplay">12.2 Adaptation/Replay</h3>
 <p>Pada awalnya, kekhawatiran mengenai masa depan karier masih bersifat umum. Setelah teman menjelaskan prioritasnya, saya menyesuaikan pendekatan menjadi riset terstruktur.</p>
-<p>Pembagian tugas dibuat berdasarkan kebutuhan yang berbeda: - saya meneliti kondisi industri, peluang kerja programmer, kompensasi, dan keberlanjutan studio; - teman membandingkan jalur karier, kompetensi, dan ruang eksplorasi teknis serta kreativitas.</p>
+<p>Pembagian tugas dibuat berdasarkan kebutuhan yang berbeda:</p>
+<ul>
+<li>saya meneliti kondisi industri, peluang kerja programmer, kompensasi, dan keberlanjutan studio;</li>
+<li>teman membandingkan jalur karier, kompetensi, dan ruang eksplorasi teknis serta kreativitas.</li>
+</ul>
 <p>Progress check digunakan untuk memeriksa perkembangan. Hasil riset kemudian dipertukarkan dan dibahas berdasarkan kriteria yang sama.</p>
 <p>Diskusi menghasilkan kesepakatan untuk tidak langsung menetapkan game development sebagai pilihan utama, tetapi mempertahankannya sebagai bidang eksplorasi bersama software engineering dan bidang teknologi lain.</p>
+<p>Tindak lanjut teknis dilakukan dengan mencoba prototipe kecil Godot yang mencakup pergerakan karakter dan collision. Hasil pengujian membantu memperoleh pengalaman langsung dalam implementasi gameplay programming dasar.</p>
 </section>
 <section id="next-practice" class="level3">
 <h3 class="anchored" data-anchor-id="next-practice">12.3 Next Practice</h3>
-<p>Tindakan berikutnya adalah: 1. Mempelajari lebih lanjut aspek teknis game development, terutama gameplay programming dan game engine. 2. Membandingkan keterampilan yang dapat digunakan lintas bidang teknologi. 3. Menentukan proyek kecil yang dapat memberikan gambaran langsung mengenai jenis pekerjaan yang paling menarik. 4. Mengevaluasi pengalaman proyek berdasarkan minat, tantangan teknis, kreativitas, dan kemampuan yang berkembang. 5. Menjaga beberapa pilihan karier tetap terbuka sambil memperoleh pengalaman langsung.</p>
-<p>Proyek kecil tersebut merupakan tindak lanjut yang disepakati, bukan evidence pelaksanaan yang sudah tersedia dalam dokumen ini.</p>
+<p>Tindakan berikutnya adalah:</p>
+<ol type="1">
+<li>Mengembangkan prototipe menjadi proyek yang lebih kompleks secara bertahap.</li>
+<li>Mempelajari lebih lanjut aspek teknis game development, terutama gameplay programming dan game engine.</li>
+<li>Membandingkan keterampilan yang dapat digunakan lintas bidang teknologi.</li>
+<li>Mengevaluasi pengalaman proyek berdasarkan minat, tantangan teknis, kreativitas, dan kemampuan yang berkembang.</li>
+<li>Menjaga beberapa pilihan karier tetap terbuka sambil memperoleh pengalaman langsung.</li>
+<li>Menguji fitur tambahan dengan kriteria pengujian yang lebih jelas, termasuk mekanisme gameplay dan struktur proyek.</li>
+<li>Mencatat hasil pengujian dan keterbatasan proyek agar evaluasi tidak hanya berdasarkan kesan subjektif.</li>
+</ol>
+<p>Prototipe dasar pergerakan karakter dan collision telah dilaksanakan. Pengembangan proyek yang lebih kompleks merupakan tindak lanjut, bukan evidence pelaksanaan yang sudah tersedia dalam dokumen ini.</p>
 </section>
 </section>
 <section id="refleksi" class="level2">
@@ -1201,7 +1386,9 @@ ul.task-list li input[type="checkbox"] {
 <p>Saya belajar bahwa komunikasi yang efektif perlu bergerak dari pemahaman menuju agreement dan action. Memahami kebutuhan saja belum cukup jika belum ada langkah pelaksanaan yang konkret. Pembagian tugas, kriteria riset, tenggat, dan jadwal diskusi membantu mengubah kebutuhan yang abstrak menjadi tindakan yang dapat diperiksa.</p>
 <p>Progress check juga menjadi bagian penting karena kesepakatan tidak selalu berjalan otomatis. Dengan memeriksa perkembangan dan keterbatasan sumber, kami dapat menjaga agar hasil riset tidak hanya selesai, tetapi juga lebih bertanggung jawab dalam penggunaannya.</p>
 <p>Hasil diskusi menunjukkan bahwa riset tidak harus menghasilkan satu keputusan final. Kami dapat memperoleh pemahaman yang lebih baik sekaligus mempertahankan beberapa pilihan karier untuk dieksplorasi.</p>
-<p>Langkah berikutnya adalah memperoleh pengalaman langsung melalui proyek kecil. Dengan demikian, keputusan selanjutnya dapat didasarkan pada gabungan informasi industri, keterampilan yang dibutuhkan, dan pengalaman mengerjakan sesuatu secara nyata.</p>
+<p>Tindak lanjut melalui prototipe Godot memberi saya kesempatan untuk mencoba aspek teknis game development secara langsung. Saya mengimplementasikan pergerakan karakter empat arah dan collision, kemudian menjalankan pengujian pada dinding, area terbuka, dan sudut peta. Prototipe berhasil dijalankan dan fitur yang diuji berjalan sesuai kriteria.</p>
+<p>Pengalaman ini memberikan evidence awal bahwa saya telah melakukan eksplorasi teknis, bukan hanya mengumpulkan informasi tentang industri. Namun, saya menyadari bahwa prototipe sederhana belum cukup untuk menentukan kecocokan karier secara menyeluruh. Pengalaman berikutnya perlu mencakup pengembangan fitur yang lebih kompleks, pemecahan masalah teknis yang lebih beragam, dan evaluasi terhadap proses pengerjaan.</p>
+<p>Langkah berikutnya adalah memperoleh pengalaman langsung melalui proyek yang lebih kompleks. Dengan demikian, keputusan selanjutnya dapat didasarkan pada gabungan informasi industri, keterampilan yang dibutuhkan, dan pengalaman mengerjakan sesuatu secara nyata.</p>
 </section>
 <section id="self-assessment" class="level2">
 <h2 class="anchored" data-anchor-id="self-assessment">14. Self-assessment</h2>
@@ -1242,13 +1429,14 @@ ul.task-list li input[type="checkbox"] {
 <tr class="odd">
 <td>Agreement, Action &amp; Relationship</td>
 <td style="text-align: right;">4</td>
-<td>Saya mendokumentasikan pembagian tugas, kriteria riset, tenggat, pertukaran hasil, jadwal diskusi, dan kesepakatan tindak lanjut berdasarkan evidence komunikasi.</td>
+<td>Saya mendokumentasikan pembagian tugas, kriteria riset, tenggat, pertukaran hasil, jadwal diskusi, dan kesepakatan tindak lanjut. Saya juga melaksanakan eksplorasi teknis melalui prototipe Godot dan menguji fitur yang dibuat.</td>
 </tr>
 </tbody>
 </table>
 <p><strong>Total: 20/20 — self-assessment</strong></p>
 <p>Skor ini merupakan penilaian mandiri berdasarkan analisis dan evidence komunikasi yang tersedia.</p>
 <p>Validasi desired state telah diperkuat melalui pesan aktual teman. Agreement dan action juga telah didokumentasikan melalui percakapan 5–12 Oktober 2026 serta hasil riset dan catatan diskusi.</p>
+<p>Eksplorasi teknis melalui prototipe Godot telah dilaksanakan dan diuji. Namun, hasil tersebut tetap dibatasi sebagai evidence pengalaman teknis awal, bukan bukti kecocokan karier secara menyeluruh.</p>
 </section>
 <section id="kesimpulan" class="level2">
 <h2 class="anchored" data-anchor-id="kesimpulan">15. Kesimpulan</h2>
@@ -1256,8 +1444,10 @@ ul.task-list li input[type="checkbox"] {
 <p>Pesan lanjutan teman mengonfirmasi bahwa ia membutuhkan informasi konkret untuk membandingkan game development, software engineering, dan bidang teknologi lain. Prioritasnya mencakup kestabilan finansial, prospek jangka panjang, pengembangan kemampuan teknis, kreativitas, dan pekerjaan yang bermakna.</p>
 <p>Kebutuhan tersebut kemudian diterjemahkan menjadi kesepakatan riset. Pada 5 Oktober, kami menetapkan pembagian tugas, kriteria perbandingan, tenggat, dan jadwal diskusi. Progress check dilakukan pada 8 Oktober, hasil riset dipertukarkan pada 9 Oktober, jadwal diskusi dikonfirmasi pada 11 Oktober, dan diskusi dilaksanakan pada 12 Oktober.</p>
 <p>Hasil riset dan diskusi membantu kami melihat bahwa game development tetap menarik dari sisi kreativitas dan tantangan teknis, sedangkan software engineering memiliki cakupan pekerjaan yang lebih luas. Kami sepakat menjaga keduanya sebagai pilihan yang terbuka dan melanjutkan eksplorasi melalui proyek kecil.</p>
-<p>Dengan demikian, revisi ini telah menindaklanjuti kekurangan utama pada LLM Ticket 1306, yaitu evidence eksplisit mengenai pembagian tugas dan jadwal diskusi. Evidence baru menunjukkan bahwa agreement telah disepakati dan dilaksanakan, bukan hanya direncanakan.</p>
+<p>Sebagai tindak lanjut, prototipe Godot 4.5 untuk pergerakan karakter dan collision berhasil dijalankan. Pengujian mencakup pergerakan empat arah, collision terhadap dinding, area terbuka, dan sudut peta. Fitur yang diuji berjalan sesuai kriteria. Hal ini memberikan evidence bahwa eksplorasi teknis game development telah dilaksanakan.</p>
+<p>Dengan demikian, revisi ini telah menindaklanjuti kekurangan utama pada LLM Ticket 1306, yaitu evidence eksplisit mengenai pembagian tugas dan jadwal diskusi. Evidence baru menunjukkan bahwa agreement telah disepakati dan dilaksanakan, bukan hanya direncanakan. Tindak lanjut berupa prototipe juga telah dilakukan dan diuji.</p>
 <p>Tujuan saya bukan menentukan pilihan karier untuk teman, melainkan membantu menyediakan dasar pertimbangan yang realistis agar ia dapat mengevaluasi pilihan sesuai minat, kebutuhan finansial, dan nilai pribadinya.</p>
+<p>Eksplorasi teknis yang telah dilakukan juga belum menentukan keputusan karier final. Pengalaman melalui proyek yang lebih kompleks masih diperlukan untuk mengevaluasi kecocokan minat, kemampuan, dan kebutuhan industri secara lebih menyeluruh.</p>
 <section id="assessment-dosen" class="level3 assessor-only">
 <h3 class="anchored" data-anchor-id="assessment-dosen">Assessment Dosen</h3>
 <p><strong>Skor:</strong> — / 20</p>
@@ -1514,8 +1704,148 @@ Sumber: Paylab Indonesia</p></li>
 <li><p><strong>Komdigi, Indeks Masyarakat Digital Indonesia 2025</strong>, bagian kebutuhan keterampilan digital. Digunakan sebagai konteks tambahan untuk membahas keterampilan teknologi lintas industri.</p></li>
 </ol>
 <p><strong>Catatan batas sumber:</strong> Rangkuman riset ini merupakan bahan pertimbangan awal. Angka gaji dan gambaran industri tidak digunakan sebagai jaminan kondisi pasar kerja atau kepastian prospek karier. Setiap sumber perlu dibaca dengan memperhatikan periode, cakupan, metode pengumpulan data, dan keterbatasannya.</p>
+</section>
+<section id="lampiran-5.-prototipe-pergerakan-karakter-dan-collision-godot-4.5" class="level1">
+<h1>Lampiran 5. Prototipe Pergerakan Karakter dan Collision — Godot 4.5</h1>
+<section id="tujuan" class="level2">
+<h2 class="anchored" data-anchor-id="tujuan">1. Tujuan</h2>
+<p>Prototipe ini dibuat sebagai eksplorasi teknis awal untuk mencoba gameplay programming dan memperoleh pengalaman langsung dalam implementasi mekanisme permainan.</p>
+<p>Fokus pengujian adalah pergerakan karakter, input keyboard, grid map, dan collision terhadap dinding.</p>
+</section>
+<section id="tools-dan-teknologi" class="level2">
+<h2 class="anchored" data-anchor-id="tools-dan-teknologi">2. Tools dan Teknologi</h2>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th>Komponen</th>
+<th>Teknologi</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Game engine</td>
+<td>Godot 4.5</td>
+</tr>
+<tr class="even">
+<td>Bahasa pemrograman</td>
+<td>GDScript</td>
+</tr>
+<tr class="odd">
+<td>Mekanisme yang diuji</td>
+<td>Character movement dan collision</td>
+</tr>
+<tr class="even">
+<td>Sistem map</td>
+<td>Grid map dengan area terbuka dan dinding</td>
+</tr>
+<tr class="odd">
+<td>Input</td>
+<td>Keyboard</td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="fitur-yang-diimplementasikan" class="level2">
+<h2 class="anchored" data-anchor-id="fitur-yang-diimplementasikan">3. Fitur yang Diimplementasikan</h2>
+<ul>
+<li>Pergerakan karakter ke empat arah.</li>
+<li>Input keyboard untuk mengendalikan karakter.</li>
+<li>Penggunaan grid map.</li>
+<li>Collision terhadap dinding.</li>
+<li>Pergerakan di area terbuka.</li>
+<li>Pergerakan di sekitar sudut dan batas peta.</li>
+</ul>
+</section>
+<section id="langkah-pengujian" class="level2">
+<h2 class="anchored" data-anchor-id="langkah-pengujian">4. Langkah Pengujian</h2>
+<p>Pengujian dilakukan dengan menjalankan prototipe dan mencoba fitur yang telah diimplementasikan.</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 25%">
+<col style="width: 18%">
+<col style="width: 18%">
+<col style="width: 18%">
+<col style="width: 18%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: right;">No.</th>
+<th>Fitur</th>
+<th>Langkah pengujian</th>
+<th>Kriteria keberhasilan</th>
+<th>Hasil</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: right;">1</td>
+<td>Gerak ke atas</td>
+<td>Memberikan input keyboard ke arah atas</td>
+<td>Karakter bergerak sesuai input</td>
+<td>Berhasil</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">2</td>
+<td>Gerak ke bawah</td>
+<td>Memberikan input keyboard ke arah bawah</td>
+<td>Karakter bergerak sesuai input</td>
+<td>Berhasil</td>
+</tr>
+<tr class="odd">
+<td style="text-align: right;">3</td>
+<td>Gerak ke kiri</td>
+<td>Memberikan input keyboard ke arah kiri</td>
+<td>Karakter bergerak sesuai input</td>
+<td>Berhasil</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">4</td>
+<td>Gerak ke kanan</td>
+<td>Memberikan input keyboard ke arah kanan</td>
+<td>Karakter bergerak sesuai input</td>
+<td>Berhasil</td>
+</tr>
+<tr class="odd">
+<td style="text-align: right;">5</td>
+<td>Collision dinding</td>
+<td>Menggerakkan karakter ke arah dinding</td>
+<td>Karakter tidak menembus dinding</td>
+<td>Berhasil</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">6</td>
+<td>Area terbuka</td>
+<td>Menggerakkan karakter di area yang tidak terhalang</td>
+<td>Karakter dapat bergerak sesuai input</td>
+<td>Berhasil</td>
+</tr>
+<tr class="odd">
+<td style="text-align: right;">7</td>
+<td>Area sudut peta</td>
+<td>Menggerakkan karakter di sekitar sudut dan batas map</td>
+<td>Pergerakan tetap sesuai kondisi collision</td>
+<td>Berhasil</td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="hasil" class="level2">
+<h2 class="anchored" data-anchor-id="hasil">5. Hasil</h2>
+<p>Prototipe berhasil dijalankan. Pengujian terhadap fitur pergerakan empat arah, collision dinding, area terbuka, dan sudut peta menunjukkan bahwa fitur yang diuji berjalan sesuai kriteria.</p>
+<p>Hasil ini menjadi evidence pelaksanaan eksplorasi teknis game development melalui implementasi dan pengujian prototipe.</p>
+</section>
+<section id="keterbatasan" class="level2">
+<h2 class="anchored" data-anchor-id="keterbatasan">6. Keterbatasan</h2>
+<p>Prototipe masih terbatas pada mekanisme pergerakan dan collision dasar. Pengujian ini belum mencakup sistem gameplay yang lebih kompleks, pengembangan AI, sistem bomb atau combat, optimasi skala besar, maupun keseluruhan proses produksi game.</p>
+<p>Karena itu, keberhasilan prototipe digunakan sebagai evidence eksplorasi awal, bukan bukti bahwa seluruh aspek game development telah dikuasai atau bahwa bidang ini sudah pasti cocok sebagai karier jangka panjang.</p>
+</section>
+<section id="kesimpulan-1" class="level2">
+<h2 class="anchored" data-anchor-id="kesimpulan-1">7. Kesimpulan</h2>
+<p>Eksplorasi prototipe memberikan pengalaman langsung dalam mencoba implementasi gameplay programming. Saya dapat menjalankan prototipe, menguji fitur yang dibuat, dan memeriksa perilakunya berdasarkan kriteria pengujian.</p>
+<p>Hasil ini mendukung tindak lanjut dari diskusi karier dengan memberikan pengalaman teknis yang lebih konkret. Proyek berikutnya perlu meningkatkan kompleksitas secara bertahap agar evaluasi minat dan kemampuan dapat dilakukan berdasarkan pengalaman yang lebih luas.</p>
 
 
+</section>
 </section>
 
 <a onclick="window.scrollTo(0, 0); return false;" role="button" id="quarto-back-to-top"><i class="bi bi-arrow-up"></i> Kembali ke atas</a></main> <!-- /main -->
