@@ -1,397 +1,225 @@
 ---
-title: "Pengolahan Limbah Makanan Berbasis Maggot"
-subtitle: "Rancangan Artefak Pengelolaan Sampah Organik di Lingkungan Kampus dengan Kerangka TAIDA"
-author: "Erin Cherryl Angela — 18225003"
+pagetitle: "Sintesis Sepuluh Paper Terverifikasi — C-R01"
+author: "Erin Cherryl Angela (18225003) · Tim 03+04"
+lang: id
 format:
   revealjs:
-    theme: white
-    slide-number: true
+    theme: [default, ../../slides/slides.scss]
+    width: 1600
+    height: 900
+    margin: 0.05
+    slide-number: c/t
+    show-slide-number: all
+    controls: true
+    progress: true
+    transition: fade
     center: false
-    transition: none
-    width: 1280
-    height: 720
-    margin: 0.08
-    css: |
-      .reveal {
-        font-family: "Times New Roman", Times, serif;
-        color: #000;
-        background: #fff;
-      }
-
-      .reveal .slides {
-        text-align: left;
-      }
-
-      .reveal h1,
-      .reveal h2,
-      .reveal h3 {
-        font-family: "Times New Roman", Times, serif;
-        color: #000;
-        font-weight: bold;
-        text-transform: none;
-      }
-
-      .reveal h1 {
-        font-size: 1.8em;
-      }
-
-      .reveal h2 {
-        font-size: 1.35em;
-        border-bottom: 2px solid #000;
-        padding-bottom: 0.15em;
-      }
-
-      .reveal h3 {
-        font-size: 1.05em;
-      }
-
-      .reveal p,
-      .reveal li {
-        font-size: 0.78em;
-        line-height: 1.35;
-      }
-
-      .reveal ul,
-      .reveal ol {
-        margin-top: 0.3em;
-      }
-
-      .reveal .subtitle {
-        font-size: 0.8em;
-      }
-
-      .reveal .small {
-        font-size: 0.58em;
-      }
-
-      .reveal .center-content {
-        text-align: center;
-      }
-
-      .reveal .columns {
-        align-items: start;
-      }
-
-      .reveal .slide-number {
-        color: #000;
-      }
+    navigation-mode: linear
+    chalkboard: true
+    footer: "UAS KIPP-2 · Tema 02 AI for Literature Research · C-R01 (02.04.01)"
+    mermaid:
+      theme: neutral
 ---
 
-## Pengolahan Limbah Makanan Berbasis Maggot
+## 1. Dari Sepuluh Paper ke Sintesis yang Terverifikasi
 
-### Rancangan Artefak Pengelolaan Sampah Organik di Lingkungan Kampus dengan Kerangka TAIDA
+[Attention + Target]{.eyebrow} · Tema 02 *AI for Literature Research* · **Erin Cherryl Angela (18225003) · Tim 03+04**
 
-<br>
+```{mermaid}
+%%| fig-height: 3.1
+flowchart LR
+  A["10 Paper"] --> B["Informasi Beragam"]
+  B --> C["Risiko Salah Baca & Sitasi"]
+  C --> D["C-R01: Integrasi Bukti"]
+  D --> E["Sintesis yang Terverifikasi"]
+```
 
-**Erin Cherryl Angela**  
-18225003
+- Lima paper membahas video pendek dan atensi mahasiswa.
+- Lima paper lainnya membahas penggunaan AI dalam penelitian literatur.
+- Tiga wawancara mengidentifikasi kesulitan mencari, memahami, dan membandingkan paper.
+- Target: mahasiswa mampu menyusun sintesis yang akurat, dapat ditelusuri, dan tidak melebih-lebihkan bukti.
 
-<br><br>
+::: {.notes}
+Selamat pagi, Prof. Armein dan rekan-rekan. Saya Erin Cherryl Angela dari Tim 03+04, membawakan studi kasus C-R01, yaitu Sintesis Sepuluh Paper Terverifikasi.
 
-*Presentasi Proyek UAS*
+Bayangkan kita sudah mengumpulkan sepuluh paper untuk menyusun tinjauan pustaka. Kita memiliki banyak ringkasan, angka statistik, dan kutipan. Namun, bagaimana memastikan bahwa semua informasi itu benar-benar sesuai dengan sumber aslinya?
 
----
+Masalah ini menjadi semakin penting ketika kita menggunakan AI untuk mencari artikel, menjelaskan metode, meringkas PDF, atau menyusun sintesis. AI memang dapat mempercepat pekerjaan, tetapi juga berisiko menghasilkan referensi fiktif, kutipan yang tidak sesuai, dan interpretasi statistik yang keliru.
 
-## Latar Belakang
+C-R01 menjawab persoalan tersebut melalui integrasi sepuluh paper dari dua kelompok. Lima paper Tim 03 membahas penggunaan video pendek dan atensi mahasiswa. Lima paper Tim 04 membahas penggunaan AI dalam penelitian literatur.
 
-Limbah makanan merupakan salah satu jenis sampah organik yang berpotensi menimbulkan permasalahan lingkungan apabila tidak dikelola dengan baik.
-
-Di lingkungan kampus, limbah makanan dihasilkan melalui aktivitas konsumsi dan penjualan makanan. Pengelolaannya melibatkan mahasiswa, pedagang, petugas kebersihan, dan pengelola kampus.
-
-Salah satu alternatif pemanfaatan limbah organik adalah menggunakan larva *Black Soldier Fly* (BSF) atau maggot.
-
-**Permasalahan utama:**
-- Sisa makanan berpotensi tercampur dengan jenis sampah lainnya.
-- Fasilitas dan label pemilahan masih dapat diperbaiki.
-- Pengelolaan membutuhkan koordinasi antarpihak.
-- Pengolahan organik memerlukan pemeriksaan bahan dan prosedur yang sesuai.
-
-**Gagasan proyek:** merancang sistem pengelolaan limbah makanan yang menghubungkan edukasi, pemilahan, pengumpulan, dan pengolahan menggunakan maggot BSF.
-
----
-
-## Bukti dan Temuan Awal
-
-### Dasar perancangan artefak
-
-Pengumpulan data dilakukan melalui survei dan wawancara di sekitar ITB Jatinangor.
-
-| Sumber data | Jumlah | Keterangan |
-|---|---:|---|
-| Survei | 23 responden | Penilaian terhadap kondisi pengelolaan sampah |
-| Wawancara | 10 responden | Konsumen, pedagang makanan, dan petugas kebersihan |
-
-### Hasil survei
-
-| Indikator | Rata-rata |
-|---|---:|
-| Keyakinan bahwa sampah dapat diolah | **5,48/7** |
-| Kecukupan tempat sampah | 4,83/7 |
-| Kejelasan label tempat sampah | 4,61/7 |
-| Kepuasan terhadap pengelolaan sampah | 4,57/7 |
-
-**Interpretasi:** keyakinan terhadap kemungkinan pengolahan sampah relatif lebih tinggi dibandingkan penilaian terhadap fasilitas dan pelaksanaan pengelolaan.
-
-Temuan ini menjadi dasar untuk merancang artefak yang tidak hanya menawarkan teknologi pengolahan, tetapi juga memperhatikan edukasi dan pemilahan.
-
-<small>Catatan: hasil survei bersifat deskriptif dan menggambarkan 23 responden proyek, bukan seluruh warga kampus.</small>
-
----
-
-## Target
-
-### Perubahan yang ingin dicapai
-
-**Target utama:** mengembangkan rancangan sistem yang membantu mengelola limbah makanan melalui pemilahan dan pengolahan sampah organik.
-
-Perubahan yang diharapkan:
-
-1. Pengguna memahami pentingnya memisahkan sisa makanan dari sampah lainnya.
-2. Pengguna dapat mengenali jenis limbah yang sesuai untuk dikumpulkan.
-3. Pedagang dan pengelola kantin dapat mendukung pemisahan limbah makanan.
-4. Petugas kebersihan memiliki alur pengumpulan yang lebih terarah.
-5. Pengelola kampus memiliki dasar untuk mempertimbangkan uji coba pengolahan berbasis maggot.
-
-**Fokus perubahan:** dari pembuangan sampah tanpa pemilahan menuju pengelolaan limbah makanan yang lebih terstruktur.
-
----
-
-## Audience
-
-### Kelompok pengguna dan pemangku kepentingan
-
-::: {.columns}
-
-::: {.column width="50%"}
-
-**1. Mahasiswa dan konsumen**
-
-- Memilah sisa makanan.
-- Mengikuti petunjuk pembuangan.
-- Membentuk kebiasaan pengelolaan sampah.
-
-**2. Pedagang dan pengelola kantin**
-
-- Memisahkan sisa makanan.
-- Menjaga kualitas limbah organik.
-- Mendukung proses pengumpulan.
-
+Targetnya bukan sekadar menghasilkan ringkasan, melainkan membantu mahasiswa melakukan penelitian literatur secara kritis, dengan sumber yang dapat ditelusuri dan kesimpulan yang sesuai dengan kekuatan bukti.
 :::
 
-::: {.column width="50%"}
+---
 
-**3. Petugas kebersihan**
+## 2. Akar Masalah: Membaca Banyak Paper Belum Berarti Memahami
 
-- Mengumpulkan sampah terpilah.
-- Mencegah sampah tercampur kembali.
-- Mendukung pemindahan limbah organik.
+[Interest]{.eyebrow} · Tiga kebutuhan pengguna dan risiko penggunaan AI
 
-**4. Pengelola kampus**
+```{mermaid}
+%%| fig-height: 3.4
+flowchart TD
+  A["Penelitian Literatur"] --> B["Sulit Menemukan Paper"]
+  A --> C["Sulit Memahami Metode"]
+  A --> D["Sulit Membandingkan Temuan"]
+  B --> E["Referensi Fiktif"]
+  C --> F["Salah Interpretasi"]
+  D --> G["Sintesis Tidak Terstruktur"]
+  E --> H["Perlu Verifikasi Manusia"]
+  F --> H
+  G --> H
+```
 
-- Menyediakan fasilitas.
-- Mengatur sistem pengumpulan.
-- Mendukung pemantauan dan evaluasi.
+- Responden 1 pernah menerima tiga referensi paper fiktif dari AI.
+- Responden 2 kesulitan memahami istilah teknis dan memeriksa penjelasan AI.
+- Responden 3 membutuhkan strategi pencarian dan pernah menemukan kutipan palsu.
+- Jalan pintas AI dapat mencampurkan temuan dan mengabaikan perbedaan metodologi.
 
+::: {.notes}
+Mengapa C-R01 dibutuhkan? Dasarnya adalah tiga wawancara kebutuhan pengguna yang dilakukan Tim 04.
+
+Responden pertama mengalami kesulitan menghubungkan argumen dari beberapa paper. Ia menggunakan AI untuk brainstorming dan meringkas PDF, tetapi pernah menerima tiga referensi yang ternyata fiktif.
+
+Responden kedua mengalami kesulitan memahami bagian teknis, terutama metodologi dan persamaan. Ia membutuhkan penjelasan yang tetap dapat diperiksa terhadap isi paper asli.
+
+Responden ketiga mengalami kesulitan menentukan kata kunci dan menemukan paper relevan. Ia juga pernah menemukan kutipan palsu dari AI.
+
+Ketiga kebutuhan tersebut menunjukkan bahwa masalah penelitian literatur bukan hanya persoalan membaca. Mahasiswa juga harus mampu memeriksa keaslian sumber, memahami metode, membandingkan temuan, dan menyusun kesimpulan secara bertanggung jawab.
+
+Ada dua pendekatan yang perlu dibedakan. Pertama, meminta AI langsung menyintesis seluruh paper. Cara ini cepat, tetapi berisiko mencampurkan hasil penelitian yang berbeda. Kedua, menggunakan AI secara bertahap, lalu memverifikasi setiap informasi dan menyusun sintesis berdasarkan bukti. C-R01 menggunakan pendekatan kedua.
 :::
-
-:::
-
-**Prinsip utama:** setiap kelompok memiliki peran berbeda, tetapi saling bergantung dalam satu sistem pengelolaan.
 
 ---
 
-## Intent
+## 3. Mekanisme C-R01: Integrasi Enam Artefak
 
-### Tujuan komunikasi dan pesan utama
+[Desire — Mekanisme]{.eyebrow} · AI membantu proses, manusia memegang keputusan akademik
 
-Artefak dirancang untuk mendorong perubahan pemahaman dan perilaku terhadap limbah makanan sekaligus memperkenalkan alternatif pengolahannya.
+```{mermaid}
+%%| fig-height: 3.4
+flowchart LR
+  A["K-R02<br/>Penelusuran & Validasi"] --> B["K-R01<br/>Pembacaan Kritis"]
+  B --> C["S-R01 + P-R01<br/>Analisis Individual"]
+  C --> D["S-R02<br/>Matriks Literatur"]
+  D --> E["P-R02<br/>Perbandingan & Sintesis"]
+  E --> F["Sintesis Akhir<br/>C-R01"]
+```
 
-**Pesan utama:**
+- **K-R02:** mencari paper dan memvalidasi DOI serta sumber primer.
+- **K-R01, S-R01, P-R01:** memahami struktur, membaca, dan menganalisis setiap paper.
+- **S-R02 dan P-R02:** mengorganisasikan serta membandingkan temuan lintas paper.
+- Keluaran AI diperiksa kembali sebelum digunakan dalam sintesis.
 
-> Pisahkan sisa makanan, olah menjadi sumber daya, dan kurangi limbah yang terbuang.
+::: {.notes}
+Inilah mekanisme utama C-R01. Studi kasus ini tidak mengembangkan satu prompt yang berdiri sendiri, tetapi mengintegrasikan enam artefak Knowledge, Skill, dan Prompt dari Tim 03 dan Tim 04.
 
-### Tujuan yang ingin dicapai
+Tahap pertama menggunakan K-R02 untuk menentukan kata kunci, mencari publikasi, serta memvalidasi judul, penulis, tahun, DOI, dan tautan sumber primer.
 
-1. Meningkatkan pemahaman mengenai pemilahan sampah organik.
-2. Mempermudah pemisahan limbah makanan dari sampah lainnya.
-3. Memperkenalkan potensi pengolahan limbah organik menggunakan maggot BSF.
-4. Mendorong kolaborasi antarpihak dalam pengelolaan sampah.
+Tahap kedua menggunakan K-R01 untuk memahami struktur paper dan mengevaluasi bukti. S-R01 menyediakan prosedur membaca serta meringkas paper berbantuan AI. P-R01, Critical Paper Reader, membantu mengidentifikasi tujuan, rancangan penelitian, sampel, instrumen, hasil, dan keterbatasan.
 
-**Penyesuaian pesan untuk audiens:**
-- Konsumen: membuang sisa makanan pada wadah yang tepat.
-- Pedagang: memisahkan limbah dari kegiatan penjualan.
-- Petugas kebersihan: menjaga konsistensi pemilahan saat pengumpulan.
-- Pengelola kampus: mendukung fasilitas dan kelayakan penerapan.
+Tahap ketiga menggunakan S-R02 untuk mengorganisasikan informasi ke dalam matriks literatur. P-R02 kemudian membantu membandingkan temuan, pola, perbedaan, dan keterbatasan dari beberapa paper.
+
+Semua tahap tetap membutuhkan pemeriksaan manusia. AI boleh membantu mengorganisasikan informasi, tetapi manusia harus memastikan bahwa klaim, angka, dan kutipan benar-benar didukung sumber asli.
+
+Dengan demikian, alurnya adalah penelusuran sumber, validasi publikasi, pembacaan kritis, analisis individual, matriks literatur, perbandingan lintas paper, lalu sintesis akhir.
+:::
 
 ---
 
-## Design
+## 4. Bukti Sintesis, Pemeriksaan, dan Batasan
 
-### Rancangan sistem pengelolaan
+[Desire — Bukti & Quality Gate]{.eyebrow} · Sepuluh paper, dua kelompok bukti, dan pengujian pengguna
 
-Sistem mengintegrasikan edukasi, fasilitas pemilahan, pengumpulan, pemeriksaan bahan, dan pengolahan limbah organik.
+```{mermaid}
+%%| fig-height: 3.3
+flowchart TD
+  A["10 Paper"] --> B["Kelompok A: Video Pendek & Atensi"]
+  A --> C["Kelompok B: AI untuk Penelitian Literatur"]
+  B --> D["Sintesis Substantif"]
+  C --> E["Evaluasi Metode & Risiko AI"]
+  D --> F["Sintesis Terpadu C-R01"]
+  E --> F
+  F --> G["Pemeriksaan Kedua"]
+  G --> H["Uji Pengguna UR4"]
+  H --> I["Tindak Lanjut Reviewer Independen"]
+```
 
-### Alur pemilahan dan pengolahan yang diusulkan
+- **Kelompok A:** survei, korelasional, eksperimen, dan longitudinal.
+- **Kelompok B:** AI berpotensi membantu pencarian, screening, ekstraksi, dan sintesis, tetapi tetap memiliki keterbatasan.
+- Pemeriksaan kedua terhadap angka dan lokasi bukti sepuluh paper dilakukan pada 7 Desember 2026.
+- Uji pengguna nyata UR4 selesai dalam 17 menit dan mencapai 3 dari 3 indikator.
+- Batasan: reviewer independen belum ditetapkan;.
 
-::: {.center-content}
+::: {.notes}
+Bagaimana bukti proses dan hasilnya?
 
-**Sumber limbah makanan**
+Pertama, sepuluh paper dikelompokkan menjadi dua bagian yang memiliki fungsi berbeda. Kelompok A berisi lima penelitian mengenai video pendek dan atensi. Kelompok B berisi lima penelitian mengenai AI dalam penelitian literatur.
 
-Mahasiswa, konsumen, dan pedagang
+Hasil sintesis Kelompok A menunjukkan bahwa penggunaan video pendek yang bermasalah berkaitan dengan beberapa indikator fungsi atensi. Xie dan Wang menemukan hubungan negatif antara kecenderungan kecanduan video pendek dan kontrol atensi berdasarkan laporan diri. Namun, kedua penelitian menggunakan rancangan potong lintang sehingga belum dapat menetapkan sebab-akibat.
 
-↓
+Yan menemukan korelasi negatif pada ukuran aktivitas theta frontal tertentu, tetapi hasil pengukuran perilaku dan indeks EEG standar tidak menunjukkan korelasi signifikan. Luo menggunakan eksperimen paparan jangka pendek, tetapi efek utama kelompok tidak signifikan. Sementara itu, Qiu memberikan bukti hubungan temporal antara perubahan ketergantungan video pendek dan kesalahan atensi, tetapi rancangan observasionalnya juga belum menetapkan sebab-akibat.
 
-**Pemilahan di sumber**
+Kelompok B menunjukkan bahwa AI berpotensi membantu proses penelitian literatur, mulai dari pencarian sampai ekstraksi dan sintesis. Namun, risiko ketidakkonsistenan dan hallucination tetap membuat verifikasi manusia diperlukan.
 
-Memisahkan sisa makanan dari sampah lainnya
+Untuk menjaga ketepatan informasi, angka kunci dan lokasi bukti pada sepuluh paper menjalani pemeriksaan kedua oleh Rulyansyah Fajar Ramadhan pada 7 Desember 2026.
 
-↓
+C-R01 juga memiliki bukti uji pengguna nyata UR4 bersama mahasiswa di luar Tim 03 dan Tim 04. Pengujian selesai dalam 17 menit dan mencapai tiga dari tiga indikator: ketertelusuran sumber, ketepatan interpretasi, dan kemampuan membandingkan penelitian.
 
-**Pengumpulan limbah organik**
-
-Menjaga sampah terpilah agar tidak tercampur kembali
-
-↓
-
-**Pemeriksaan bahan**
-
-Memeriksa kontaminasi dan kesesuaian bahan
-
-↓
-
-**Pengolahan menggunakan maggot BSF**
-
-Dilakukan dengan prosedur dan kondisi terkendali
-
-↓
-
-**Pemeriksaan hasil dan residu**
-
-Menilai kualitas dan keamanan sebelum pemanfaatan
-
+Namun, saya perlu menyampaikan batasannya secara jujur. Reviewer independen dari luar Tim 03 dan Tim 04 belum ditetapkan. Karena itu masih membutuhkan tindak lanjut peer review.
 :::
-
-**Catatan penting:** tidak semua sisa makanan otomatis sesuai untuk diolah menggunakan maggot. Bahan harus diperiksa terlebih dahulu.
 
 ---
 
-## Design
+## 5. Mulai dari Satu Paper, Bangun Sintesis yang Bertanggung Jawab
 
-### Komponen artefak
+[Action]{.eyebrow} · Coba alur C-R01 pada tugas akademik Anda
 
-::: {.columns}
+```{mermaid}
+%%| fig-height: 3.0
+flowchart LR
+  A["1. Pilih Topik"] --> B["2. Cari & Validasi Paper"]
+  B --> C["3. Baca & Analisis"]
+  C --> D["4. Isi Matriks"]
+  D --> E["5. Bandingkan & Sintesis"]
+  E --> F["6. Periksa Kembali"]
+```
 
-::: {.column width="50%"}
+- Pilih topik yang membutuhkan perbandingan beberapa penelitian.
+- Mulai dengan memvalidasi DOI dan sumber primer.
+- Gunakan artefak sesuai urutan, bukan meminta AI menyimpulkan semuanya sekaligus.
+- Periksa klaim, angka, dan batasan sebelum menulis kesimpulan.
+- Berikan umpan balik agar integrasi artefak dapat terus diperbaiki.
 
-**1. Media edukasi**
+::: {.notes}
+Setelah melihat mekanisme dan bukti C-R01, bagaimana cara mulai menggunakannya?
 
-Poster, label, dan panduan visual untuk menjelaskan pemilahan.
+Pertama, pilih satu topik dari tugas kuliah, proposal, atau penelitian yang sedang dikerjakan. Kedua, cari beberapa paper yang relevan dan pastikan identitas publikasinya dapat diverifikasi melalui DOI atau sumber primer.
 
-**2. Fasilitas pemilahan**
+Ketiga, gunakan K-R01, S-R01, dan P-R01 untuk memahami serta menganalisis setiap paper. Jangan langsung menerima ringkasan AI. Periksa kembali informasi penting seperti jumlah peserta, metode, instrumen, hasil statistik, dan keterbatasan.
 
-Wadah khusus limbah makanan dengan label yang mudah dipahami.
+Keempat, masukkan informasi yang sudah diperiksa ke dalam matriks literatur menggunakan S-R02. Kelima, bandingkan persamaan dan perbedaan antarpaper dengan bantuan P-R02. Terakhir, susun sintesis yang membedakan bukti kuat, bukti terbatas, dan hal-hal yang belum dapat disimpulkan.
 
-**3. Pengumpulan dan pemeriksaan**
+C-R01 menunjukkan bahwa penelitian literatur berbantuan AI bukan berarti menyerahkan seluruh proses berpikir kepada AI. Justru, AI dapat digunakan untuk membantu pekerjaan yang terstruktur, sementara manusia tetap bertanggung jawab atas validasi sumber, interpretasi, dan keputusan akademik.
 
-Alur pengumpulan serta pemeriksaan kontaminasi bahan.
+Saya mengajak rekan-rekan untuk mencoba alur ini pada satu topik penelitian masing-masing dan memberikan masukan terhadap artefak yang digunakan. Dengan begitu, proses penelitian literatur dapat terus diperbaiki melalui kolaborasi.
 
+Terima kasih.
 :::
-
-::: {.column width="50%"}
-
-**4. Pengolahan maggot**
-
-Pengolahan bahan yang memenuhi persyaratan menggunakan maggot BSF.
-
-**5. Penanganan hasil**
-
-Pemeriksaan biomassa larva dan residu sebelum pemanfaatan.
-
-**6. Evaluasi**
-
-Pencatatan jumlah limbah, kontaminasi, kendala, dan tanggapan pengguna.
-
-:::
-
-:::
-
-**Hal yang perlu diuji:**
-- Kesesuaian limbah makanan sebagai bahan pakan maggot.
-- Kebutuhan fasilitas dan pemeliharaan.
-- Kondisi serta keamanan proses pengolahan.
-- Kualitas biomassa dan residu.
-- Konsistensi pemilahan dan pengumpulan.
 
 ---
 
-## Action
+<!-- TAIDA mapping -->
+## Pemetaan TAIDA
 
-### Tindakan yang telah dilakukan
-
-Tahap *Action* mencakup tindakan komunikasi untuk memperkenalkan proyek kepada audiens.
-
-**1. Pembuatan poster mengenai proyek**
-
-- Membuat poster yang memuat informasi mengenai proyek.
-- Menggunakan media visual untuk memperkenalkan gagasan pengelolaan limbah makanan berbasis maggot.
-- Menyampaikan pesan utama proyek secara ringkas.
-
-**2. Edukasi melalui presentasi di dalam kelas**
-
-- Memperkenalkan proyek melalui presentasi.
-- Menjelaskan persoalan limbah makanan dan gagasan pengolahan menggunakan maggot BSF.
-- Menyampaikan pentingnya pemilahan dan keterlibatan berbagai pihak.
-
-**Kedua kegiatan tersebut merupakan aksi komunikasi dan promosi proyek yang telah dilakukan.**
-
----
-
-## Action
-
-### Rencana tindak lanjut penerapan
-
-Penerapan operasional sistem masih memerlukan persiapan dan uji coba.
-
-| Tahap | Tindakan lanjutan |
+| Tahap | Penerapan pada C-R01 |
 |---|---|
-| Persiapan | Menentukan lokasi, kebutuhan fasilitas, prosedur, dan penanggung jawab |
-| Koordinasi | Mengajak pengelola kantin, petugas kebersihan, dan pengelola kampus menyepakati peran |
-| Uji coba pemilahan | Menyediakan wadah dan mengamati konsistensi pemilahan |
-| Pemeriksaan bahan | Mengukur jumlah limbah dan tingkat kontaminasi |
-| Uji coba pengolahan | Mengolah bahan yang sesuai menggunakan maggot dengan pengawasan |
-| Evaluasi | Menilai hasil, keamanan, kendala, dan tanggapan pengguna |
+| **Target** | Mahasiswa S1 yang perlu mencari, membaca, membandingkan, dan menyintesis paper. |
+| **Attention** | Risiko referensi fiktif, salah interpretasi, dan kesulitan menghubungkan temuan. |
+| **Interest** | Tiga wawancara kebutuhan dan sepuluh paper dalam dua kelompok bukti. |
+| **Desire** | Alur enam artefak dengan validasi sumber, matriks literatur, dan sintesis terverifikasi. |
+| **Action** | Mencoba alur C-R01 pada topik penelitian sendiri dan memberikan umpan balik. |
 
-### Indikator evaluasi
+## Catatan Integritas Akademik
 
-- Jumlah limbah makanan yang terkumpul.
-- Tingkat kontaminasi bahan.
-- Kesesuaian bahan untuk pengolahan.
-- Konsistensi alur pengumpulan.
-- Kondisi proses dan keamanan hasil.
-- Kemudahan pengguna memahami petunjuk pemilahan.
-
-**Status:** poster dan presentasi telah dilakukan; uji coba operasional merupakan rencana tindak lanjut, bukan hasil yang sudah terbukti.
-
----
-
-## Kesimpulan
-
-- Survei dan wawancara menunjukkan perlunya memperhatikan fasilitas, informasi pemilahan, dan koordinasi antarpihak dalam pengelolaan limbah makanan.
-- Kerangka TAIDA membantu menghubungkan sasaran perubahan, audiens, tujuan komunikasi, rancangan sistem, dan tindakan.
-- Artefak mengintegrasikan edukasi, pemilahan, pengumpulan, pemeriksaan bahan, pengolahan maggot BSF, dan evaluasi.
-- Aksi komunikasi yang telah dilakukan adalah pembuatan poster mengenai proyek dan edukasi melalui presentasi di dalam kelas.
-- Penerapan operasional masih memerlukan persiapan, uji coba terbatas, serta evaluasi teknis dan keamanan.
-
-**Pengelolaan limbah makanan bukan hanya persoalan teknologi pengolahan, tetapi juga membutuhkan pemilahan yang konsisten dan keterlibatan seluruh pihak.**
-
----
-
-## Daftar Pustaka
-
-1. Kusumaningsih, R. (2024). Pemanfaatan maggot sebagai organisme kecil pengolah sampah organik. *Jurnal Pengabdian dan Pemberdayaan Masyarakat, 4*(2), 533–544.
-
-2. Siswanto, A. P., et al. (2022). Pengolahan sampah organik menggunakan media maggot di Komunitas Bank Sampah Polaman Resik Sejahtera Kelurahan Polaman, Kecamatan Mijen, Kota Semarang. *Jurnal Pengabdian Vokasi, 2*(3), 193–199.
-
-3. Dewilda, Y., et al. (2019). Kajian potensi daur ulang sampah makanan restoran di Kota Padang. *Serambi Engineering, 4*(2), 482–487. https://doi.org/10.32672/jse.v4i2.1325
-
-4. Thapa, P., et al. (2022). Food waste treatments and the impact of composting on carbon footprint in Canada. *Fermentation, 8*(10), 566. https://doi.org/10.3390/fermentation8100566
+C-R01 merupakan hasil integrasi Tim 03 dan Tim 04. Pengujian skenario U01–U03 perlu dibedakan dari uji pengguna nyata UR4. Angka dan klaim penelitian harus tetap merujuk pada paper asli. Hasil uji pengguna merupakan bukti awal ketercapaian indikator, bukan bukti bahwa seluruh pengguna akan memperoleh hasil yang sama.
